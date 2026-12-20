@@ -88,7 +88,6 @@ with 60 days of no activity. To force a run on time, use a free
      - `Accept: application/vnd.github+json`
      - `X-GitHub-Api-Version: 2022-11-28`
      - `Content-Type: application/json`
-     - `User-Agent: cron-job.org`
    - **Request body (raw JSON):** `{"ref":"main"}`
 3. Save and enable. A successful trigger returns HTTP **204 No Content** and a new run
    appears in the Actions tab within a few seconds.

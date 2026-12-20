@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T16:55:26.864Z",
+  "updatedAt": "2026-12-20T17:00:51.952Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 159,
+  "playlistEntries": 168,
   "counts": {
     "total": 112,
-    "live": 14,
-    "upcoming": 61,
+    "live": 15,
+    "upcoming": 60,
     "ended": 37,
     "unknown": 0
   },
@@ -296,10 +296,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/4201/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
       "startTime": "2026-12-20T15:00:00.000Z",
-      "endTime": "2026-12-20T18:00:00.000Z",
+      "endTime": "2026-12-20T17:15:00.000Z",
       "openEnded": false,
       "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T18:00:00.000Z",
+      "estimatedEndTime": "2026-12-20T17:15:00.000Z",
       "date": "20/12/2026",
       "time": "15:00:00",
       "status": "live",
@@ -319,7 +319,7 @@
       "startLocalIso": "2026-12-20T21:00:00",
       "startLocalDate": "2026-12-20",
       "startLocalTime": "21:00:00",
-      "endLocal": "2026-12-21 00:00",
+      "endLocal": "2026-12-20 23:15",
       "streams": [
         {
           "index": 1,
@@ -1445,8 +1445,11 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS - AQ",
+        "SKY BUNDESALIGA DE AQ",
         "SETANTA SPORTS RU AQ",
-        "PlayZ TV Live"
+        "PlayZ TV Live",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_f43009c184af/streams",
@@ -1458,6 +1461,52 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "ba6a968fc6aacd4f36a43bd41bfce64f:b79e56529de9dc37bfbee88ca5537487",
+            "kid": "ba6a968fc6aacd4f36a43bd41bfce64f",
+            "key": "b79e56529de9dc37bfbee88ca5537487",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SKY BUNDESALIGA DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
+            "kid": "5e0ee93e86d783f011561f18ff8f34e6",
+            "key": "b570eceee332c7e50f87fca1f51e0966",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SETANTA SPORTS RU AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1475,7 +1524,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -1486,6 +1535,28 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=MS4lMjBGQyUyMFVuaW9uJTIwQmVybGluJTIwdnMlMjBUU0clMjBIb2ZmZW5oZWlt",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/K444AAAAAQQQ.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1651,6 +1722,8 @@
         "FUBO SPORTS - AQ",
         "Sky PL DE - AQ",
         "FUBO SPORTS - ALT",
+        "FUBO SPORTS HD",
+        "MYCO - AQ",
         "SKY SPORTS PL - AQ",
         "SETANTA SPORTS RU AQ",
         "PEACOCK HD",
@@ -1745,6 +1818,51 @@
         },
         {
           "index": 4,
+          "name": "FUBO SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a",
+            "kid": "166fd8c83362f4a2913b27305f2891e5",
+            "key": "1563b4a77c145a7b5e386d76de6b4d1a",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "MYCO - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8",
+          "headers": {
+            "Referer": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
           "name": "SKY SPORTS PL - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1762,7 +1880,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "SETANTA SPORTS RU AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1780,7 +1898,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "PEACOCK HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1800,7 +1918,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 9,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1819,7 +1937,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 8,
+          "index": 10,
           "name": "BeIN Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1837,7 +1955,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 11,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1858,7 +1976,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 12,
           "name": "HD Server",
           "type": "direct",
           "resolverType": "direct",
@@ -1878,7 +1996,7 @@
           "playable": true
         },
         {
-          "index": 11,
+          "index": 13,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1897,7 +2015,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-20/ars-mun in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 12,
+          "index": 14,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1919,7 +2037,7 @@
           "playable": true
         },
         {
-          "index": 13,
+          "index": 15,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1960,15 +2078,20 @@
       "estimatedEndTime": "2026-12-20T19:20:00.000Z",
       "date": "20/12/2026",
       "time": "17:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
+        "FUBO SPORTS - AQ",
         "beIN SPORTS - AQ",
+        "DAZN ITALIA - AQ",
         "CBS SPORTS - AQ",
-        "Sport CZ - AQ"
+        "Sport CZ - AQ",
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_e093b5f003dd/streams",
@@ -1980,6 +2103,52 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "44807c3d2fe083c01b930f6c85657ddc:be15c8eef0bc85fbb507f9740755920c",
+            "kid": "44807c3d2fe083c01b930f6c85657ddc",
+            "key": "be15c8eef0bc85fbb507f9740755920c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "37711c29962ea285756da13d8abcc6e6:5dcb88bce800bee473a6535671c9c6c0",
+            "kid": "37711c29962ea285756da13d8abcc6e6",
+            "key": "5dcb88bce800bee473a6535671c9c6c0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "beIN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2002,7 +2171,30 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
+          "name": "DAZN ITALIA - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876",
+            "kid": "11ff95ee0cbc2fd71b19cf89bf6c5b01",
+            "key": "5fd9cb0884e33a300023e68293e12876",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "CBS SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2025,7 +2217,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 6,
           "name": "Sport CZ - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2037,6 +2229,46 @@
             "key": "4b80724d0ef86bcb2c21f7999d67739d",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549223_gqzm.m3u8?auth_key=1797788841-0-0-87622036bf0fc5ed6e65f6814aabf468&token=473ee709292b0ad5&device=4&platform=rrty",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/L777AAAA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

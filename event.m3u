@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T16:55:26.864Z
+#EXT-X-UPDATED: 2026-12-20T17:00:51.952Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -244,6 +244,18 @@ https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=0d93d77ff1bc27378
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/K444AAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba6a968fc6aacd4f36a43bd41bfce64f:b79e56529de9dc37bfbee88ca5537487
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - SKY BUNDESALIGA DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - SKY BUNDESALIGA DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
@@ -253,6 +265,13 @@ https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
 #EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401884694
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://edge2.candyshop.st/live3/tv401884694/index.m3u8?st=evwpqI-nSbUphLZBOdQ6iA&e=1797793213|Referer=https://in-streams.click/livetv/hls.php?stream=tv401884694&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/K444AAAAAQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[LIVE] Riviera FC vs AS Monaco - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [LIVE] Riviera FC vs AS Monaco - BEIN SPORTS EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -298,6 +317,11 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/
 #KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - MYCO - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - MYCO - AQ
+#EXTVLCOPT:http-referrer=https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8|Referer=https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - SKY SPORTS PL - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - SKY SPORTS PL - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
@@ -335,23 +359,52 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/UCCCa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[UPCOMING 2026-12-20 23:00] Genoa vs Udinese - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 23:00] Genoa vs Udinese - beIN SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=44807c3d2fe083c01b930f6c85657ddc:be15c8eef0bc85fbb507f9740755920c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/slybd0cgoc/out/v1/0ac06a27b8ee4c69bcdf59e9556a799b/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=37711c29962ea285756da13d8abcc6e6:5dcb88bce800bee473a6535671c9c6c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1hrsvp6jgb/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[UPCOMING 2026-12-20 23:00] Genoa vs Udinese - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 23:00] Genoa vs Udinese - CBS SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - DAZN ITALIA - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - DAZN ITALIA - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11ff95ee0cbc2fd71b19cf89bf6c5b01:5fd9cb0884e33a300023e68293e12876
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbqnhjuafc/out/v1/90c729c135d34e6fa3ba73d64e0f6ce1/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - CBS SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[UPCOMING 2026-12-20 23:00] Genoa vs Udinese - Sport CZ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 23:00] Genoa vs Udinese - Sport CZ - AQ
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - Sport CZ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - Sport CZ - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - HD SERVER
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549223_gqzm.m3u8?auth_key=1797788841-0-0-87622036bf0fc5ed6e65f6814aabf468&token=473ee709292b0ad5&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[LIVE] Genoa vs Udinese - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Genoa vs Udinese - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/L777AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_9a8cd1c46371" tvg-name="[UPCOMING 2026-12-20 23:30] Getafe vs Levante UD - D Sports ES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 23:30] Getafe vs Levante UD - D Sports ES - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

@@ -1,4 +1,4 @@
-name: Events API Automation
+name: Update event.json
 
 on:
   schedule:
@@ -9,15 +9,15 @@ on:
   repository_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: events-api-automation
+  group: update-event-json
   cancel-in-progress: false
 
 jobs:
-  events-check:
-    name: Check live events API
+  update-event-json:
+    name: Sync PlayZ events to event.json
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
@@ -29,11 +29,17 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Probe deployed Events API
-        id: probe
-        run: node scripts/check-events.mjs
+      - name: Fetch events and write event.json
+        run: node scripts/sync-events.mjs
 
-      - name: Run Worker integration tests
-        if: steps.probe.outputs.healthy == 'true'
-        working-directory: goplay-events-api
-        run: node test/run-local.mjs
+      - name: Commit event.json if changed
+        run: |
+          if git diff --quiet -- event.json; then
+            echo "event.json unchanged; nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add event.json
+          git commit -m "chore: update event.json [skip ci]"
+          git push

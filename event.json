@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T17:05:28.399Z",
+  "updatedAt": "2026-12-20T17:10:40.776Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 168,
+  "playlistEntries": 170,
   "counts": {
     "total": 112,
     "live": 15,
@@ -1719,13 +1719,15 @@
       "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "FUBO SPORTS - AQ",
+        "FUBO SPORTS AQ",
         "Sky PL DE - AQ",
-        "FUBO SPORTS - ALT",
+        "FUBO SPORTS - S2",
         "FUBO SPORTS HD",
         "MYCO - AQ",
         "SKY SPORTS PL - AQ",
         "SETANTA SPORTS RU AQ",
+        "STAN SPORTS (AUS) AQ",
+        "STAN SPORTS (AUS) - 4K",
         "PEACOCK HD",
         "PlayZTV Live",
         "BeIN Arabic HD",
@@ -1745,15 +1747,17 @@
       "streams": [
         {
           "index": 1,
-          "name": "FUBO SPORTS - AQ",
+          "name": "FUBO SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
-          "headers": {},
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
           "drm": {
-            "raw": "166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a",
-            "kid": "166fd8c83362f4a2913b27305f2891e5",
-            "key": "1563b4a77c145a7b5e386d76de6b4d1a",
+            "raw": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+            "kid": "42f72c025dd53039244adc13b7e31dad",
+            "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1793,17 +1797,15 @@
         },
         {
           "index": 3,
-          "name": "FUBO SPORTS - ALT",
+          "name": "FUBO SPORTS - S2",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+          "headers": {},
           "drm": {
-            "raw": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
-            "kid": "42f72c025dd53039244adc13b7e31dad",
-            "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
+            "raw": "166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a",
+            "kid": "166fd8c83362f4a2913b27305f2891e5",
+            "key": "1563b4a77c145a7b5e386d76de6b4d1a",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1899,6 +1901,56 @@
         },
         {
           "index": 8,
+          "name": "STAN SPORTS (AUS) AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://awslive.stan.video/out/v1/live/live-8572599C/CENCxHD/timeline.mpd",
+          "headers": {
+            "common-access-token": "d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b2809c7061a6b2802bf0750915e1e1723aa41d7a3d1bfbe265d2815190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353732353939432f43454e437848443a00011170005820a0456ccc48b5476f5d8ee38c4cf494aba941f0d80838d8117bfba9cc5e00a37e"
+          },
+          "drm": {
+            "raw": "3be0be9af8383172bb36a9cb49ddd314:8e643415df0c9d45077d363f4b4cd105",
+            "kid": "3be0be9af8383172bb36a9cb49ddd314",
+            "key": "8e643415df0c9d45077d363f4b4cd105",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "STAN SPORTS (AUS) - 4K",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8572606B/CENCxHD/timeline.mpd",
+          "headers": {
+            "common-access-token": "d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b2809d1061a6b2802c90750e8b811539eb54fbf81c73c281ec0f1eb190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353732363036422f43454e437848443a0001117000582089b5d869b2508302439e8a644fdd1cf412939dd6c4cffeb885cdfb0473d320f2"
+          },
+          "drm": {
+            "raw": "a9960eda933b3a9aa4db8ce3f18f832f:a5aeec9fee86af7b5e1c22da38714521",
+            "kid": "a9960eda933b3a9aa4db8ce3f18f832f",
+            "key": "a5aeec9fee86af7b5e1c22da38714521",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
           "name": "PEACOCK HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1918,7 +1970,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 11,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1937,7 +1989,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 10,
+          "index": 12,
           "name": "BeIN Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1955,7 +2007,7 @@
           "playable": true
         },
         {
-          "index": 11,
+          "index": 13,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1976,7 +2028,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 14,
           "name": "HD Server",
           "type": "direct",
           "resolverType": "direct",
@@ -1996,7 +2048,7 @@
           "playable": true
         },
         {
-          "index": 13,
+          "index": 15,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2015,7 +2067,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-20/ars-mun in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 14,
+          "index": 16,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2037,7 +2089,7 @@
           "playable": true
         },
         {
-          "index": 15,
+          "index": 17,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2943,7 +2995,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://chatgpt.hereisman.net/playlist/63047/load-playlist",
+          "url": "https://chatgpt.hereisman.net/playlist/63048/load-playlist",
           "headers": {
             "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
           },
@@ -3106,7 +3158,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://chatgpt.hereisman.net/playlist/63046/load-playlist",
+          "url": "https://chatgpt.hereisman.net/playlist/63045/load-playlist",
           "headers": {
             "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
           },
@@ -3160,7 +3212,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://chatgpt.hereisman.net/playlist/63043/load-playlist",
+          "url": "https://chatgpt.hereisman.net/playlist/63044/load-playlist",
           "headers": {
             "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
           },
@@ -3214,8 +3266,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63062/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Qm9zdG9uJTIwQnJ1aW5zJTIwdnMlMjBQaGlsYWRlbHBoaWElMjBGbHllcnM=",
           "resolverKey": null,

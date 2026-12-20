@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T21:25:26.891Z
+#EXT-X-UPDATED: 2026-12-20T21:30:38.611Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -19,82 +19,6 @@ https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/LOLOLOLOLO.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - FOX NFL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=52c10d5b264a4a43dc58148ee7531484:c3e11becfd35755933bb62d261b57bc2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wpastjnx6j/out/v1/c3881df44c7b4ab3be9f41712dd59386/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c85c0a5e9cdaebbc79692449860be33d:581436a3b40a2fe9fbdef1ff87c3ca2c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9ujeozwr13/out/v1/d99993fc4e8a4ad486bc2fcfa27800df/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - PlayZTV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63072/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63035/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER 2" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER 2
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pl.playlist6.space/playlist/63035/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - FOX NFL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=66ce74b73ddecf4957dd337adf9c31a5:cc9e96a80dcdd20e5acab837635f1766
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51zvvvxqva/out/v1/8ad169e7b4c44de8ab8a1d2cf017f260/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b646ab71b720aa0b4e67a7c9306e9e57:157d96bb3c9ad25626bfb7f770cbd9ec
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1/f8252e5b35e14ccea40f4300ed0d0b30/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63050/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - REDZONE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - REDZONE - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - REDZONE FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - REDZONE FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - PlayZTV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/62551/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - SKY MIX DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - SKY MIX DE AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[LIVE] Boston Bruins vs Philadelphia Flyers - SPORTSNET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Boston Bruins vs Philadelphia Flyers - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -452,11 +376,16 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - HD STREAM
+#EXTVLCOPT:http-referrer=https://xyzstreams.space/embed?nfl6
+#EXTVLCOPT:http-origin=https://xyzstreams.space
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-aaa0e7c6b62ae7331ae3.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://us-xyz.work.gd/nfl10/mono.ts.m3u8?token=316064c6e15df7d4b320e47c975aaeca|Referer=https://xyzstreams.space/embed?nfl6&Origin=https://xyzstreams.space
+
+#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - NFL LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - NFL LIVE
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63094/load-playlist?|Referer=https://gooz.aapmains.net
 
 #EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - SporTV BR - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - SporTV BR - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -464,11 +393,21 @@ https://sportsbite.org/selfhost/cdn/s-aaa0e7c6b62ae7331ae3.m3u8?cdn=1|Referer=ht
 #KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
-#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - HD STREAM EN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - HD STREAM EN
+#EXTVLCOPT:http-referrer=https://xyzstreams.space/embed?nfl6
+#EXTVLCOPT:http-origin=https://xyzstreams.space
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-5a3d57fa957327564a55.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://hls.xyzstreams.rw/nfl11/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101|Referer=https://xyzstreams.space/embed?nfl6&Origin=https://xyzstreams.space
+
+#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - NFL LIVE 1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - NFL LIVE 1
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63095/load-playlist?|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - NFL 2" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - NFL 2
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63096/load-playlist?|Referer=https://gooz.aapmains.net
 
 #EXTINF:-1 tvg-id="evt_c307f3e2fa14" tvg-name="[UPCOMING 2026-12-21 04:00] Jose Aldo vs Lazy Boy - DAZN AQ" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-21 04:00] Jose Aldo vs Lazy Boy - DAZN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

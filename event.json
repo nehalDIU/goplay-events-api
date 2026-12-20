@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T18:55:26.962Z",
+  "updatedAt": "2026-12-20T19:00:39.477Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 168,
   "counts": {
     "total": 82,
-    "live": 18,
-    "upcoming": 45,
+    "live": 21,
+    "upcoming": 42,
     "ended": 19,
     "unknown": 0
   },
@@ -1164,7 +1164,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cin-car in a WebView (This operation was aborted)"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cin-car in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
           "index": 4,
@@ -1286,7 +1286,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (This operation was aborted)"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
           "index": 4,
@@ -1596,7 +1596,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (This operation was aborted)"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
           "index": 4,
@@ -2730,8 +2730,8 @@
       "estimatedEndTime": "2026-12-20T23:30:00.000Z",
       "date": "20/12/2026",
       "time": "19:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2836,8 +2836,8 @@
       "estimatedEndTime": "2026-12-20T22:30:00.000Z",
       "date": "20/12/2026",
       "time": "19:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -3015,8 +3015,8 @@
       "estimatedEndTime": "2026-12-20T21:20:00.000Z",
       "date": "20/12/2026",
       "time": "19:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

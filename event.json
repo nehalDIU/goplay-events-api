@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T17:45:30.021Z",
+  "updatedAt": "2026-12-20T17:50:30.716Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 170,
+  "playlistEntries": 180,
   "counts": {
-    "total": 91,
+    "total": 90,
     "live": 14,
-    "upcoming": 56,
+    "upcoming": 55,
     "ended": 21,
     "unknown": 0
   },
-  "total": 70,
+  "total": 69,
   "events": [
     {
       "id": "evt_92978569a6fb",
@@ -2193,40 +2193,6 @@
       ]
     },
     {
-      "id": "evt_f8e1f9965c08",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Liga Portugal Betclic",
-      "teamA": "CF Estrela Amadora",
-      "teamB": "CS Marítimo",
-      "match": "CF Estrela Amadora vs CS Marítimo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3007/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTime": "2026-12-20T18:00:00.000Z",
-      "endTime": "2026-12-20T20:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T20:20:00.000Z",
-      "date": "20/12/2026",
-      "time": "18:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_f8e1f9965c08/streams",
-      "startLocal": "2026-12-21 00:00",
-      "startLocalIso": "2026-12-21T00:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-21 02:20",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
-    },
-    {
       "id": "evt_d0ad76814d58",
       "category": "Boxing",
       "categoryLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
@@ -2392,8 +2358,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "PLAYZTV Live [FHD]",
         "PlayZTV Live",
+        "PLAYZTV Live [FHD]",
         "HD SERVER"
       ],
       "hasStreams": true,
@@ -2406,6 +2372,26 @@
       "streams": [
         {
           "index": 1,
+          "name": "PlayZTV Live",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63070/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2422,25 +2408,6 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cin-car in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 2,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
         },
         {
           "index": 3,
@@ -2486,8 +2453,13 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PLAYZ TV Live",
+        "PLAYZTV Live [FHD]",
+        "PlayZTV Live",
+        "HD SERVER"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_27a64d445e40/streams",
       "startLocal": "2026-12-21 00:00",
@@ -2498,16 +2470,15 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=246a4e5605cff4725623732406dbffff3bd4367b-5d-1797816696-1797762696",
+          "name": "PLAYZ TV Live",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63074/load-playlist",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=canal9mx",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMEdpYW50cyUyMHZzJTIwQ2xldmVsYW5kJTIwQnJvd25z",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -2516,6 +2487,67 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "PLAYZTV Live [FHD]",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-20/cle-nyg",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "tag": "----no---",
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 3,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "tag": "----no---",
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63037/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },
@@ -2545,7 +2577,9 @@
       "streamNames": [
         "TSN SPORTS - AQ",
         "PlayZTV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "HD SERVER",
+        "HD SERVER 2"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_3deba2b70685/streams",
@@ -2581,10 +2615,12 @@
         {
           "index": 2,
           "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63072/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -2594,8 +2630,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
+          "playable": true
         },
         {
           "index": 3,
@@ -2615,6 +2650,46 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/mia-gb in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63035/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "HD SERVER 2",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pl.playlist6.space/playlist/63035/simplefuturetower92/caxi",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -2740,7 +2815,9 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "PLAYZTV Live [FHD]",
-        "PlayZTV Live"
+        "PlayZTV Live",
+        "HD SERVER",
+        "HD SERVER 2"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_1e1ac5b39dd3/streams",
@@ -2787,6 +2864,46 @@
           },
           "playable": false,
           "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 3,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63050/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER 2",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pl.playlist6.space/playlist/63050/simplefuturetower92/caxi",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -2816,6 +2933,7 @@
       "streamNames": [
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
+        "HD SERVER",
         "HD SERVER"
       ],
       "hasStreams": true,
@@ -2883,6 +3001,26 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -2910,6 +3048,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PLAYZ TV LIVE",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
         "HD SERVER"
@@ -2924,6 +3063,26 @@
       "streams": [
         {
           "index": 1,
+          "name": "PLAYZ TV LIVE",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63071/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2942,7 +3101,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/no-tb in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2961,7 +3120,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3007,8 +3166,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "Sky Top Event- AQ",
-        "PLAYZTV Live [FHD]",
         "PlayZTV Live",
+        "PLAYZTV Live [FHD]",
         "HD SERVER"
       ],
       "hasStreams": true,
@@ -3046,6 +3205,26 @@
         },
         {
           "index": 2,
+          "name": "PlayZTV Live",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63074/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -3062,25 +3241,6 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/jax-hou in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 3,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
         },
         {
           "index": 4,

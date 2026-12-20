@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T22:55:26.548Z
+#EXT-X-UPDATED: 2026-12-20T23:00:44.177Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -44,27 +44,6 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/ycccaaa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[LIVE] Brooklyn Nets vs Washington Wizards - NBA NETS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Brooklyn Nets vs Washington Wizards - NBA NETS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://digitalstream.nba.com/s/q/iq__4JPrgZyHrKPthyYaXtFfGdSGg5jD/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[LIVE] Brooklyn Nets vs Washington Wizards - NBA WIZARDS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Brooklyn Nets vs Washington Wizards - NBA WIZARDS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://digitalstream.nba.com/s/q/iq__22JRkwQvJk5FJ1nwqeipw5a9BCiD/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[LIVE] Brooklyn Nets vs Washington Wizards - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Brooklyn Nets vs Washington Wizards - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[LIVE] Brooklyn Nets vs Washington Wizards - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Brooklyn Nets vs Washington Wizards - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live200.kravonstreamdelivery.com/live/channel27.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[LIVE] Toronto Raptors vs Houston Rockets - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Toronto Raptors vs Houston Rockets - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -310,37 +289,39 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce
 
-#EXTINF:-1 tvg-id="evt_aeafa39ab0ba" tvg-name="[UPCOMING 2026-12-21 05:00] Miami Heat vs Sacramento Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 05:00] Miami Heat vs Sacramento Kings - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTINF:-1 tvg-id="evt_aeafa39ab0ba" tvg-name="[LIVE] Miami Heat vs Sacramento Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Miami Heat vs Sacramento Kings - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-a4c0f4493f0de6651fd5.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/FAFAFAQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_aeafa39ab0ba" tvg-name="[UPCOMING 2026-12-21 05:00] Miami Heat vs Sacramento Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 05:00] Miami Heat vs Sacramento Kings - HD SERVER
+#EXTINF:-1 tvg-id="evt_aeafa39ab0ba" tvg-name="[LIVE] Miami Heat vs Sacramento Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Miami Heat vs Sacramento Kings - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=b7d0c3fc4db21608da3e71cb9c2f155f&wsABSTime=1797841451|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_aeafa39ab0ba" tvg-name="[UPCOMING 2026-12-21 05:00] Miami Heat vs Sacramento Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 05:00] Miami Heat vs Sacramento Kings - HD SERVER
+#EXTINF:-1 tvg-id="evt_aeafa39ab0ba" tvg-name="[LIVE] Miami Heat vs Sacramento Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Miami Heat vs Sacramento Kings - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live200.kravonstreamdelivery.com/live/channel27.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_bc2e6c6d6097" tvg-name="[UPCOMING 2026-12-21 05:00] Cleveland Cavaliers vs Utah Jazz - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 05:00] Cleveland Cavaliers vs Utah Jazz - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTINF:-1 tvg-id="evt_bc2e6c6d6097" tvg-name="[LIVE] Cleveland Cavaliers vs Utah Jazz - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Cleveland Cavaliers vs Utah Jazz - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-e8c490e46b91ed299ac6.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/FAFAFA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_bc2e6c6d6097" tvg-name="[UPCOMING 2026-12-21 05:00] Cleveland Cavaliers vs Utah Jazz - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 05:00] Cleveland Cavaliers vs Utah Jazz - HD SERVER
+#EXTINF:-1 tvg-id="evt_bc2e6c6d6097" tvg-name="[LIVE] Cleveland Cavaliers vs Utah Jazz - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Cleveland Cavaliers vs Utah Jazz - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel66/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1.quickscoreboardz.com/live/channel66.flv?wsSecret=e5944926aba3ad124a9e2d7d48b3dbae&wsABSTime=1797841342|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel66/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_c990524e92af" tvg-name="[UPCOMING 2026-12-21 05:00] Buffalo Sabres vs Los Angeles Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 05:00] Buffalo Sabres vs Los Angeles Kings - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_c990524e92af" tvg-name="[LIVE] Buffalo Sabres vs Los Angeles Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Buffalo Sabres vs Los Angeles Kings - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sportsbite.org
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T21:10:29.470Z
+#EXT-X-UPDATED: 2026-12-20T21:15:33.171Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -19,28 +19,6 @@ https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/LOLOLOLOLO.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - FOX NFL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=dbbcbd86efc0fb5853db8730158251e8:ddfb1885a1248ba17719bb22b16de3ae
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8thiaicenr/out/v1/a396a08838354546b7e01f14a40424dc/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=05e8ba50b867b2717f904c1f983337ac:ca563d583d9a2b9acea48a2f771e2b26
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kavdr9d0ww/out/v1/e4e095afdddb4e2d87c9f6c711a92b98/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63070/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63038/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - FOX NFL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -91,28 +69,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63050/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - FOX NFL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e86c9b2e4e34f6390efdfc8b831ea56e:f3315e9abc22589e273851f4bafb8f81
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e2tb15igsw/out/v1/fd4de358a6b540c783e52f5aa501ce25/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63058/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - FOX NFL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

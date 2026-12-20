@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T17:40:30.340Z",
+  "updatedAt": "2026-12-20T17:45:30.021Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 168,
+  "playlistEntries": 170,
   "counts": {
     "total": 91,
     "live": 14,
@@ -2643,7 +2643,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "PlayZTV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "FHD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_fe5a41249d15/streams",
@@ -2656,10 +2657,12 @@
         {
           "index": 1,
           "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63075/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -2669,8 +2672,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
+          "playable": true
         },
         {
           "index": 2,
@@ -2689,8 +2691,27 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 3,
+          "name": "FHD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63047/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

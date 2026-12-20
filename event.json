@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T17:25:38.187Z",
+  "updatedAt": "2026-12-20T17:30:13.794Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 159,
+  "playlistEntries": 164,
   "counts": {
     "total": 91,
-    "live": 10,
-    "upcoming": 60,
+    "live": 14,
+    "upcoming": 56,
     "ended": 21,
     "unknown": 0
   },
@@ -1751,12 +1751,13 @@
       "estimatedEndTime": "2026-12-20T19:50:00.000Z",
       "date": "20/12/2026",
       "time": "17:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "LALIGA TV AQ",
         "D Sports ES - AQ"
       ],
       "hasStreams": true,
@@ -1769,6 +1770,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "LALIGA TV AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c",
+            "kid": "86783c4631cb937e6ab6b3a266b4fd32",
+            "key": "a7e3fc71338c99ae2e0db1ca570e2c7c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "D Sports ES - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1812,14 +1836,19 @@
       "estimatedEndTime": "2026-12-20T19:50:00.000Z",
       "date": "20/12/2026",
       "time": "17:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS - AQ",
         "beIN SPORTS - AQ",
-        "PREMIER SPORTS - AQ"
+        "PREMIER SPORTS - AQ",
+        "PlayZTV Live",
+        "ESPN DEPORTES HD",
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_dc31f7bf1fc4/streams",
@@ -1831,6 +1860,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wzxdquqw8q/out/v1/0fdf9c41f5954580a21d7d76aca1a47b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "87421dac5e17c4701bcf60296fff3f11:2c8899a5846205797283c1522bf1756f",
+            "kid": "87421dac5e17c4701bcf60296fff3f11",
+            "key": "2c8899a5846205797283c1522bf1756f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "beIN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1853,7 +1905,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PREMIER SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1865,6 +1917,85 @@
             "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 5,
+          "name": "ESPN DEPORTES HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63060/load-playlist-multi?",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565673_gqzm.m3u8?auth_key=1797790705-0-0-b6baf77e52192d80a86bbceab0ba6b3e&token=7a44014b31c9035d&device=4&platform=rrty",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/L777AAAAQQQQAQ.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -1895,8 +2026,8 @@
       "estimatedEndTime": "2026-12-20T19:50:00.000Z",
       "date": "20/12/2026",
       "time": "17:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -1954,8 +2085,8 @@
       "estimatedEndTime": "2026-12-20T19:50:00.000Z",
       "date": "20/12/2026",
       "time": "17:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

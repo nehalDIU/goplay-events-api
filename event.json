@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:35:24.226Z",
+  "updatedAt": "2026-12-20T18:55:26.962Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 168,
@@ -1164,7 +1164,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cin-car in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cin-car in a WebView (This operation was aborted)"
         },
         {
           "index": 4,
@@ -1286,7 +1286,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (This operation was aborted)"
         },
         {
           "index": 4,
@@ -1596,7 +1596,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (This operation was aborted)"
         },
         {
           "index": 4,

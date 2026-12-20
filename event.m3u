@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T17:55:32.906Z
+#EXT-X-UPDATED: 2026-12-20T18:00:45.339Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -57,84 +57,6 @@ https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_fa13a18776d0" tvg-name="[LIVE] Colombe FC vs Orlando Pirates - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1054/image/dark" group-title="Live Events - Football", [LIVE] Colombe FC vs Orlando Pirates - BEIN SPORTS EN AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=6fb0ddc7e384e78dea1868457c21fc7d:88f26e97ed7f41070644f8519fd4d2ae
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnypecepsc/out/v1/0cb42f7039694b3199d1cd2cba7a5ddb/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_fa13a18776d0" tvg-name="[LIVE] Colombe FC vs Orlando Pirates - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1054/image/dark" group-title="Live Events - Football", [LIVE] Colombe FC vs Orlando Pirates - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_03a5876b4055" tvg-name="[LIVE] Al Ahly FC vs Raja Club Athletic - BEIN XTRA EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1115/image/dark" group-title="Live Events - Football", [LIVE] Al Ahly FC vs Raja Club Athletic - BEIN XTRA EN AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="evt_03a5876b4055" tvg-name="[LIVE] Al Ahly FC vs Raja Club Athletic - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1115/image/dark" group-title="Live Events - Football", [LIVE] Al Ahly FC vs Raja Club Athletic - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - FOX SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - FOX SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - DAZN DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/4s6lsi6q9h/out/v1/9a3c984a2d6f4cd1850c2e25d9fd4eac/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - FOX DEPORTES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - FOX DEPORTES - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - SportDigital Fussball" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - SportDigital Fussball
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_876896631ec3" tvg-name="[LIVE] Beşiktaş JK vs Çaykur Rizespor - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark" group-title="Live Events - Football", [LIVE] Beşiktaş JK vs Çaykur Rizespor - BEIN SPORTS EN AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_876896631ec3" tvg-name="[LIVE] Beşiktaş JK vs Çaykur Rizespor - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark" group-title="Live Events - Football", [LIVE] Beşiktaş JK vs Çaykur Rizespor - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_8a0801cf5665" tvg-name="[LIVE] Palermo vs Virtus Entella - LAB AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Palermo vs Virtus Entella - LAB AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=17c31e98c019d6db3aeeca35768db8ab:3b1272368cfae826cb5aac157d03fad0
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/farzotsgl7/out/v1/742084ae11bc4ea3ba30538b4b80eae8/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_8a0801cf5665" tvg-name="[LIVE] Palermo vs Virtus Entella - FOX SOCCER PLUS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Palermo vs Virtus Entella - FOX SOCCER PLUS HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
-https://hoast-plm.shop/playztv/links.php?id=foxsoccer.mpd
-
-#EXTINF:-1 tvg-id="evt_8a0801cf5665" tvg-name="[LIVE] Palermo vs Virtus Entella - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Palermo vs Virtus Entella - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=0d93d77ff1bc2737826065fab74f2ce4&wsABSTime=1797824210|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_8a0801cf5665" tvg-name="[LIVE] Palermo vs Virtus Entella - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Palermo vs Virtus Entella - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/K444AAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -392,150 +314,150 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mp
 #KODIPROP:inputstream.adaptive.license_key=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd
 
-#EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[UPCOMING 2026-12-21 00:00] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [UPCOMING 2026-12-21 00:00] Jarrell Miller vs Tony Yoka - DAZN AQ
+#EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/out/v1/dcedefedc735415a9f9d36d3d3016629/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=5e1e238ed34f8fc18c2f195abc9bac7a:bc05a48d6621d3b7e99a519296d5d55f
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1/fedadd873ceb4e3eba43361dc51d67e8/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[UPCOMING 2026-12-21 00:00] Jarrell Miller vs Tony Yoka - SD STREAM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [UPCOMING 2026-12-21 00:00] Jarrell Miller vs Tony Yoka - SD STREAM
+#EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - SD STREAM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/NGGG.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live
+#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63070/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - HD SERVER
+#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63038/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[UPCOMING 2026-12-21 00:00] New York Giants vs Cleveland Browns - PLAYZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] New York Giants vs Cleveland Browns - PLAYZ TV Live
+#EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[LIVE] New York Giants vs Cleveland Browns - PLAYZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] New York Giants vs Cleveland Browns - PLAYZ TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63074/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[UPCOMING 2026-12-21 00:00] New York Giants vs Cleveland Browns - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] New York Giants vs Cleveland Browns - HD SERVER
+#EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[LIVE] New York Giants vs Cleveland Browns - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] New York Giants vs Cleveland Browns - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63037/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - PlayZTV Live
+#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63072/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - HD SERVER
+#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63035/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - HD SERVER 2" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Green Bay Packers vs Miami Dolphins - HD SERVER 2
+#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER 2" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - HD SERVER 2
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/63035/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[UPCOMING 2026-12-21 00:00] Washington Commanders vs Atlanta Falcons - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Washington Commanders vs Atlanta Falcons - PlayZTV Live
+#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63075/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[UPCOMING 2026-12-21 00:00] Washington Commanders vs Atlanta Falcons - FHD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Washington Commanders vs Atlanta Falcons - FHD STREAM
+#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - FHD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - FHD STREAM
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63047/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[UPCOMING 2026-12-21 00:00] Washington Commanders vs Atlanta Falcons - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Washington Commanders vs Atlanta Falcons - HD STREAM
+#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://s5.crisphd.top/auth/80.m3u8?token=yGZoxAMAjR373CAXMpWS6yzDIhUzmTox9injpVx1Pt0xKhh6ud-yjrj1vgGIJ3ajlY8oPompkNic3nP6s53HWspwgH1nxDOLhhIBvCzvpsnKAEd_cqpvLWI0CDTHVFHRXWJk3l9dCE1_Q3-nNI_CRKhOc2HnyTW7nNlhYdljx1ZOBzX1drDN5WY2yFK9var8rHDxjO9AvLe5ATvL74nCVEIhY9TIICzpV9dsGR1CcSgGjrqg7shOFT8h6aF87RJ_lNmljnVLhNbQK1EBv2OVKnxThLzkyYhSbTiQrIjHd4C15ZWky7MB0AWZYMkiVlu3cOZhVM92QPvhgP2Rt7hL6fbPiuILqwfnxoi892FE9YSevPiqX-cMIS1rw7ofdeLoM8PhfEOXeDmH8HTdBn5zHdVvCxOsqy75REraEcj7hlox4miyKPHMmYjhV47w6-V0e1dAUnwYkXvJYdK9qQadDFoeLoCHFgsEzgSiV9ePaW9X-FGe5Z94idNkt22eYWedZ2f6IjVXZ10cYfJaYdPLEx_xNPOeoL_5qULK07Q97SsYF2JmI1et0Xr-opV6P_JxlcKKRznqSJ-OwzIiTvNa0HWTA3cROmRgkQ0MJ6AbYrP0XXvJQmKuAODjnvjdQjQGiuTXBCU8BsAyci01RS_39pgsJzn03ZeTVVVXLgeP8RM
 
-#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[UPCOMING 2026-12-21 00:00] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER
+#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63050/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[UPCOMING 2026-12-21 00:00] Tennessee Titans vs Indianapolis Colts - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Tennessee Titans vs Indianapolis Colts - HD SERVER
+#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63058/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[UPCOMING 2026-12-21 00:00] Tennessee Titans vs Indianapolis Colts - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Tennessee Titans vs Indianapolis Colts - HD SERVER
+#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[UPCOMING 2026-12-21 00:00] Tampa Bay Buccaneers vs New Orleans Saints - PLAYZ TV LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Tampa Bay Buccaneers vs New Orleans Saints - PLAYZ TV LIVE
+#EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - PLAYZ TV LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - PLAYZ TV LIVE
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63071/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[UPCOMING 2026-12-21 00:00] Tampa Bay Buccaneers vs New Orleans Saints - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Tampa Bay Buccaneers vs New Orleans Saints - HD SERVER
+#EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63045/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[UPCOMING 2026-12-21 00:00] Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ
+#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[LIVE] Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[UPCOMING 2026-12-21 00:00] Houston Texans vs Jacksonville Jaguars - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Houston Texans vs Jacksonville Jaguars - PlayZTV Live
+#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[LIVE] Houston Texans vs Jacksonville Jaguars - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Houston Texans vs Jacksonville Jaguars - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63074/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[UPCOMING 2026-12-21 00:00] Houston Texans vs Jacksonville Jaguars - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Houston Texans vs Jacksonville Jaguars - HD SERVER
+#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[LIVE] Houston Texans vs Jacksonville Jaguars - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Houston Texans vs Jacksonville Jaguars - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63043/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[UPCOMING 2026-12-21 00:00] NFL REDZONE - REDZONE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] NFL REDZONE - REDZONE - AQ
+#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - REDZONE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - REDZONE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[UPCOMING 2026-12-21 00:00] NFL REDZONE - REDZONE FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] NFL REDZONE - REDZONE FHD
+#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - REDZONE FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - REDZONE FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[UPCOMING 2026-12-21 00:00] NFL REDZONE - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] NFL REDZONE - PlayZTV Live
+#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/62551/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[UPCOMING 2026-12-21 00:00] NFL REDZONE - SKY MIX DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] NFL REDZONE - SKY MIX DE AQ
+#EXTINF:-1 tvg-id="evt_78b865968e4a" tvg-name="[LIVE] NFL REDZONE - SKY MIX DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image" group-title="Live Events - American football", [LIVE] NFL REDZONE - SKY MIX DE AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[UPCOMING 2026-12-21 00:00] Boston Bruins vs Philadelphia Flyers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 00:00] Boston Bruins vs Philadelphia Flyers - SD STREAM
+#EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[LIVE] Boston Bruins vs Philadelphia Flyers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Boston Bruins vs Philadelphia Flyers - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fcf978b3-b1b0-4d18-b993-22120702a119/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[UPCOMING 2026-12-21 00:00] Boston Bruins vs Philadelphia Flyers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 00:00] Boston Bruins vs Philadelphia Flyers - HD SERVER
+#EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[LIVE] Boston Bruins vs Philadelphia Flyers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Boston Bruins vs Philadelphia Flyers - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63063/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36

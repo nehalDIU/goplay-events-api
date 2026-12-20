@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T18:00:45.339Z",
+  "updatedAt": "2026-12-20T18:05:26.132Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 166,
+  "playlistEntries": 167,
   "counts": {
     "total": 85,
     "live": 20,
@@ -2410,6 +2410,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
         "HD SERVER",
@@ -2425,6 +2426,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187",
+            "kid": "e50aff6d1dd1cdab43cfdb4fb07b9a0b",
+            "key": "1e6c3613e9b9e0c6c575d6fa2986c187",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2443,7 +2467,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/ind-ten in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2462,7 +2486,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2482,7 +2506,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",

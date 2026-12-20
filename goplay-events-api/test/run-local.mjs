@@ -61,20 +61,31 @@ let allEvents = [];
   assert(allEvents.length > 50, "expected > 50 visible events, got " + allEvents.length);
   assert(new Set(allEvents.map((e) => e.id)).size === allEvents.length, "event ids unique");
 
-  const atalanta = allEvents.find((e) => e.teamA === "Atalanta" && e.category === "Football");
-  assert(atalanta, "Atalanta event found");
+  const sample =
+    allEvents.find((e) => e.teamA === "Atalanta") ||
+    allEvents.find((e) => e.category === "Football") ||
+    allEvents[0];
+  assert(sample, "sample event found");
   console.log("sample:", JSON.stringify({
-    id: atalanta.id,
-    category: atalanta.category,
-    eventName: atalanta.eventName,
-    match: atalanta.match,
-    startTime: atalanta.startTime,
-    endTime: atalanta.endTime,
-    estimatedEndTime: atalanta.estimatedEndTime,
-    status: atalanta.status,
-    streamsEndpoint: atalanta.streamsEndpoint,
+    id: sample.id,
+    category: sample.category,
+    eventName: sample.eventName,
+    match: sample.match,
+    date: sample.date,
+    time: sample.time,
+    startTime: sample.startTime,
+    endTime: sample.endTime,
+    estimatedEndTime: sample.estimatedEndTime,
+    status: sample.status,
+    streamsEndpoint: sample.streamsEndpoint,
   }, null, 2));
-  assert(atalanta.startTime === "2026-12-17T20:00:00.000Z", "upstream time treated as UTC (20:00Z)");
+  const [sd, sm, sy] = sample.date.split("/").map(Number);
+  const [sh, smi, ssec] = sample.time.split(":").map(Number);
+  const expectedStart = new Date(Date.UTC(sy, sm - 1, sd, sh, smi, ssec)).toISOString();
+  assert(sample.startTime === expectedStart, `upstream date/time treated as UTC (${sample.date} ${sample.time} -> ${expectedStart})`);
+  if (sample.category === "Football") {
+    assert(sample.categoryLogo, "Football logo loaded from event_cats.txt (classic payload format)");
+  }
 
   // Verify status computation on every event
   const now = Date.now();
@@ -118,9 +129,10 @@ section("Events filters / shortcuts / timezone");
   assert(search.res.status === 200, "search 200");
   console.log("search 'arsenal':", search.json.data.length);
 
-  const range = await call("/api/v1/events?from=2026-12-17&to=2026-12-17&limit=500");
-  assert(range.res.status === 200 && range.json.data.length > 0 && range.json.data.every((e) => e.startTime.startsWith("2026-12-17")), "from/to filter");
-  console.log("UTC date 2026-12-17 count:", range.json.data.length);
+  const sampleUtcDate = allEvents.find((e) => e.startTime)?.startTime.slice(0, 10);
+  const range = await call(`/api/v1/events?from=${sampleUtcDate}&to=${sampleUtcDate}&limit=500`);
+  assert(range.res.status === 200 && range.json.data.length > 0 && range.json.data.every((e) => e.startTime.startsWith(sampleUtcDate)), "from/to filter");
+  console.log("UTC date", sampleUtcDate, "count:", range.json.data.length);
 
   const paged = await call("/api/v1/events?limit=5&offset=2");
   assert(paged.json.data.length === 5 && paged.json.meta.pagination.offset === 2, "pagination");

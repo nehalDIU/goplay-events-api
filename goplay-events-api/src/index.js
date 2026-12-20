@@ -8,7 +8,9 @@
  * Deploy:  wrangler deploy   (or upload src/index.js as an ES module Worker)
  */
 
-const UPSTREAM_BASE = "https://create-image-ai.fun/";
+// Live PlayZ upstream discovered from the app's Firebase Remote Config
+// (the previous create-image-ai.fun host is blocked by Cloudflare with HTTP 403).
+const UPSTREAM_BASE = "https://adsaddaa.shop/";
 const UPSTREAM_UA = "okhttp/4.12.0";
 
 // Reversed from libnative-lib.so (Px.app) for this APK signing certificate.
@@ -220,9 +222,14 @@ async function decryptCipherBytesPx(cipherBytes) {
 }
 
 /**
- * Reverse of Px.app (classic + BA@GB-wrapped variants):
- *   Classic: Base64 -> swap pairs -> reverse -> Base64 -> AES-128-CBC
- *   Wrapped: swap pairs -> reverse -> Base64 -> strip "BA@GB" -> Base64 -> swap pairs -> reverse -> Base64 -> AES-128-CBC
+ * Reverse of PlayZ TV payload encryption (two formats are live at once):
+ *
+ *  Classic (e.g. event_cats.txt):
+ *    Base64 -> swap adjacent bytes -> reverse -> Base64 -> AES-128-CBC
+ *
+ *  Interceptor-wrapped (current events/categories/sports/highlights):
+ *    swap adjacent chars -> reverse -> Base64 -> strip "BA@GB" trailer
+ *    -> classic pipeline above (AES-128-CBC with certificate-derived key)
  */
 async function decryptPayload(rawText) {
   const trimmed = String(rawText || "").trim();
@@ -237,9 +244,10 @@ async function decryptPayload(rawText) {
   } catch (classicErr) {
     try {
       const mid = bytesToLatin1(base64ToBytes(swapPairsAndReverseAscii(trimmed)));
-      const stripped = mid.endsWith("BA@GB") ? mid.slice(0, -5) : mid;
-      const s2 = bytesToLatin1(base64ToBytes(stripped));
-      const cipherBytes = base64ToBytes(swapPairsAndReverseAscii(s2));
+      if (!mid.endsWith("BA@GB")) throw new Error("Missing BA@GB trailer");
+      const stage1 = mid.slice(0, -5);
+      const bytes = swapPairsAndReverseBytes(base64ToBytes(stage1));
+      const cipherBytes = base64ToBytes(bytesToLatin1(bytes));
       return await decryptCipherBytesPx(cipherBytes);
     } catch (_) {
       throw classicErr;

@@ -10,13 +10,13 @@ and resolves stream entries on demand.
 | **Live base URL** | `https://goplay-events-api.nehaldiu.workers.dev` |
 | **Worker name** | `goplay-events-api` |
 | **Cloudflare account** | `Nehaldiu@gmail.com's Account` (`aa99ddc40153ab1ceab9f2b9f26b2c85`) |
-| **Upstream** | `https://create-image-ai.fun/` (`User-Agent: okhttp/4.12.0`) |
+| **Upstream** | `https://adsaddaa.shop/` (`User-Agent: okhttp/4.12.0`) |
 | **Auth** | Open by default. Optional `API_KEY` secret â†’ `X-API-Key` header |
 | **Source** | `src/index.js` (ES module Worker, zero npm dependencies) |
 
-> Live snapshot check at **2026-12-17 12:59 UTC (18:59 Dhaka)**: 74 visible events
-> (5 live, 52 upcoming, 17 ended), 39 visible sports categories, 157 channels under
-> "Sports", 107 visible TV categories, 58 visible highlights, 39 event categories.
+> Live snapshot check at **2026-12-20 16:07 UTC (22:07 Dhaka)**: 106 visible events
+> (24 live, 55 upcoming, 27 ended), 39 visible sports categories, 110 visible TV categories,
+> 36 visible highlights, 39 event categories.
 
 ---
 
@@ -299,10 +299,11 @@ Cloudflare Worker  goplay-events-api.nehaldiu.workers.dev
         â”œâ”€ edge/memory cache (events 15s, streams 30s, static lists 5min)
         â”‚
         â–¼  HTTPS GET, User-Agent: okhttp/4.12.0, cache-busted
-https://create-image-ai.fun/{events.txt | event_cats.txt | sports.txt |
-                             categories.txt | highlights.txt |
-                             pro/*.txt | channels/*.txt | prohighighlts/*.txt}
-        â”‚  encrypted text/plain (Base64 outer transform + AES-128-CBC)
+https://adsaddaa.shop/{events.txt | event_cats.txt | sports.txt |
+                           categories.txt | highlights.txt |
+                           pro/*.txt | channels/*.txt | prohighighlts/*.txt}
+        â”‚  encrypted text/plain (current interceptor-wrapped format or classic
+        â”‚  Base64 transform, both AES-128-CBC with certificate-derived key)
         â–¼
 Worker decrypts with Web Crypto (same Px.app algorithm), parses JSON,
 normalizes field names, converts naive UTC date/time â†’ ISO-8601 UTC,
@@ -330,13 +331,19 @@ Real-time behavior:
 
 ### Encryption (already implemented in the Worker)
 
-Reverse-engineered from `libnative-lib.so` (`Px.app`) and the APK signing certificate:
+Reverse-engineered from `libnative-lib.so` (`Px.app`) + OkHttp interceptor `Lnf/b.b`
+and the APK signing certificate. Two payload formats are currently served by the same host
+and the Worker auto-detects both:
 
-1. Outer transform: standard Base64 decode â†’ swap adjacent bytes â†’ reverse string â†’ standard Base64 decode.
-2. AES-128-CBC decrypt + PKCS#7 unpad.
-3. Key: `cz14RStkN01PVE5w` (derived from `SHA-256(META-INF/PLAYZ-AL.RSA cert DER)` â†’ Base64 â†’
+1. **Classic format** (`event_cats.txt`): standard Base64 decode â†’ swap adjacent bytes â†’
+   reverse bytes â†’ standard Base64 decode.
+2. **Interceptor-wrapped format** (`events.txt`, `categories.txt`, `sports.txt`,
+   `highlights.txt`): swap adjacent characters â†’ reverse string â†’ standard Base64 decode â†’
+   verify and strip the trailing `BA@GB` marker â†’ apply the classic pipeline to the result.
+3. AES-128-CBC decrypt + PKCS#7 unpad.
+4. Key: `cz14RStkN01PVE5w` (derived from `SHA-256(META-INF/PLAYZ-AL.RSA cert DER)` â†’ Base64 â†’
    reverse â†’ swap adjacent pairs â†’ Base64 â†’ first 16 bytes); IV: `WTlEvckd2UR41sdk`.
-4. The key is derived from this APK's signing certificate. If PlayZ TV re-signs the APK, the key
+5. The key is derived from this APK's signing certificate. If PlayZ TV re-signs the APK, the key
    and ciphertext change; update `KEY_ASCII` in `src/index.js` then redeploy.
 
 ---

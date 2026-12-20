@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
 PlayZ TV (com.playz.tv v2.6) API helper - fetch/decrypt live events & streams.
+Supports both the current interceptor-wrapped payloads and the classic format
+(still used by event_cats.txt).
 
 Usage:
   python playz_live.py live
@@ -27,7 +29,7 @@ import urllib.request
 
 from Crypto.Cipher import AES
 
-BASE_URL = "https://create-image-ai.fun/"
+BASE_URL = "https://adsaddaa.shop/"
 UA = "okhttp/4.12.0"
 KEY = b"cz14RStkN01PVE5w"
 IV = b"WTlEvckd2UR41sdk"
@@ -39,13 +41,23 @@ def http_get(url, timeout=30):
         return resp.read()
 
 
-def decrypt_payload(raw: bytes) -> bytes:
-    # Base64 -> swap adjacent pairs -> reverse -> Base64 -> AES-128-CBC/PKCS7
-    s = base64.b64decode(raw.strip()).decode("latin1")
+def _b64_decode(data) -> bytes:
+    if isinstance(data, str):
+        data = data.encode("latin1")
+    data = data.strip()
+    pad = (-len(data)) % 4
+    if pad:
+        data += b"=" * pad
+    return base64.b64decode(data)
+
+
+def _decrypt_classic(raw) -> bytes:
+    # Base64 -> swap adjacent bytes -> reverse -> Base64 -> AES-128-CBC/PKCS7
+    s = _b64_decode(raw).decode("latin1")
     a = list(s)
     for i in range(0, len(a) - 1, 2):
         a[i], a[i + 1] = a[i + 1], a[i]
-    ct = base64.b64decode("".join(a)[::-1])
+    ct = _b64_decode("".join(a)[::-1])
     if not ct or len(ct) % 16:
         raise ValueError("bad ciphertext length")
     pt = AES.new(KEY, AES.MODE_CBC, IV).decrypt(ct)
@@ -53,6 +65,31 @@ def decrypt_payload(raw: bytes) -> bytes:
     if pad < 1 or pad > 16 or pt[-pad:] != bytes([pad]) * pad:
         raise ValueError("bad PKCS7 padding (wrong key or data)")
     return pt[:-pad]
+
+
+def decrypt_payload(raw: bytes) -> bytes:
+    """Decrypt both classic and current interceptor-wrapped upstream payloads.
+
+    Current payloads: swap adjacent chars -> reverse -> Base64 -> strip 'BA@GB'
+    -> classic pipeline. Older payloads (still used by event_cats.txt) decrypt
+    directly with the classic pipeline.
+    """
+    text = raw.decode("utf-8", "replace").strip()
+    if text.startswith("[") or text.startswith("{"):
+        return text.encode("utf-8")
+    try:
+        return _decrypt_classic(raw)
+    except Exception as classic_err:
+        try:
+            a = list(text)
+            for i in range(0, len(a) - 1, 2):
+                a[i], a[i + 1] = a[i + 1], a[i]
+            stage1 = _b64_decode("".join(a)[::-1]).decode("utf-8")
+            if not stage1.endswith("BA@GB"):
+                raise ValueError("missing BA@GB trailer")
+            return _decrypt_classic(stage1[:-5].encode("utf-8"))
+        except Exception:
+            raise classic_err
 
 
 def fetch_json(path: str):

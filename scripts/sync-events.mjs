@@ -218,11 +218,17 @@ const streamResults = await mapLimit(rawEvents, STREAM_CONCURRENCY, async (ev) =
 });
 
 let streamErrors = 0;
+const apiOrigin = new URL(API_URL).origin;
 const events = rawEvents.map((ev, i) => {
   const res = streamResults[i] || { streams: [], error: "missing stream result" };
   if (res.error) streamErrors++;
+  const streamsEndpoint =
+    ev.streamsEndpoint && ev.id
+      ? `${apiOrigin}/api/v1/events/${encodeURIComponent(ev.id)}/streams`
+      : ev.streamsEndpoint;
   return {
     ...ev,
+    ...(streamsEndpoint ? { streamsEndpoint } : {}),
     streams: res.streams || [],
     ...(res.error ? { streamsError: res.error } : {}),
   };

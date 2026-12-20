@@ -180,7 +180,7 @@ with 60 days of no activity. To force a run on time, use a free
 Alternative (repository dispatch): `POST https://api.github.com/repos/nehalDIU/goplay-events-api/dispatches`
 with body `{"event_type":"cron-refresh"}` and the same headers.
 
-> **Upstream notice:** PlayZ's current upstream domain (`create-image-ai.fun`) is blocked
-> by Cloudflare (HTTP 403). Until PlayZ provides a working upstream domain and
-> `UPSTREAM_BASE` in `goplay-events-api/src/index.js` is updated, runs report **DEGRADED**
-> and `event.json`/`event.m3u` keep their last good data.
+> **Upstream notice:** PlayZ TV's current live upstream is `https://adsaddaa.shop/`
+> (discovered from the app's Firebase Remote Config); the older `create-image-ai.fun` host is
+> blocked by Cloudflare with HTTP 403. The Worker supports both the current interceptor-wrapped
+> `.txt` payloads and the classic payload format still used by `event_cats.txt`.

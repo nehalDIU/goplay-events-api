@@ -74,8 +74,8 @@ const healthOk =
   health.body?.success === true &&
   health.body?.data?.status === "ok";
 
-// The Worker is up but cannot reach the upstream PlayZ feed (e.g. Cloudflare
-// blocks create-image-ai.fun with HTTP 403). Treat that as DEGRADED, not a
+// The Worker is up but cannot reach the upstream PlayZ feed (e.g. the old
+// create-image-ai.fun host returns HTTP 403). Treat that as DEGRADED, not a
 // failed run. Real Worker problems (unreachable, 5xx without UPSTREAM_UNREACHABLE)
 // still fail the run below.
 const upstreamOutage =

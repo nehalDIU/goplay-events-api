@@ -496,4 +496,4 @@ used for `counts`/`cache`.
 | ClearKey stream won't play in ExoPlayer | Use Shaka Player in a WebView or a ClearKey-capable Media3 setup; or pick a non-DRM stream. |
 | Wrong time shown | Use `startTime` (UTC ISO) and convert to local, or pass `tz=Asia/Dhaka` and use `startLocal`. |
 | 401 UNAUTHORIZED | An `API_KEY` secret is configured on the Worker; pass the same key to `GoGoPlayEventsClient(apiKey = "...")`. |
-| 503 on `/health?deep=1` | Upstream `create-image-ai.fun` is unreachable/changed; check Worker logs and the upstream host. |
+| 503 on `/health?deep=1` | Upstream `adsaddaa.shop` is unreachable/changed; check Worker logs and the upstream host. |

@@ -1,22 +1,27 @@
 # GoGoPlay Events API + PlayZ TV Helper
 
 Public workspace for the **GoGoPlay Events API** (Cloudflare Worker) and the **PlayZ TV
-live-events helper** (`playz_live.py`), plus a GitHub Actions automation that keeps
-[`event.json`](event.json) updated with the latest PlayZ TV active events (live + upcoming).
+scraper/helper** (`playz_live.py`). A GitHub Actions automation scrapes the active PlayZ TV
+events (live + upcoming) every 5 minutes and publishes:
+
+- [`event.json`](event.json) — all active events with resolved stream metadata
+- [`event.m3u`](event.m3u) — a ready-to-play IPTV M3U playlist of those events/streams
 
 | Project | What it is |
 |---|---|
-| [`event.json`](event.json) | Latest active PlayZ TV events (live + upcoming), refreshed by GitHub Actions every 5 minutes. |
+| [`event.json`](event.json) | Latest active PlayZ TV events (live + upcoming) with stream info, refreshed every 5 minutes. |
+| [`event.m3u`](event.m3u) | Latest playable M3U playlist (live events + upcoming matches), refreshed every 5 minutes. |
 | [`goplay-events-api/`](goplay-events-api/README.md) | Cloudflare Worker that decrypts and normalizes PlayZ TV sports events into a clean JSON API for the GoGoPlay Android app. Live at <https://goplay-events-api.nehaldiu.workers.dev>. |
 | [`playz_live.py`](playz_live.py) | Python CLI helper to list PlayZ TV live/upcoming events, resolve streams, and play them with ffplay/mpv/VLC. |
-| [`.github/workflows/events-automation.yml`](.github/workflows/events-automation.yml) | GitHub Actions automation: refreshes `event.json` every 5 minutes. |
+| [`.github/workflows/events-automation.yml`](.github/workflows/events-automation.yml) | GitHub Actions automation: scrapes events and refreshes `event.json` + `event.m3u` every 5 minutes. |
 
 ## Repository layout
 
 ```
 .
 ├── .github/workflows/events-automation.yml   # 5-minute GitHub Actions automation
-├── event.json                                # Latest active events (updated every 5 min)
+├── event.json                                # Latest active events + streams
+├── event.m3u                                 # Latest event M3U playlist
 ├── goplay-events-api/                        # Cloudflare Worker (events API source)
 │   ├── src/index.js                          # Worker source (decrypt + normalize)
 │   ├── test/run-local.mjs                    # Local integration tests
@@ -26,13 +31,29 @@ live-events helper** (`playz_live.py`), plus a GitHub Actions automation that ke
 │   ├── package.json
 │   └── wrangler.jsonc
 ├── playz_live.py                             # PlayZ TV Python helper
-├── scripts/sync-events.mjs                   # Fetches events and writes event.json
+├── scripts/sync-events.mjs                   # Scraper: writes event.json + event.m3u
+├── scripts/lib/m3u.mjs                       # M3U generator/helpers
 └── README.md
 ```
 
 ## Quick start
 
-**Read the latest events JSON (static, updated every 5 minutes):**
+**Use the M3U playlist** in VLC, TiviMate, OTT Navigator, Kodi, or any IPTV player
+(open as a network URL):
+
+```text
+https://raw.githubusercontent.com/nehalDIU/goplay-events-api/main/event.m3u
+```
+
+```powershell
+curl.exe "https://raw.githubusercontent.com/nehalDIU/goplay-events-api/main/event.m3u"
+```
+
+**Read the latest events JSON:**
+
+```text
+https://raw.githubusercontent.com/nehalDIU/goplay-events-api/main/event.json
+```
 
 ```powershell
 curl.exe "https://raw.githubusercontent.com/nehalDIU/goplay-events-api/main/event.json"
@@ -42,19 +63,58 @@ curl.exe "https://raw.githubusercontent.com/nehalDIU/goplay-events-api/main/even
 
 ```json
 {
-  "updatedAt": "2026-12-20T15:40:00.000Z",
+  "updatedAt": "2026-12-20T16:00:00.000Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
-  "counts": { "total": 74, "live": 5, "upcoming": 52, "ended": 17 },
+  "playlist": "event.m3u",
+  "playlistEntries": 120,
+  "counts": { "total": 74, "live": 5, "upcoming": 52, "ended": 17, "unknown": 0 },
   "total": 57,
-  "events": [ { "id": "evt_...", "status": "live" } ]
+  "events": [
+    {
+      "id": "evt_...",
+      "category": "Football",
+      "eventName": "Serie A",
+      "match": "Atalanta vs Roma",
+      "status": "live",
+      "startTime": "2026-12-20T20:00:00.000Z",
+      "startLocal": "2026-12-21 02:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "HD",
+          "type": "direct",
+          "url": "https://...",
+          "headers": { "User-Agent": "okhttp/4.12.0", "Referer": "https://..." },
+          "drm": null,
+          "playable": true
+        }
+      ]
+    }
+  ]
 }
 ```
 
-**Run the updater locally (same as the automation):**
+**Run the scraper locally (same as the automation):**
 
 ```powershell
 node scripts/sync-events.mjs
 ```
+
+**M3U format:** each entry has `#EXTINF` (`tvg-id`, `tvg-name`, `tvg-logo`,
+`group-title="Live Events - <category>"`), `#EXTVLCOPT` headers, `#KODIPROP` manifest/ClearKey
+tags, and a pipe-delimited header suffix on the URL for older players. Only resolved
+playable streams are included.
+
+**Playback notes:**
+
+- Direct/HLS streams play in normal IPTV players. ClearKey DASH streams need a
+  ClearKey-capable player (e.g. TiviMate/OTT Navigator/Kodi with adaptive inputstream);
+  plain VLC/ffplay cannot decrypt CENC DASH.
+- `sp`/`embed` resolver streams are resolved best-effort during the GitHub Actions run.
+  IP-bound `sp` URLs or short-lived tokens may expire or be tied to the runner's IP;
+  direct/HLS entries are the most reliable. The playlist refreshes every 5 minutes.
+- This repository is public, so the stream URLs/headers written to `event.json` and
+  `event.m3u` are publicly readable.
 
 **Events API endpoints** (full reference in [`goplay-events-api/README.md`](goplay-events-api/README.md)):
 
@@ -72,22 +132,27 @@ python playz_live.py live
 python playz_live.py streams 1
 ```
 
-## GitHub automation (`Update event.json`)
+## GitHub automation (`Update event.json and event.m3u`)
 
 Workflow: `.github/workflows/events-automation.yml`
 
 - **Schedule:** `*/5 * * * *` (UTC; every 5 minutes — GitHub's minimum cron interval).
-- **Manual:** Actions tab → *Update event.json* → *Run workflow*.
+- **Manual:** Actions tab → *Update event.json and event.m3u* → *Run workflow*.
 - **External trigger:** `workflow_dispatch` or `repository_dispatch` via the GitHub API.
 - **What it does:**
   1. Runs `node scripts/sync-events.mjs`.
   2. The script imports the Worker's decrypt/normalize code locally
      (`goplay-events-api/src/index.js`), fetches `/api/v1/events/active?tz=Asia/Dhaka&limit=500`
      and gets the live + upcoming events. **No Cloudflare deployment is needed.**
-  3. If the events changed, it writes `event.json` and the workflow commits & pushes it
-     (`chore: update event.json [skip ci]`). If nothing changed, no commit is made.
-  4. If the upstream feed is unavailable, the run stays green and reports **DEGRADED**;
-     `event.json` keeps its last good data until upstream recovers.
+  3. For every event with streams, it fetches `/api/v1/events/{id}/streams?resolve=1`
+     (bounded concurrency) to resolve playable stream URLs.
+  4. It writes `event.json` (events + stream metadata) and generates `event.m3u`
+     (playable playlist). If either file changed, the workflow commits & pushes both
+     (`chore: update event.json and event.m3u [skip ci]`). If nothing changed, no commit is made.
+  5. If the upstream feed is unavailable, the run stays green and reports **DEGRADED**;
+     `event.json` and `event.m3u` keep their last good data until upstream recovers.
+- **Tuning (optional):** `EVENT_STREAM_CONCURRENCY` controls how many events resolve streams
+  in parallel (default `4`).
 
 ### Triggering every 5 minutes with cron-job.org
 
@@ -118,4 +183,4 @@ with body `{"event_type":"cron-refresh"}` and the same headers.
 > **Upstream notice:** PlayZ's current upstream domain (`create-image-ai.fun`) is blocked
 > by Cloudflare (HTTP 403). Until PlayZ provides a working upstream domain and
 > `UPSTREAM_BASE` in `goplay-events-api/src/index.js` is updated, runs report **DEGRADED**
-> and `event.json` keeps its last good data.
+> and `event.json`/`event.m3u` keep their last good data.

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T18:10:31.557Z
+#EXT-X-UPDATED: 2026-12-20T18:15:33.791Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -405,6 +405,12 @@ https://chatgpt.hereisman.net/playlist/63047/load-playlist|Referer=https://gooz.
 #EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://s5.crisphd.top/auth/80.m3u8?token=yGZoxAMAjR373CAXMpWS6yzDIhUzmTox9injpVx1Pt0xKhh6ud-yjrj1vgGIJ3ajlY8oPompkNic3nP6s53HWspwgH1nxDOLhhIBvCzvpsnKAEd_cqpvLWI0CDTHVFHRXWJk3l9dCE1_Q3-nNI_CRKhOc2HnyTW7nNlhYdljx1ZOBzX1drDN5WY2yFK9var8rHDxjO9AvLe5ATvL74nCVEIhY9TIICzpV9dsGR1CcSgGjrqg7shOFT8h6aF87RJ_lNmljnVLhNbQK1EBv2OVKnxThLzkyYhSbTiQrIjHd4C15ZWky7MB0AWZYMkiVlu3cOZhVM92QPvhgP2Rt7hL6fbPiuILqwfnxoi892FE9YSevPiqX-cMIS1rw7ofdeLoM8PhfEOXeDmH8HTdBn5zHdVvCxOsqy75REraEcj7hlox4miyKPHMmYjhV47w6-V0e1dAUnwYkXvJYdK9qQadDFoeLoCHFgsEzgSiV9ePaW9X-FGe5Z94idNkt22eYWedZ2f6IjVXZ10cYfJaYdPLEx_xNPOeoL_5qULK07Q97SsYF2JmI1et0Xr-opV6P_JxlcKKRznqSJ-OwzIiTvNa0HWTA3cROmRgkQ0MJ6AbYrP0XXvJQmKuAODjnvjdQjQGiuTXBCU8BsAyci01RS_39pgsJzn03ZeTVVVXLgeP8RM
+
+#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - XRREAM HM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - XRREAM HM
+#EXTVLCOPT:http-referrer=https://xyzstreams.space/embed?nfl6
+#EXTVLCOPT:http-origin=https://xyzstreams.space
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://hls.xyzstreams.rw/nfl6/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101|Referer=https://xyzstreams.space/embed?nfl6&Origin=https://xyzstreams.space
 
 #EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

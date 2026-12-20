@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T16:20:31.671Z",
+  "updatedAt": "2026-12-20T16:25:30.822Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 174,
+  "playlistEntries": 152,
   "counts": {
-    "total": 106,
-    "live": 17,
+    "total": 102,
+    "live": 13,
     "upcoming": 54,
     "ended": 35,
     "unknown": 0
   },
-  "total": 71,
+  "total": 67,
   "events": [
     {
       "id": "evt_ad880c8907e4",
@@ -152,162 +152,6 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_edc558913e46",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "Chicago Blackhawks",
-      "teamB": "Ottawa Senators",
-      "match": "Chicago Blackhawks vs Ottawa Senators",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3681/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3700/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2026-12-20T13:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-21T13:00:00.000Z",
-      "date": "20/12/2026",
-      "time": "13:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS - AQ",
-        "PREMIER SPORTS - AQ",
-        "Sky Sport Mix - AQ",
-        "SKY TOP EVENT",
-        "HD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_edc558913e46/streams",
-      "startLocal": "2026-12-20 19:00",
-      "startLocalIso": "2026-12-20T19:00:00",
-      "startLocalDate": "2026-12-20",
-      "startLocalTime": "19:00:00",
-      "endLocal": "2026-12-21 19:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-            "kid": "385ceb9714b75e0cef61254f80b31002",
-            "key": "18dce92a2891fee68d21ede5173230f8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PREMIER SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-            "kid": "1a5df53609ebc9857898c490f4724918",
-            "key": "77f62980d582ec541280796acf8b2d19",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "Sky Sport Mix - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-            "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-            "key": "a883237ef30932b731f71aa59a0805c0",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SKY TOP EVENT",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-            "kid": "368bd4ebe301406897324bc777650411",
-            "key": "69d27c2c2b7de927d67aacc973259901",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63021/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
           },
           "drm": null,
           "resolverUrl": null,
@@ -487,129 +331,6 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_15af2b42f90a",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bundesliga",
-      "teamA": "SC Freiburg",
-      "teamB": "VfB Stuttgart",
-      "match": "SC Freiburg vs VfB Stuttgart",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2538/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2677/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTime": "2026-12-20T14:30:00.000Z",
-      "endTime": "2026-12-20T16:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T16:50:00.000Z",
-      "date": "20/12/2026",
-      "time": "14:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "DAZN SPORTS - AQ",
-        "HD SERVER",
-        "HD SERVER",
-        "LOW SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_15af2b42f90a/streams",
-      "startLocal": "2026-12-20 20:30",
-      "startLocalIso": "2026-12-20T20:30:00",
-      "startLocalDate": "2026-12-20",
-      "startLocalTime": "20:30:00",
-      "endLocal": "2026-12-20 22:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "DAZN SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "c2596f01f2561c0c65baa128e0b8a0d5:0d4fbd8f24ecf04cebcb2d193fb6f6b6",
-            "kid": "c2596f01f2561c0c65baa128e0b8a0d5",
-            "key": "0d4fbd8f24ecf04cebcb2d193fb6f6b6",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566294_gqzm.m3u8?auth_key=1797779553-0-0-8d7933e87b4082bd144786b198fb0d36&token=a177f36c86daa66d&device=4&platform=rrty",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel18.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "LOW SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/RPPPAAAA.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,
@@ -882,391 +603,6 @@
           "headers": {
             "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
             "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_6e8ca5d793b5",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Scottish Premiership",
-      "teamA": "Rangers",
-      "teamB": "Heart of Midlothian",
-      "match": "Rangers vs Heart of Midlothian",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2351/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2353/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",
-      "startTime": "2026-12-20T14:30:00.000Z",
-      "endTime": "2026-12-20T16:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T16:50:00.000Z",
-      "date": "20/12/2026",
-      "time": "14:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PARAMOUNT + - AQ",
-        "BEIN SPORTS EN AQ",
-        "HD SERVER",
-        "PlayZ TV Live",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6e8ca5d793b5/streams",
-      "startLocal": "2026-12-20 20:30",
-      "startLocalIso": "2026-12-20T20:30:00",
-      "startLocalDate": "2026-12-20",
-      "startLocalTime": "20:30:00",
-      "endLocal": "2026-12-20 22:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PARAMOUNT + - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c9nladgfvk/out/v1/cf68f506c0b64c0bb87752e34e0731d8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "7e01f576f80e72908ebcbe068acfedb0:6c724ad18cc8cf74e2e88cb0148cefa1",
-            "kid": "7e01f576f80e72908ebcbe068acfedb0",
-            "key": "6c724ad18cc8cf74e2e88cb0148cefa1",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "BEIN SPORTS EN AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-            "kid": "335dad778109954503dcbb21dc92015f",
-            "key": "24bfd75d436cbf73168a2a2dccd40281",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.quickscoreboardz.com/live/channel20.flv?wsSecret=23ccc6d051481032a165acea6f59e3c6&wsABSTime=1797820307",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557666_gqzm.m3u8?auth_key=1797784136-0-0-8e8601d0f6d84a8a2f1e5fa6f42e0e0e&token=90ab49517668efa6&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UmFuZ2VycyUyMHZzJTIwSGVhcnQlMjBvZiUyME1pZGxvdGhpYW4=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HD SERVER",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://sportsonliinne.click/channels/hd/hd8.php",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://sportsonliinne.click/channels/hd/hd8.php in a WebView (Resolver response did not contain 'playback_url')"
-        }
-      ]
-    },
-    {
-      "id": "evt_cdfbfad1e776",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Women's Super League",
-      "teamA": "Manchester United",
-      "teamB": "Tottenham FC",
-      "match": "Manchester United vs Tottenham FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/301455/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/273547/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",
-      "startTime": "2026-12-20T14:30:00.000Z",
-      "endTime": "2026-12-20T16:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T16:50:00.000Z",
-      "date": "20/12/2026",
-      "time": "14:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PARAMOUNT + - AQ",
-        "CBS SPORTS - AQ",
-        "SCOORE AQ",
-        "SPORTDIGITAL AQ",
-        "STAN SPORTS AQ (AUS)",
-        "HD SERVER",
-        "FANCODE [IND]",
-        "SD STREAM",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cdfbfad1e776/streams",
-      "startLocal": "2026-12-20 20:30",
-      "startLocalIso": "2026-12-20T20:30:00",
-      "startLocalDate": "2026-12-20",
-      "startLocalTime": "20:30:00",
-      "endLocal": "2026-12-20 22:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PARAMOUNT + - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bl1wrssiwd/out/v1/15fd8a37840a412e8c333f8c6a41f7b5/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "f6b987f0dc89896f488c593b20e70e67:5b11e253c0df0e4a8270a6bda65586ba",
-            "kid": "f6b987f0dc89896f488c593b20e70e67",
-            "key": "5b11e253c0df0e4a8270a6bda65586ba",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "CBS SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
-            "kid": "d9623774ac5c8c351aafe97c5fe70267",
-            "key": "5164e6d05164a2d65fa8fcc962aa4861",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SCOORE AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/76321/76321_264_live.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SPORTDIGITAL AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "STAN SPORTS AQ (AUS)",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-7338655B/CENCxALL/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b27edad061a6b27e6a50750503b121f2ba349899d1bce070ce43b78190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37333338363535422f43454e4378414c4c3a000111700058208d33ffb62ffe0f9875c436714a7bbaea200382e6d0654d4ed44dbefd832afdbd"
-          },
-          "drm": {
-            "raw": "d329398d6a3937239c6e42e1e57c112b:3fa15b2f3e23ecf3ef06d54d5c0cd2db",
-            "kid": "d329398d6a3937239c6e42e1e57c112b",
-            "key": "3fa15b2f3e23ecf3ef06d54d5c0cd2db",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live3909.quarnexedgedelivery.com/livecdn/channel-10.flv?auth_key=3000001797777064-0-0-9b09ae6d522e84aef1c3a6a367f254a7",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "FANCODE [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4250789_english_hls_54d29e455c10549_1ta-di_h264/index.m3u8",
-          "headers": {
-            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-            "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/RPPPAAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4603759_gqzm.m3u8?auth_key=1797780549-0-0-fe71e97e66e497f3c5cbf8657b3625c6&token=ac5fb22ca97369ac&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": null,
@@ -3465,8 +2801,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63048/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=V2FzaGluZ3RvbiUyMENvbW1hbmRlcnMlMjB2cyUyMEF0bGFudGElMjBGYWxjb25z",
           "resolverKey": null,
@@ -3572,8 +2910,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63057/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VGVubmVzc2VlJTIwVGl0YW5zJTIwdnMlMjBJbmRpYW5hcG9saXMlMjBDb2x0cw==",
           "resolverKey": null,
@@ -3624,8 +2964,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63045/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VGFtcGElMjBCYXklMjBCdWNjYW5lZXJzJTIwdnMlMjBOZXclMjBPcmxlYW5zJTIwU2FpbnRz",
           "resolverKey": null,
@@ -3676,8 +3018,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63043/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SG91c3RvbiUyMFRleGFucyUyMHZzJTIwSmFja3NvbnZpbGxlJTIwSmFndWFycw==",
           "resolverKey": null,

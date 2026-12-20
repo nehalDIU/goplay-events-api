@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T19:10:39.355Z",
+  "updatedAt": "2026-12-20T19:15:30.001Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 169,
+  "playlistEntries": 172,
   "counts": {
     "total": 82,
     "live": 21,
@@ -1745,6 +1745,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FALCON ULTRA AQ",
         "NFL GAMEPASS - AQ",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
@@ -1760,6 +1761,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "FALCON ULTRA AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51zvvvxqva/out/v1/8ad169e7b4c44de8ab8a1d2cf017f260/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "66ce74b73ddecf4957dd337adf9c31a5:cc9e96a80dcdd20e5acab837635f1766",
+            "kid": "66ce74b73ddecf4957dd337adf9c31a5",
+            "key": "cc9e96a80dcdd20e5acab837635f1766",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "NFL GAMEPASS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1782,7 +1806,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1801,7 +1825,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/bal-pit in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1820,7 +1844,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1865,6 +1889,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FALCON ULTRA AQ",
         "NFL GAMEPASS - AQ",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
@@ -1881,6 +1906,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "FALCON ULTRA AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e2tb15igsw/out/v1/fd4de358a6b540c783e52f5aa501ce25/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "e86c9b2e4e34f6390efdfc8b831ea56e:f3315e9abc22589e273851f4bafb8f81",
+            "kid": "e86c9b2e4e34f6390efdfc8b831ea56e",
+            "key": "f3315e9abc22589e273851f4bafb8f81",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "NFL GAMEPASS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1903,7 +1951,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1922,7 +1970,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/ind-ten in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1941,7 +1989,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1961,7 +2009,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2006,6 +2054,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FALCON ULTRA AQ",
         "NFL GAMEPASS - AQ",
         "PLAYZ TV LIVE",
         "PLAYZTV Live [FHD]",
@@ -2022,6 +2071,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "FALCON ULTRA AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xv2s2obem8/out/v1/95227dde77214f0d9a65381f45f0e13e/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "dcdaf076cb0c21ef0c22795b55ea2eb5:17d0ffe399011a35de793e77f6c3c740",
+            "kid": "dcdaf076cb0c21ef0c22795b55ea2eb5",
+            "key": "17d0ffe399011a35de793e77f6c3c740",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "NFL GAMEPASS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2044,7 +2116,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZ TV LIVE",
           "type": "direct",
           "resolverType": "direct",
@@ -2064,7 +2136,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2083,7 +2155,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/no-tb in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2102,7 +2174,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3526,10 +3598,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=a46a0f8290f25cd4aceff03a2a0a2110ef298bed-aa-1797836432-1797782432",
+          "url": "http://193.47.62.48/hls/UYYYA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QnJvb2tseW4lMjBOZXRzJTIwdnMlMjBXYXNoaW5ndG9uJTIwV2l6YXJkcw==",
@@ -3581,10 +3654,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=8bd4c40658d4725418b10321bf455669ad330e75-40-1797836433-1797782433",
+          "url": "http://193.47.62.48/hls/UYYYAAAQQ.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VG9yb250byUyMFJhcHRvcnMlMjB2cyUyMEhvdXN0b24lMjBSb2NrZXRz",
@@ -3636,10 +3710,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=27769e2ddd668565f86cccfe34edc88612442206-77-1797836434-1797782434",
+          "url": "http://193.47.62.48/hls/UYYYAAAQQA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWVtcGhpcyUyMEdyaXp6bGllcyUyMHZzJTIwUGhvZW5peCUyMFN1bnM=",

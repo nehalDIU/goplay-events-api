@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T19:10:39.355Z
+#EXT-X-UPDATED: 2026-12-20T19:15:30.001Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -290,6 +290,12 @@ https://s5.crisphd.top/auth/80.m3u8?token=yGZoxAMAjR373CAXMpWS6yzDIhUzmTox9injpV
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hls.xyzstreams.rw/nfl6/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101|Referer=https://xyzstreams.space/embed?nfl6&Origin=https://xyzstreams.space
 
+#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - FALCON ULTRA AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - FALCON ULTRA AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=66ce74b73ddecf4957dd337adf9c31a5:cc9e96a80dcdd20e5acab837635f1766
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51zvvvxqva/out/v1/8ad169e7b4c44de8ab8a1d2cf017f260/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -300,6 +306,12 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63050/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - FALCON ULTRA AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - FALCON ULTRA AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e86c9b2e4e34f6390efdfc8b831ea56e:f3315e9abc22589e273851f4bafb8f81
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e2tb15igsw/out/v1/fd4de358a6b540c783e52f5aa501ce25/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_2a9045ce123e" tvg-name="[LIVE] Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -316,6 +328,12 @@ https://chatgpt.hereisman.net/playlist/63058/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - FALCON ULTRA AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - FALCON ULTRA AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dcdaf076cb0c21ef0c22795b55ea2eb5:17d0ffe399011a35de793e77f6c3c740
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xv2s2obem8/out/v1/95227dde77214f0d9a65381f45f0e13e/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -561,22 +579,25 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 #EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba1/index.m3u8?token=a46a0f8290f25cd4aceff03a2a0a2110ef298bed-aa-1797836432-1797782432|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.48/hls/UYYYA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba2/index.m3u8?token=8bd4c40658d4725418b10321bf455669ad330e75-40-1797836433-1797782433|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.48/hls/UYYYAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a1f6b8dd90d8" tvg-name="[UPCOMING 2026-12-21 03:00] Memphis Grizzlies vs Phoenix Suns - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 03:00] Memphis Grizzlies vs Phoenix Suns - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=27769e2ddd668565f86cccfe34edc88612442206-77-1797836434-1797782434|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.48/hls/UYYYAAAQQA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_9f6899fc9dfb" tvg-name="[UPCOMING 2026-12-21 03:05] Arizona Cardinals vs New York Jets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 03:05] Arizona Cardinals vs New York Jets - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

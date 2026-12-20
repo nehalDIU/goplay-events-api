@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T19:40:46.814Z
+#EXT-X-UPDATED: 2026-12-20T19:45:32.739Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -369,29 +369,33 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/I666QQQQQAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - TNT SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - beIN SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - Sport CZ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - Sport CZ - AQ
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - Sport CZ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - Sport CZ - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 01:45] Atalanta vs SSC Napoli - CBS SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - CBS SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_906e0c61b705" tvg-name="[UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - SPORTDIGITAL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - SPORTDIGITAL AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
 
 #EXTINF:-1 tvg-id="evt_906e0c61b705" tvg-name="[UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T19:40:46.814Z",
+  "updatedAt": "2026-12-20T19:45:32.739Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 146,
+  "playlistEntries": 147,
   "counts": {
     "total": 82,
-    "live": 15,
-    "upcoming": 42,
+    "live": 16,
+    "upcoming": 41,
     "ended": 25,
     "unknown": 0
   },
@@ -2337,8 +2337,8 @@
       "estimatedEndTime": "2026-12-20T22:05:00.000Z",
       "date": "20/12/2026",
       "time": "19:45:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2472,8 +2472,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "SPORTDIGITAL AQ",
+        "PlayZ TV Live"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_906e0c61b705/streams",
       "startLocal": "2026-12-21 02:00",
@@ -2484,6 +2487,24 @@
       "streams": [
         {
           "index": 1,
+          "name": "SPORTDIGITAL AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",

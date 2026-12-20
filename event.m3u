@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T22:10:32.580Z
+#EXT-X-UPDATED: 2026-12-20T22:15:30.561Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -447,7 +447,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797847323~acl=/*~id=18513496784276825822002675683144~hmac=bcc3822b62566ee79cb89cb3ebca5b9ca83d67ba44139da147278c85762949c7
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797847928~acl=/*~id=26383310460781957905598957990088~hmac=96e1039fa8ec22d98359871bcf6bfd5b461cc93d091996ab3bce98ab89b334e8
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - SONYLIV AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - SONYLIV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -511,23 +511,6 @@ https://khala.futvivosk.com/global/nba6/index.m3u8?token=7e8887e13ac713ab0537231
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live200.kravonstreamdelivery.com/live/channel25.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_6354141546d0" tvg-name="[UPCOMING 2026-12-21 06:00] Edmonton Oilers vs Anaheim Ducks - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 06:00] Edmonton Oilers vs Anaheim Ducks - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_6354141546d0" tvg-name="[UPCOMING 2026-12-21 06:00] Edmonton Oilers vs Anaheim Ducks - Sky Sport Mix - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 06:00] Edmonton Oilers vs Anaheim Ducks - Sky Sport Mix - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_6354141546d0" tvg-name="[UPCOMING 2026-12-21 06:00] Edmonton Oilers vs Anaheim Ducks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 06:00] Edmonton Oilers vs Anaheim Ducks - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_d66e2bace997" tvg-name="[UPCOMING 2026-12-21 06:00] New York Islanders vs New York Rangers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-21 06:00] New York Islanders vs New York Rangers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

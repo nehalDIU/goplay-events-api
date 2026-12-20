@@ -1,76 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T16:25:30.822Z
-
-#EXTINF:-1 tvg-id="evt_ad880c8907e4" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c4386516c71c4c1186dd15b7b230b1cc:788b3c874f67e662fb0c275057bd73b6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2bbraqnhqq/out/v1/89731f011efe4b37abe0d10a0dcc55ca/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_ad880c8907e4" tvg-name="[LIVE] Darts - DAZN DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1ba93d9e2014a8a419ed58323375066e:0b87da1be39bfcf6075688327bcfc45f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oh5x9dduux/out/v1/f63c847d9e9a488bb1a22cbe6ce58426/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_ad880c8907e4" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 tvg-id="evt_ad880c8907e4" tvg-name="[LIVE] Darts - NOVA SPORT CZ AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_ad880c8907e4" tvg-name="[LIVE] Darts - SD STREAM" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/ycccaaa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_017cb9cfd567" tvg-name="[LIVE] SNOOKER - TNT SPORTS 1 - AQ" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - TNT SPORTS 1 - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_017cb9cfd567" tvg-name="[LIVE] SNOOKER - TNT SPORTS 4 - AQ" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - TNT SPORTS 4 - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_017cb9cfd567" tvg-name="[LIVE] SNOOKER - EUROSPORT EN - AQ" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - EUROSPORT EN - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_017cb9cfd567" tvg-name="[LIVE] SNOOKER - EUROSPORT CZ - AQ" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - EUROSPORT CZ - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd|User-Agent=Mozilla/5.0
-
-#EXTINF:-1 tvg-id="evt_017cb9cfd567" tvg-name="[LIVE] SNOOKER - TABLE 1 SD" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - TABLE 1 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/D333AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_017cb9cfd567" tvg-name="[LIVE] SNOOKER - TABLE 2 SD" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - TABLE 2 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/D333AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-20T16:30:38.167Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -254,17 +184,17 @@ https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - DAZN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - DAZN AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/4s6lsi6q9h/out/v1/9a3c984a2d6f4cd1850c2e25d9fd4eac/cenc.mpd
-
 #EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - FOX SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - FOX SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - DAZN DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/4s6lsi6q9h/out/v1/9a3c984a2d6f4cd1850c2e25d9fd4eac/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_1d945b7d6c73" tvg-name="[LIVE] Al-Nassr vs Al-Kholood - FOX DEPORTES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Kholood - FOX DEPORTES - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -308,54 +238,80 @@ https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=0d93d77ff1bc27378
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/K444AAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[UPCOMING 2026-12-20 22:30] 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ
+#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
 
-#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[UPCOMING 2026-12-20 22:30] 1. FC Union Berlin vs TSG Hoffenheim - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] 1. FC Union Berlin vs TSG Hoffenheim - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_f43009c184af" tvg-name="[LIVE] 1. FC Union Berlin vs TSG Hoffenheim - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark" group-title="Live Events - Football", [LIVE] 1. FC Union Berlin vs TSG Hoffenheim - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401884694
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://edge2.candyshop.st/live3/tv401884694/index.m3u8?st=evwpqI-nSbUphLZBOdQ6iA&e=1797793213|Referer=https://in-streams.click/livetv/hls.php?stream=tv401884694&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - BEIN SPORTS EN AQ
+#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[LIVE] Riviera FC vs AS Monaco - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [LIVE] Riviera FC vs AS Monaco - BEIN SPORTS EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - BEIN SPORTS ES AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - BEIN SPORTS ES AQ
+#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[LIVE] Riviera FC vs AS Monaco - BEIN SPORTS ES AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [LIVE] Riviera FC vs AS Monaco - BEIN SPORTS ES AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - SPORTDIGITAL DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - SPORTDIGITAL DE AQ
+#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[LIVE] Riviera FC vs AS Monaco - SPORTDIGITAL DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [LIVE] Riviera FC vs AS Monaco - SPORTDIGITAL DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
 
-#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Riviera FC vs AS Monaco - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_1067819869b5" tvg-name="[LIVE] Riviera FC vs AS Monaco - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [LIVE] Riviera FC vs AS Monaco - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/K444AAAAAQQQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[UPCOMING 2026-12-20 22:30] Arsenal vs Manchester United - Sky PL DE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Arsenal vs Manchester United - Sky PL DE - AQ
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - Sky PL DE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - Sky PL DE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[UPCOMING 2026-12-20 22:30] Arsenal vs Manchester United - SKY SPORTS PL - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Arsenal vs Manchester United - SKY SPORTS PL - AQ
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - FUBO SPORTS - ALT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - FUBO SPORTS - ALT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - SKY SPORTS PL - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - SKY SPORTS PL - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
-#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[UPCOMING 2026-12-20 22:30] Arsenal vs Manchester United - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 22:30] Arsenal vs Manchester United - SETANTA SPORTS RU AQ
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - SETANTA SPORTS RU AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8
+
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live3979.zundrixmediapipeline.com/live/channel1.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[UPCOMING 2026-12-20 23:00] Genoa vs Udinese - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 23:00] Genoa vs Udinese - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

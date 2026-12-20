@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T18:30:47.598Z",
+  "updatedAt": "2026-12-20T18:35:24.226Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 186,
+  "playlistEntries": 168,
   "counts": {
-    "total": 84,
-    "live": 20,
+    "total": 82,
+    "live": 18,
     "upcoming": 45,
     "ended": 19,
     "unknown": 0
   },
-  "total": 65,
+  "total": 63,
   "events": [
     {
       "id": "evt_92978569a6fb",
@@ -270,568 +270,6 @@
           "headers": {
             "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
             "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_f43009c184af",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bundesliga",
-      "teamA": "1. FC Union Berlin",
-      "teamB": "TSG Hoffenheim",
-      "match": "1. FC Union Berlin vs TSG Hoffenheim",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2547/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2569/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",
-      "startTime": "2026-12-20T16:30:00.000Z",
-      "endTime": "2026-12-20T18:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T18:50:00.000Z",
-      "date": "20/12/2026",
-      "time": "16:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "DAZN SPORTS - AQ",
-        "SKY BUNDESALIGA DE AQ",
-        "SETANTA SPORTS RU AQ",
-        "PlayZ TV Live",
-        "LOW SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_f43009c184af/streams",
-      "startLocal": "2026-12-20 22:30",
-      "startLocalIso": "2026-12-20T22:30:00",
-      "startLocalDate": "2026-12-20",
-      "startLocalTime": "22:30:00",
-      "endLocal": "2026-12-21 00:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "DAZN SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "ba6a968fc6aacd4f36a43bd41bfce64f:b79e56529de9dc37bfbee88ca5537487",
-            "kid": "ba6a968fc6aacd4f36a43bd41bfce64f",
-            "key": "b79e56529de9dc37bfbee88ca5537487",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SKY BUNDESALIGA DE AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrejffyflm/out/v1/ad9a8d717bfc45d095f23a92925d7b1f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "5e0ee93e86d783f011561f18ff8f34e6:b570eceee332c7e50f87fca1f51e0966",
-            "kid": "5e0ee93e86d783f011561f18ff8f34e6",
-            "key": "b570eceee332c7e50f87fca1f51e0966",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SETANTA SPORTS RU AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": true,
-            "hasVpnDetection": true,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://chatgpt.hereisman.net/playlist/63041/load-playlist-multi",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/new-stream-embed/63041?ad=111",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=MS4lMjBGQyUyMFVuaW9uJTIwQmVybGluJTIwdnMlMjBUU0clMjBIb2ZmZW5oZWlt",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "LOW SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/K444AAAAAQQQ.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_8d337a06dfc5",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Premier League",
-      "teamA": "Arsenal",
-      "teamB": "Manchester United",
-      "match": "Arsenal vs Manchester United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/42/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/35/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTime": "2026-12-20T16:30:00.000Z",
-      "endTime": "2026-12-20T18:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T18:50:00.000Z",
-      "date": "20/12/2026",
-      "time": "16:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": true,
-      "priority": 1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PEACOCK EN AQ",
-        "FUBO SPORTS - AQ",
-        "Sky PL DE - AQ",
-        "FUBO SPORTS - ALT",
-        "MYCO - AQ",
-        "SKY SPORTS PL - AQ",
-        "SETANTA SPORTS RU AQ",
-        "STAN SPORTS (AUS) AQ",
-        "STAN SPORTS (AUS) - 4K",
-        "PEACOCK HD",
-        "PlayZTV Live",
-        "BeIN Arabic HD",
-        "HD SERVER",
-        "HD Server",
-        "PLAYZTV Live [FHD]",
-        "HD SERVER",
-        "LOW SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8d337a06dfc5/streams",
-      "startLocal": "2026-12-20 22:30",
-      "startLocalIso": "2026-12-20T22:30:00",
-      "startLocalDate": "2026-12-20",
-      "startLocalTime": "22:30:00",
-      "endLocal": "2026-12-21 00:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PEACOCK EN AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/d61w77wa44/out/v1/75d14d263c9646afbc2179ddf505e6d2/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "9b0c3528f1177bbf40ef4eb2bca54354:239992f7f8cb597f449dc579f9aeb71d",
-            "kid": "9b0c3528f1177bbf40ef4eb2bca54354",
-            "key": "239992f7f8cb597f449dc579f9aeb71d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FUBO SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a",
-            "kid": "166fd8c83362f4a2913b27305f2891e5",
-            "key": "1563b4a77c145a7b5e386d76de6b4d1a",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "Sky PL DE - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
-            "kid": "1106fb025da5b31657618344099c6c14",
-            "key": "788284538616a73b56214e90196a6e0f",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "FUBO SPORTS - ALT",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
-            "kid": "42f72c025dd53039244adc13b7e31dad",
-            "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "MYCO - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8",
-          "headers": {
-            "Referer": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "SKY SPORTS PL - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "SETANTA SPORTS RU AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": true,
-            "hasVpnDetection": true,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "STAN SPORTS (AUS) AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://awslive.stan.video/out/v1/live/live-8572599C/CENCxHD/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b2809c7061a6b2802bf0750915e1e1723aa41d7a3d1bfbe265d2815190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353732353939432f43454e437848443a00011170005820a0456ccc48b5476f5d8ee38c4cf494aba941f0d80838d8117bfba9cc5e00a37e"
-          },
-          "drm": {
-            "raw": "3be0be9af8383172bb36a9cb49ddd314:8e643415df0c9d45077d363f4b4cd105",
-            "kid": "3be0be9af8383172bb36a9cb49ddd314",
-            "key": "8e643415df0c9d45077d363f4b4cd105",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "STAN SPORTS (AUS) - 4K",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-8572606B/CENCxHD/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b2809d1061a6b2802c90750e8b811539eb54fbf81c73c281ec0f1eb190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38353732363036422f43454e437848443a0001117000582089b5d869b2508302439e8a644fdd1cf412939dd6c4cffeb885cdfb0473d320f2"
-          },
-          "drm": {
-            "raw": "a9960eda933b3a9aa4db8ce3f18f832f:a5aeec9fee86af7b5e1c22da38714521",
-            "kid": "a9960eda933b3a9aa4db8ce3f18f832f",
-            "key": "a5aeec9fee86af7b5e1c22da38714521",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 10,
-          "name": "PEACOCK HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi?",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 11,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
-        },
-        {
-          "index": 12,
-          "name": "BeIN Arabic HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://cdn.ylpkooralive.online/cdn/live3/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 13,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel1.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 14,
-          "name": "HD Server",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi?",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 15,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/pl/2026-12-20/ars-mun",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-20/ars-mun in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 16,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 17,
-          "name": "LOW SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/UCCCa.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,
@@ -3109,11 +2547,12 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS - AQ",
         "beIN SPORTS - AQ",
         "PLAYZTV Live [FHD]",
         "HD SERVER",
         "HD STREAM [BK[",
-        "SD STREAM",
+        "HD SERVER",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -3126,6 +2565,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "75126d45280348ca5f3bbc04df19f8af:be9d906311919f9d806ccecb76309903",
+            "kid": "75126d45280348ca5f3bbc04df19f8af",
+            "key": "be9d906311919f9d806ccecb76309903",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "beIN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -3148,7 +2610,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -3167,7 +2629,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/bundesliga/2026-12-20/s04-bmg in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3188,7 +2650,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD STREAM [BK[",
           "type": "direct",
           "resolverType": "direct",
@@ -3209,16 +2671,12 @@
           "playable": true
         },
         {
-          "index": 5,
-          "name": "SD STREAM",
+          "index": 6,
+          "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/I666QQQQQAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8?auth_key=1797794251-0-0-88d31777c3130b763cec9c924c784183&token=b60a0a0e877addc3&device=4&platform=rrty",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -3231,11 +2689,11 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8?auth_key=1797794251-0-0-88d31777c3130b763cec9c924c784183&token=b60a0a0e877addc3&device=4&platform=rrty",
+          "url": "http://193.47.62.50/hls/I666QQQQQAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -3766,7 +3224,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=11d9ca3c61611f58f21f84dc0e9f2a2bcb31f743-55-1797816655-1797762655",
+          "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=53d9c4d2a4ca7af5433014732739e9abad07c5ed-db-1797836425-1797782425",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=winplus",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3821,7 +3279,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=11d9ca3c61611f58f21f84dc0e9f2a2bcb31f743-55-1797816655-1797762655",
+          "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?token=53d9c4d2a4ca7af5433014732739e9abad07c5ed-db-1797836425-1797782425",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=winplus",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4044,7 +3502,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=2f5b910999dafd3a01d52bab97edb8c762816291-8e-1797816684-1797762684",
+          "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=a46a0f8290f25cd4aceff03a2a0a2110ef298bed-aa-1797836432-1797782432",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4099,7 +3557,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=2173b12a541111cbe0b949d31c614cf9dd57f289-ad-1797816685-1797762685",
+          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=8bd4c40658d4725418b10321bf455669ad330e75-40-1797836433-1797782433",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4154,7 +3612,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=90fcbb7ed0478c4a2d159628fefd056abf1bd2c2-c1-1797816685-1797762685",
+          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=27769e2ddd668565f86cccfe34edc88612442206-77-1797836434-1797782434",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4209,7 +3667,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=c4a5eb21e8cb32ea2274914ef4f5a5efefac69ee-40-1797816697-1797762697",
+          "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=f1c21dedc7d0b9664afe7ffe4bc6664563d3f1df-9f-1797836444-1797782444",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn7",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4368,7 +3826,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=596a3188f5980ddc2e8f9d56e3a3bbec6d0c836d-2b-1797816698-1797762698",
+          "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=f7286b3df3044b4bbca203764baf8ec387370997-85-1797836444-1797782444",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn5",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4640,7 +4098,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=65312be63c324459795e9ca513f3ef07f293d642-aa-1797816687-1797762687",
+          "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=bb578ccd19408f3ff20390fcc61f3e1a23d95a75-a7-1797836435-1797782435",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4695,7 +4153,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=9c99cdb1116d09b2f96c6663fc1d59de1c009c13-a2-1797816686-1797762686",
+          "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=f196baa9729252641e980a15fdcdb49eb4930681-22-1797836435-1797782435",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4802,7 +4260,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=fdbb489588ddcdcaab1e3ecd8059cdc212fd3937-d3-1797816688-1797762688",
+          "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=551f2f2053647f443d1a8ce7add468099d975f33-bf-1797836437-1797782437",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4857,7 +4315,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=3b445102f203f4536fa0a6f664a79226daf48de0-0e-1797816688-1797762688",
+          "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=7e8887e13ac713ab05372318d9b0a4f440a3050a-8b-1797836436-1797782436",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -5281,7 +4739,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=46617ed67b8927d2cc33287a1302513fa429244a-d5-1797816689-1797762689",
+          "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=b90a493966eeadc59f4d8b72337cfb676d71c91b-c5-1797836438-1797782438",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -5336,7 +4794,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=bcccadb545e4bfd1ba5d9e952ce4a24ab4585291-c4-1797816690-1797762690",
+          "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=cdfd4a8886b685e2b215b103795555b4fa325def-73-1797836439-1797782439",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -5443,7 +4901,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=8b62a2cc52e9ae6063c90c107fdc35ac5da444ae-27-1797816699-1797762699",
+          "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=313577c847c591468a55b01ea61e1cac2a5ca798-69-1797836445-1797782445",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -5498,7 +4956,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=5e07af6f3e81a259009c3775f373afc4e298dc53-f7-1797816691-1797762691",
+          "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=b120a6935230b6cc5c022610f569478ae6bdfefc-a4-1797836440-1797782440",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba10",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"

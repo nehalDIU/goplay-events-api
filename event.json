@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T22:25:30.835Z",
+  "updatedAt": "2026-12-20T22:30:36.253Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 136,
+  "playlistEntries": 130,
   "counts": {
     "total": 65,
-    "live": 14,
+    "live": 13,
     "upcoming": 27,
-    "ended": 24,
+    "ended": 25,
     "unknown": 0
   },
-  "total": 41,
+  "total": 40,
   "events": [
     {
       "id": "evt_d0ad76814d58",
@@ -227,185 +227,6 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "http://193.47.62.59/hls/ycccaaa.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_91c855a5b176",
-      "category": "Snooker",
-      "categoryLogo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test&b&w=740&q=80",
-      "eventName": "Scottish Open 2026",
-      "teamA": "SNOOKER",
-      "teamB": "SNOOKER",
-      "match": "SNOOKER",
-      "teamAFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-      "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-      "eventLogo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
-      "startTime": "2026-12-20T19:00:00.000Z",
-      "endTime": "2026-12-20T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T22:30:00.000Z",
-      "date": "20/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS 1 - AQ",
-        "TNT SPORTS 4 - AQ",
-        "EUROSPORT EN - AQ",
-        "EUROSPORT CZ - AQ",
-        "TABLE 1 SD",
-        "TABLE 2 SD"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_91c855a5b176/streams",
-      "startLocal": "2026-12-21 01:00",
-      "startLocalIso": "2026-12-21T01:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-21 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS 1 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "TNT SPORTS 4 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-            "kid": "fa34fa8c90336dd528c7a23871cad1fe",
-            "key": "552a78d1aeb74f1650d68255c5749408",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "EUROSPORT EN - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae",
-            "kid": "8c17752768447a2ff801b87f7a390781",
-            "key": "90375b77c0f6d271caef3c8accd4f1ae",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "EUROSPORT CZ - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          },
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "TABLE 1 SD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/D333AAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "TABLE 2 SD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/D333AA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -1646,12 +1467,12 @@
           "name": "DAZN AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1/fedadd873ceb4e3eba43361dc51d67e8/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "5e1e238ed34f8fc18c2f195abc9bac7a:bc05a48d6621d3b7e99a519296d5d55f",
-            "kid": "5e1e238ed34f8fc18c2f195abc9bac7a",
-            "key": "bc05a48d6621d3b7e99a519296d5d55f",
+            "raw": "5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796",
+            "kid": "5df5adf50da0ba3a3b74a3897b7fef5b",
+            "key": "56932386794d03e1ba97a188b7efb796",
             "type": "clearkey"
           },
           "resolverUrl": null,

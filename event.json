@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T19:55:36.261Z",
+  "updatedAt": "2026-12-20T20:00:40.770Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 166,
+  "playlistEntries": 168,
   "counts": {
     "total": 81,
-    "live": 16,
-    "upcoming": 40,
+    "live": 20,
+    "upcoming": 36,
     "ended": 25,
     "unknown": 0
   },
@@ -2585,8 +2585,8 @@
       "estimatedEndTime": "2026-12-20T22:20:00.000Z",
       "date": "20/12/2026",
       "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2683,22 +2683,25 @@
       "estimatedEndTime": "2026-12-20T22:20:00.000Z",
       "date": "20/12/2026",
       "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": true,
       "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS - AQ",
         "beIN SPORTS - AQ",
         "FANCODE - AQ",
         "PREMIER SPORTS - AQ",
         "D Sports ES - AQ",
         "ESPN DEPORTES - AQ",
+        "DAZN SPANISH AQ",
         "CAZE TV BR - AQ",
         "SETANTA SPORTS RU AQ",
         "TAPMAD - AQ",
         "ESPN DEPORTES HD",
         "HD SERVER",
+        "DAZN DE AQ",
         "BeIN Arabic",
         "BeIN Arabic HD",
         "LOW SERVER"
@@ -2713,6 +2716,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c",
+            "kid": "4c5683e5a7665d851de41c329433c219",
+            "key": "29439cad2620c015cc95a2170f30c88c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "beIN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2735,7 +2761,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "FANCODE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2760,7 +2786,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PREMIER SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2783,7 +2809,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "D Sports ES - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2808,7 +2834,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "ESPN DEPORTES - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2831,7 +2857,31 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
+          "name": "DAZN SPANISH AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c",
+            "kid": "4c5683e5a7665d851de41c329433c219",
+            "key": "29439cad2620c015cc95a2170f30c88c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "audio": "es"
+        },
+        {
+          "index": 8,
           "name": "CAZE TV BR - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2854,7 +2904,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 9,
           "name": "SETANTA SPORTS RU AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2872,7 +2922,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 10,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2890,7 +2940,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 11,
           "name": "ESPN DEPORTES HD",
           "type": "direct",
           "resolverType": "direct",
@@ -2910,7 +2960,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 12,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2928,7 +2978,31 @@
           "playable": true
         },
         {
-          "index": 11,
+          "index": 13,
+          "name": "DAZN DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c",
+            "kid": "4c5683e5a7665d851de41c329433c219",
+            "key": "29439cad2620c015cc95a2170f30c88c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "audio": "de"
+        },
+        {
+          "index": 14,
           "name": "BeIN Arabic",
           "type": "direct",
           "resolverType": "direct",
@@ -2946,7 +3020,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 15,
           "name": "BeIN Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -2964,7 +3038,7 @@
           "playable": true
         },
         {
-          "index": 13,
+          "index": 16,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3005,8 +3079,8 @@
       "estimatedEndTime": "2026-12-20T22:20:00.000Z",
       "date": "20/12/2026",
       "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -3064,8 +3138,8 @@
       "estimatedEndTime": "2026-12-20T23:00:00.000Z",
       "date": "20/12/2026",
       "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

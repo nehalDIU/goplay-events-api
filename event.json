@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T23:10:30.489Z",
+  "updatedAt": "2026-12-20T23:15:30.596Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 128,
+  "playlistEntries": 130,
   "counts": {
     "total": 65,
     "live": 15,
@@ -1341,10 +1341,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3684/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-20T22:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-21T22:00:00.000Z",
+      "endTime": "2026-12-21T01:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T01:30:00.000Z",
       "date": "20/12/2026",
       "time": "22:00:00",
       "status": "live",
@@ -1365,7 +1365,7 @@
       "startLocalIso": "2026-12-21T04:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "04:00:00",
-      "endLocal": "2026-12-22 04:00",
+      "endLocal": "2026-12-21 07:30",
       "streams": [
         {
           "index": 1,
@@ -1487,10 +1487,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-20T22:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-21T22:00:00.000Z",
+      "endTime": "2026-12-21T01:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T01:30:00.000Z",
       "date": "20/12/2026",
       "time": "22:00:00",
       "status": "live",
@@ -1513,7 +1513,7 @@
       "startLocalIso": "2026-12-21T04:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "04:00:00",
-      "endLocal": "2026-12-22 04:00",
+      "endLocal": "2026-12-21 07:30",
       "streams": [
         {
           "index": 1,
@@ -2045,10 +2045,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3688/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-20T23:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-21T23:00:00.000Z",
+      "endTime": "2026-12-21T02:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T02:30:00.000Z",
       "date": "20/12/2026",
       "time": "23:00:00",
       "status": "live",
@@ -2057,7 +2057,9 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SPORTSNET AQ",
         "NOVA SPORT CZ AQ",
+        "HD SERVER",
         "PlayZ TV Live",
         "PLAYZTV Live [FHD]"
       ],
@@ -2067,10 +2069,33 @@
       "startLocalIso": "2026-12-21T05:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "05:00:00",
-      "endLocal": "2026-12-22 05:00",
+      "endLocal": "2026-12-21 08:30",
       "streams": [
         {
           "index": 1,
+          "name": "SPORTSNET AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/spenpnc2m7/spenpnc2m7/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "01630d58bab3e28d2b3d341b759f31d7:974fae680d2a506872091e8add08d16f",
+            "kid": "01630d58bab3e28d2b3d341b759f31d7",
+            "key": "974fae680d2a506872091e8add08d16f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2093,7 +2118,27 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63118/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -2114,7 +2159,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2348,10 +2393,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3675/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-21T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-22T00:00:00.000Z",
+      "endTime": "2026-12-21T03:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T03:30:00.000Z",
       "date": "21/12/2026",
       "time": "00:00:00",
       "status": "upcoming",
@@ -2371,7 +2416,7 @@
       "startLocalIso": "2026-12-21T06:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-22 06:00",
+      "endLocal": "2026-12-21 09:30",
       "streams": [
         {
           "index": 1,
@@ -2475,10 +2520,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3701/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-21T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-22T00:00:00.000Z",
+      "endTime": "2026-12-21T03:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T03:30:00.000Z",
       "date": "21/12/2026",
       "time": "00:00:00",
       "status": "upcoming",
@@ -2496,7 +2541,7 @@
       "startLocalIso": "2026-12-21T06:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-22 06:00",
+      "endLocal": "2026-12-21 09:30",
       "streams": [
         {
           "index": 1,
@@ -2552,10 +2597,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3705/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-21T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-22T00:00:00.000Z",
+      "endTime": "2026-12-21T03:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T03:30:00.000Z",
       "date": "21/12/2026",
       "time": "00:00:00",
       "status": "upcoming",
@@ -2573,7 +2618,7 @@
       "startLocalIso": "2026-12-21T06:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-22 06:00",
+      "endLocal": "2026-12-21 09:30",
       "streams": [
         {
           "index": 1,
@@ -3067,10 +3112,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-21T01:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-22T01:00:00.000Z",
+      "endTime": "2026-12-21T04:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T04:30:00.000Z",
       "date": "21/12/2026",
       "time": "01:00:00",
       "status": "upcoming",
@@ -3088,7 +3133,7 @@
       "startLocalIso": "2026-12-21T07:00:00",
       "startLocalDate": "2026-12-21",
       "startLocalTime": "07:00:00",
-      "endLocal": "2026-12-22 07:00",
+      "endLocal": "2026-12-21 10:30",
       "streams": [
         {
           "index": 1,

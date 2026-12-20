@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T18:05:26.132Z
+#EXT-X-UPDATED: 2026-12-20T18:10:31.557Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -327,6 +327,12 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/NGGG.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=05e8ba50b867b2717f904c1f983337ac:ca563d583d9a2b9acea48a2f771e2b26
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kavdr9d0ww/out/v1/e4e095afdddb4e2d87c9f6c711a92b98/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[LIVE] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Carolina Panthers vs Cincinnati Bengals - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -337,6 +343,12 @@ https://chatgpt.hereisman.net/playlist/63070/load-playlist|Referer=https://gooz.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63038/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[LIVE] New York Giants vs Cleveland Browns - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] New York Giants vs Cleveland Browns - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1dc0b31513995035cff3bdc8e3485ee5:3367236d04e4dd99b4109c73fbd92f18
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4b5y9ozrhi/out/v1/54a727a9381b424593f4aace20ccc63b/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[LIVE] New York Giants vs Cleveland Browns - PLAYZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] New York Giants vs Cleveland Browns - PLAYZ TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -346,6 +358,12 @@ https://chatgpt.hereisman.net/playlist/63074/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63037/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c85c0a5e9cdaebbc79692449860be33d:581436a3b40a2fe9fbdef1ff87c3ca2c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9ujeozwr13/out/v1/d99993fc4e8a4ad486bc2fcfa27800df/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_3deba2b70685" tvg-name="[LIVE] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Green Bay Packers vs Miami Dolphins - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -368,6 +386,12 @@ https://chatgpt.hereisman.net/playlist/63035/load-playlist|Referer=https://gooz.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/63035/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - PlayZTV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -381,6 +405,12 @@ https://chatgpt.hereisman.net/playlist/63047/load-playlist|Referer=https://gooz.
 #EXTINF:-1 tvg-id="evt_fe5a41249d15" tvg-name="[LIVE] Washington Commanders vs Atlanta Falcons - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Washington Commanders vs Atlanta Falcons - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://s5.crisphd.top/auth/80.m3u8?token=yGZoxAMAjR373CAXMpWS6yzDIhUzmTox9injpVx1Pt0xKhh6ud-yjrj1vgGIJ3ajlY8oPompkNic3nP6s53HWspwgH1nxDOLhhIBvCzvpsnKAEd_cqpvLWI0CDTHVFHRXWJk3l9dCE1_Q3-nNI_CRKhOc2HnyTW7nNlhYdljx1ZOBzX1drDN5WY2yFK9var8rHDxjO9AvLe5ATvL74nCVEIhY9TIICzpV9dsGR1CcSgGjrqg7shOFT8h6aF87RJ_lNmljnVLhNbQK1EBv2OVKnxThLzkyYhSbTiQrIjHd4C15ZWky7MB0AWZYMkiVlu3cOZhVM92QPvhgP2Rt7hL6fbPiuILqwfnxoi892FE9YSevPiqX-cMIS1rw7ofdeLoM8PhfEOXeDmH8HTdBn5zHdVvCxOsqy75REraEcj7hlox4miyKPHMmYjhV47w6-V0e1dAUnwYkXvJYdK9qQadDFoeLoCHFgsEzgSiV9ePaW9X-FGe5Z94idNkt22eYWedZ2f6IjVXZ10cYfJaYdPLEx_xNPOeoL_5qULK07Q97SsYF2JmI1et0Xr-opV6P_JxlcKKRznqSJ-OwzIiTvNa0HWTA3cROmRgkQ0MJ6AbYrP0XXvJQmKuAODjnvjdQjQGiuTXBCU8BsAyci01RS_39pgsJzn03ZeTVVVXLgeP8RM
+
+#EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b646ab71b720aa0b4e67a7c9306e9e57:157d96bb3c9ad25626bfb7f770cbd9ec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1/f8252e5b35e14ccea40f4300ed0d0b30/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_1e1ac5b39dd3" tvg-name="[LIVE] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Pittsburgh Steelers vs Baltimore Ravens - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -403,6 +433,12 @@ https://chatgpt.hereisman.net/playlist/63058/load-playlist|Referer=https://gooz.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_e3c334b69253" tvg-name="[LIVE] Tampa Bay Buccaneers vs New Orleans Saints - PLAYZ TV LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Tampa Bay Buccaneers vs New Orleans Saints - PLAYZ TV LIVE
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -412,6 +448,12 @@ https://chatgpt.hereisman.net/playlist/63071/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63045/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[LIVE] Houston Texans vs Jacksonville Jaguars - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Houston Texans vs Jacksonville Jaguars - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_04f1f0dfb16f" tvg-name="[LIVE] Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -455,6 +497,12 @@ https://chatgpt.hereisman.net/playlist/62551/load-playlist|Referer=https://gooz.
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[LIVE] Boston Bruins vs Philadelphia Flyers - SPORTSNET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Boston Bruins vs Philadelphia Flyers - SPORTSNET AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/r6oigrovm8/r6oigrovm8/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_879b9055b247" tvg-name="[LIVE] Boston Bruins vs Philadelphia Flyers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Boston Bruins vs Philadelphia Flyers - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

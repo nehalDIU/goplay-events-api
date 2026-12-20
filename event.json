@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T18:05:26.132Z",
+  "updatedAt": "2026-12-20T18:10:31.557Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 167,
+  "playlistEntries": 175,
   "counts": {
     "total": 85,
     "live": 20,
@@ -1819,6 +1819,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "PlayZTV Live",
         "PLAYZTV Live [FHD]",
         "HD SERVER"
@@ -1833,6 +1834,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kavdr9d0ww/out/v1/e4e095afdddb4e2d87c9f6c711a92b98/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "05e8ba50b867b2717f904c1f983337ac:ca563d583d9a2b9acea48a2f771e2b26",
+            "kid": "05e8ba50b867b2717f904c1f983337ac",
+            "key": "ca563d583d9a2b9acea48a2f771e2b26",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZTV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -1852,7 +1876,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1871,7 +1895,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cin-car in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1916,6 +1940,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "PLAYZ TV Live",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
@@ -1931,6 +1956,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4b5y9ozrhi/out/v1/54a727a9381b424593f4aace20ccc63b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "1dc0b31513995035cff3bdc8e3485ee5:3367236d04e4dd99b4109c73fbd92f18",
+            "kid": "1dc0b31513995035cff3bdc8e3485ee5",
+            "key": "3367236d04e4dd99b4109c73fbd92f18",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PLAYZ TV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -1950,7 +1998,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1966,11 +2014,10 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1986,11 +2033,10 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2007,8 +2053,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         }
       ]
     },
@@ -2036,6 +2081,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "TSN SPORTS - AQ",
         "PlayZTV Live",
         "PLAYZTV Live [FHD]",
@@ -2052,6 +2098,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9ujeozwr13/out/v1/d99993fc4e8a4ad486bc2fcfa27800df/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "c85c0a5e9cdaebbc79692449860be33d:581436a3b40a2fe9fbdef1ff87c3ca2c",
+            "kid": "c85c0a5e9cdaebbc79692449860be33d",
+            "key": "581436a3b40a2fe9fbdef1ff87c3ca2c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "TSN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2074,7 +2143,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -2094,7 +2163,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2113,7 +2182,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/mia-gb in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2133,7 +2202,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HD SERVER 2",
           "type": "direct",
           "resolverType": "direct",
@@ -2178,6 +2247,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "PlayZTV Live",
         "PLAYZTV Live [FHD]",
         "FHD STREAM",
@@ -2194,6 +2264,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91",
+            "kid": "9e3e56861728ad491720d7fac115c8cb",
+            "key": "c8917a5f5dac35296b92307c00906e91",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZTV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -2213,7 +2306,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2232,7 +2325,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "FHD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2252,7 +2345,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2270,7 +2363,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "XRREAM HM",
           "type": "embed",
           "resolverType": "embed",
@@ -2314,6 +2407,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
         "HD SERVER"
@@ -2328,6 +2422,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g29ozb46vw/out/v1/f8252e5b35e14ccea40f4300ed0d0b30/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "b646ab71b720aa0b4e67a7c9306e9e57:157d96bb3c9ad25626bfb7f770cbd9ec",
+            "kid": "b646ab71b720aa0b4e67a7c9306e9e57",
+            "key": "157d96bb3c9ad25626bfb7f770cbd9ec",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2346,7 +2463,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/bal-pit in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2365,7 +2482,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2551,6 +2668,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "PLAYZ TV LIVE",
         "PLAYZTV Live [FHD]",
         "PlayZTV Live",
@@ -2566,6 +2684,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4",
+            "kid": "d337254506e7975095a6cf6b304fe110",
+            "key": "b43bde85645e3ece95d9e01afbf71bd4",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PLAYZ TV LIVE",
           "type": "direct",
           "resolverType": "direct",
@@ -2585,7 +2726,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2604,7 +2745,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/no-tb in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2623,7 +2764,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2668,6 +2809,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NFL GAMEPASS - AQ",
         "Sky Top Event- AQ",
         "PlayZTV Live",
         "PLAYZTV Live [FHD]",
@@ -2683,6 +2825,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1",
+            "kid": "118c9199d68328e3c7749363eed4d67a",
+            "key": "3fb7da4acf3bafde89c54d81a46b74c1",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "Sky Top Event- AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2707,7 +2872,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -2727,7 +2892,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2746,7 +2911,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/jax-hou in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2925,6 +3090,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SPORTSNET AQ",
         "PlayZTV Live",
         "SD STREAM",
         "HD SERVER",
@@ -2940,6 +3106,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "SPORTSNET AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/r6oigrovm8/r6oigrovm8/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "8f1f8c1f5e3956c5d14335820ca4e393:e541ae3c727b0485aac7b400f636dfdd",
+            "kid": "8f1f8c1f5e3956c5d14335820ca4e393",
+            "key": "e541ae3c727b0485aac7b400f636dfdd",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2958,7 +3147,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2980,7 +3169,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3000,7 +3189,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",

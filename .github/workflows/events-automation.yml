@@ -1,4 +1,4 @@
-name: Update event.json
+name: Update event.json and event.m3u
 
 on:
   schedule:
@@ -16,10 +16,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update-event-json:
-    name: Sync PlayZ events to event.json
+  update-events:
+    name: Scrape PlayZ events into event.json + event.m3u
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -29,17 +29,17 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Fetch events and write event.json
+      - name: Scrape events and build event.json + event.m3u
         run: node scripts/sync-events.mjs
 
-      - name: Commit event.json if changed
+      - name: Commit event.json and event.m3u if changed
         run: |
-          if git diff --quiet -- event.json; then
-            echo "event.json unchanged; nothing to commit"
+          if [ -z "$(git status --porcelain -- event.json event.m3u)" ]; then
+            echo "event.json and event.m3u unchanged; nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add event.json
-          git commit -m "chore: update event.json [skip ci]"
+          git add event.json event.m3u
+          git commit -m "chore: update event.json and event.m3u [skip ci]"
           git push

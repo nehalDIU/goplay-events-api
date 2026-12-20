@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T21:55:28.347Z",
+  "updatedAt": "2026-12-20T22:00:39.598Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 166,
+  "playlistEntries": 164,
   "counts": {
     "total": 65,
-    "live": 14,
-    "upcoming": 31,
+    "live": 18,
+    "upcoming": 27,
     "ended": 20,
     "unknown": 0
   },
@@ -2409,15 +2409,15 @@
       ]
     },
     {
-      "id": "evt_c307f3e2fa14",
+      "id": "evt_6f2f8e4074e4",
       "category": "Boxing",
       "categoryLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
       "eventName": "HYPE",
-      "teamA": "Jose Aldo",
-      "teamB": "Lazy Boy",
-      "match": "Jose Aldo vs Lazy Boy",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/467463/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/470046/image",
+      "teamA": "Bahamondes",
+      "teamB": "Covington",
+      "match": "Bahamondes vs Covington",
+      "teamAFlag": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+      "teamBFlag": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
       "eventLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
       "startTime": "2026-12-20T22:00:00.000Z",
       "endTime": "2026-12-21T05:00:00.000Z",
@@ -2426,19 +2426,16 @@
       "estimatedEndTime": "2026-12-21T05:00:00.000Z",
       "date": "20/12/2026",
       "time": "22:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "DAZN AQ",
-        "HD SERVER",
-        "HD SERVER",
-        "SD STREAM"
+        "DAZN AQ"
       ],
       "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c307f3e2fa14/streams",
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6f2f8e4074e4/streams",
       "startLocal": "2026-12-21 04:00",
       "startLocalIso": "2026-12-21T04:00:00",
       "startLocalDate": "2026-12-21",
@@ -2467,71 +2464,6 @@
             "customUa": false
           },
           "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63069/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://pl.playlist6.space/playlist/63069/simplefuturetower92/caxi",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.48/hls/LOLOLOLOLO.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
         }
       ]
     },
@@ -2553,12 +2485,13 @@
       "estimatedEndTime": "2026-12-21T22:00:00.000Z",
       "date": "20/12/2026",
       "time": "22:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PRIME VIDEO - AQ",
         "TSN SPORTS - AQ",
         "PlayZTV Live",
         "AQ",
@@ -2574,6 +2507,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "PRIME VIDEO - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ad3k1rwizx/ad3k1rwizx/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "5ccae3fdbf79157c4a438a5263c94812:9908e8b015143a42e1ce5eca13839c97",
+            "kid": "5ccae3fdbf79157c4a438a5263c94812",
+            "key": "9908e8b015143a42e1ce5eca13839c97",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "TSN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2596,7 +2552,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2615,7 +2571,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2637,7 +2593,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2675,8 +2631,8 @@
       "estimatedEndTime": "2026-12-21T22:00:00.000Z",
       "date": "20/12/2026",
       "time": "22:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2868,8 +2824,8 @@
       "estimatedEndTime": "2026-12-21T22:00:00.000Z",
       "date": "20/12/2026",
       "time": "22:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T20:50:32.251Z",
+  "updatedAt": "2026-12-20T21:00:44.980Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 171,
   "counts": {
     "total": 81,
-    "live": 20,
-    "upcoming": 35,
+    "live": 21,
+    "upcoming": 34,
     "ended": 26,
     "unknown": 0
   },
@@ -3381,8 +3381,8 @@
       "estimatedEndTime": "2026-12-21T00:00:00.000Z",
       "date": "20/12/2026",
       "time": "21:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

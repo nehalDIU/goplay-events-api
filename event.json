@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T18:20:30.967Z",
+  "updatedAt": "2026-12-20T18:25:23.721Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 181,
+  "playlistEntries": 182,
   "counts": {
     "total": 84,
     "live": 19,
@@ -1551,10 +1551,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "DAZN AQ",
-        "PlayZTV Live",
-        "DAZN FHD",
-        "SD STREAM",
-        "DAZN SD"
+        "HD SERVER",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d0ad76814d58/streams",
@@ -1589,11 +1587,13 @@
         },
         {
           "index": 2,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63069/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -1603,34 +1603,14 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
+          "playable": true
         },
         {
           "index": 3,
-          "name": "DAZN FHD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://taifood-blog.asia/embed/pacheco-vs-fulghum-32224",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://taifood-blog.asia/embed/pacheco-vs-fulghum-32224 in a WebView (fetch failed)"
-        },
-        {
-          "index": 4,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/NGGG.m3u8",
+          "url": "http://193.47.62.50/hls/LOLOLOLOLO.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -1646,25 +1626,6 @@
             "customUa": false
           },
           "playable": true
-        },
-        {
-          "index": 5,
-          "name": "DAZN SD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://taifood-blog.asia/embed/pacheco-vs-fulghum-32224_540p",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://taifood-blog.asia/embed/pacheco-vs-fulghum-32224_540p in a WebView (fetch failed)"
         }
       ]
     },
@@ -2126,7 +2087,8 @@
         "FHD STREAM",
         "HD STREAM",
         "XRREAM HM",
-        "AYA HD"
+        "AYA HD",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_fe5a41249d15/streams",
@@ -2275,6 +2237,25 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamec.st/embed/ch30.php in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 8,
+          "name": "SD STREAM",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://sportsguru.st/frame/espn-401873127?source=0",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://sportsguru.st/frame/espn-401873127?source=0 in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },

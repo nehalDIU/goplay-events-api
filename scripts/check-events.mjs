@@ -5,10 +5,18 @@
  * Used by .github/workflows/events-automation.yml (every 5 minutes) and can
  * also be run locally or triggered on demand.
  *
+ * Exit codes:
+ *   0 = API healthy, OR API reachable but upstream events.txt is unavailable
+ *       (reported as DEGRADED; integration tests are skipped by the workflow)
+ *   1 = the Worker itself is unreachable or returned an unexpected failure
+ *
  * Env:
- *   EVENTS_API_BASE   Override API base URL (default: deployed Worker).
- *   GITHUB_STEP_SUMMARY  If set, appends a Markdown report for GitHub Actions.
+ *   EVENTS_API_BASE       Override API base URL (default: deployed Worker).
+ *   GITHUB_STEP_SUMMARY   If set, appends a Markdown report for GitHub Actions.
+ *   GITHUB_OUTPUT         If set, writes `healthy=true|false` for later steps.
  */
+
+import fs from "node:fs";
 
 const BASE = (
   process.env.EVENTS_API_BASE || "https://goplay-events-api.nehaldiu.workers.dev"
@@ -22,20 +30,30 @@ function fail(msg) {
 async function getJson(path) {
   const url = BASE + path;
   const started = Date.now();
-  const res = await fetch(url, {
-    headers: {
-      "User-Agent": "goplay-events-automation/1.0",
-      Accept: "application/json",
-    },
-  });
-  const ms = Date.now() - started;
-  let body = null;
   try {
-    body = await res.json();
-  } catch {
-    // non-JSON response
+    const res = await fetch(url, {
+      headers: {
+        "User-Agent": "goplay-events-automation/1.0",
+        Accept: "application/json",
+      },
+    });
+    const ms = Date.now() - started;
+    let body = null;
+    try {
+      body = await res.json();
+    } catch {
+      // non-JSON response
+    }
+    return { url, status: res.status, body, ms, error: null };
+  } catch (err) {
+    return {
+      url,
+      status: 0,
+      body: null,
+      ms: Date.now() - started,
+      error: String(err?.message || err),
+    };
   }
-  return { url, status: res.status, body, ms };
 }
 
 const lines = [];
@@ -56,15 +74,30 @@ const healthOk =
   health.body?.success === true &&
   health.body?.data?.status === "ok";
 
+// The Worker is up but cannot reach the upstream PlayZ feed (e.g. Cloudflare
+// blocks create-image-ai.fun with HTTP 403). Treat that as DEGRADED, not a
+// failed run. Real Worker problems (unreachable, 5xx without UPSTREAM_UNREACHABLE)
+// still fail the run below.
+const upstreamOutage =
+  !healthOk &&
+  health.status === 503 &&
+  health.body?.success === false &&
+  (health.body?.error?.code === "UPSTREAM_UNREACHABLE" ||
+    health.body?.status === "degraded");
+
+const healthMark = healthOk ? "✅" : upstreamOutage ? "⚠️" : "❌";
 lines.push("## Health");
 lines.push(
-  `- \`GET /health?deep=1\` -> HTTP ${health.status} (${health.ms} ms) ${
-    healthOk ? "✅" : "❌"
+  `- \`GET /health?deep=1\` -> HTTP ${health.status} (${health.ms} ms) ${healthMark}${
+    upstreamOutage ? " **DEGRADED — upstream feed unavailable**" : ""
   }`
 );
 if (!healthOk) {
-  lines.push(`- Response: \`${JSON.stringify(health.body).slice(0, 300)}\``);
-  fail(`health check failed (HTTP ${health.status})`);
+  const detail = health.error
+    ? health.error
+    : JSON.stringify(health.body).slice(0, 300);
+  lines.push(`- Response: \`${detail}\``);
+  if (!upstreamOutage) fail(`health check failed (HTTP ${health.status})`);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -77,17 +110,19 @@ const liveOk =
   live.body?.success === true &&
   Array.isArray(live.body?.data);
 const liveEvents = liveOk ? live.body.data : [];
+const liveMark = liveOk ? "✅" : upstreamOutage ? "⚠️" : "❌";
 
 lines.push("");
 lines.push("## Live events");
 lines.push(
-  `- \`GET /api/v1/events/live?tz=Asia/Dhaka\` -> HTTP ${live.status} (${live.ms} ms), **${liveEvents.length} live** ${
-    liveOk ? "✅" : "❌"
-  }`
+  `- \`GET /api/v1/events/live?tz=Asia/Dhaka\` -> HTTP ${live.status} (${live.ms} ms), **${
+    liveOk ? `${liveEvents.length} live` : upstreamOutage ? "unavailable (upstream outage)" : "error"
+  }** ${liveMark}`
 );
 if (!liveOk) {
-  lines.push(`- Response: \`${JSON.stringify(live.body).slice(0, 300)}\``);
-  fail(`live events failed (HTTP ${live.status})`);
+  const detail = live.error ? live.error : JSON.stringify(live.body).slice(0, 300);
+  lines.push(`- Response: \`${detail}\``);
+  if (!upstreamOutage) fail(`live events failed (HTTP ${live.status})`);
 }
 for (const ev of liveEvents.slice(0, 10)) {
   lines.push(
@@ -108,26 +143,51 @@ const activeOk =
   active.body?.success === true &&
   Array.isArray(active.body?.data);
 const counts = active.body?.meta?.counts || null;
+const activeMark = activeOk ? "✅" : upstreamOutage ? "⚠️" : "❌";
 
 lines.push("");
 lines.push("## Active events");
 lines.push(
   `- \`GET /api/v1/events/active?tz=Asia/Dhaka&limit=500\` -> HTTP ${active.status} (${active.ms} ms), **${
-    activeOk ? active.body.data.length : "?"
-  } events**, counts=${JSON.stringify(counts)} ${activeOk ? "✅" : "❌"}`
+    activeOk
+      ? `${active.body.data.length} events`
+      : upstreamOutage
+        ? "unavailable (upstream outage)"
+        : "error"
+  }**, counts=${JSON.stringify(counts)} ${activeMark}`
 );
 if (!activeOk) {
-  lines.push(`- Response: \`${JSON.stringify(active.body).slice(0, 300)}\``);
-  fail(`active events failed (HTTP ${active.status})`);
+  const detail = active.error ? active.error : JSON.stringify(active.body).slice(0, 300);
+  lines.push(`- Response: \`${detail}\``);
+  if (!upstreamOutage) fail(`active events failed (HTTP ${active.status})`);
 }
 
+/* -------------------------------------------------------------------------- */
+/* Result                                                                     */
+/* -------------------------------------------------------------------------- */
+
+const healthy = healthOk && liveOk && activeOk;
+const degraded = !healthy && Boolean(upstreamOutage) && !process.exitCode;
+
 lines.push("");
-lines.push(process.exitCode ? "**Result: FAILED**" : "**Result: OK**");
+if (process.exitCode) {
+  lines.push("**Result: FAILED**");
+} else if (healthy) {
+  lines.push("**Result: OK**");
+} else if (degraded) {
+  lines.push(
+    "**Result: DEGRADED — upstream `events.txt` unavailable; run passes and integration tests are skipped**"
+  );
+} else {
+  lines.push("**Result: OK**");
+}
 
 const summary = lines.join("\n");
 console.log(summary);
 
 if (process.env.GITHUB_STEP_SUMMARY) {
-  const fs = await import("node:fs");
   fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + "\n");
+}
+if (process.env.GITHUB_OUTPUT) {
+  fs.appendFileSync(process.env.GITHUB_OUTPUT, `healthy=${healthy}\n`);
 }

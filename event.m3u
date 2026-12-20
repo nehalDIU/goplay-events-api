@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T19:45:32.739Z
+#EXT-X-UPDATED: 2026-12-20T19:55:36.261Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -369,6 +369,24 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/I666QQQQQAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=be173377ce390f3018572aa529a512e1:aef5627da801345672281aa0c63b5d09
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ioxm1c83m9/out/v1/d3dcc20f4b144ab2ad1077256bef36dd/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=766f423d103ead27728ae22f8a3eea49:287de9a34b96831bed14b5546d36d6b3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s37ojwbf5e/out/v1/94e615b29bb94706a5e26d6cb46660a3/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=503e7f828a8abf76a771cc5e20b1b190:966b4760a3964153da5d0cf5f7317b82
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eygaomv4pa/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -381,45 +399,65 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - CBS SPORTS - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTVLCOPT:http-origin=https://amazon.com
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+
 #EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - Sport CZ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - Sport CZ - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - CBS SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - HD SERVER
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549216_gqzm.m3u8?auth_key=1797798285-0-0-08c412f16f158bab4408300a38eda026&token=ed3c967c7de8ae90&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="evt_e539e674584f" tvg-name="[LIVE] Atalanta vs SSC Napoli - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [LIVE] Atalanta vs SSC Napoli - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/UYYY.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_906e0c61b705" tvg-name="[UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - SPORTDIGITAL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - SPORTDIGITAL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
 
-#EXTINF:-1 tvg-id="evt_906e0c61b705" tvg-name="[UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=winplus
+#EXTINF:-1 tvg-id="evt_906e0c61b705" tvg-name="[UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/winplus/index.m3u8?token=53d9c4d2a4ca7af5433014732739e9abad07c5ed-db-1797836425-1797782425|Referer=https://streamxhd1.com/live1.php?stream=winplus&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://live200.kravonstreamdelivery.com/live/channel6.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_b6b3276cb211" tvg-name="[UPCOMING 2026-12-21 02:00] US Reipertswiller vs RC Lens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] US Reipertswiller vs RC Lens - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=winplus
+#EXTINF:-1 tvg-id="evt_906e0c61b705" tvg-name="[UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] RC Lens vs US Reipertswiller - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/winplus/index.m3u8?token=53d9c4d2a4ca7af5433014732739e9abad07c5ed-db-1797836425-1797782425|Referer=https://streamxhd1.com/live1.php?stream=winplus&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+https://live2686.quazrixlivedelivery.com/livecdn/channel-6.flv?auth_key=3000001797795501-0-0-a92d0942f030923ed646fbcd54c117db|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - FANCODE - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - D Sports ES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - D Sports ES - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -428,9 +466,49 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - ESPN DEPORTES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - CAZE TV BR - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - CAZE TV BR - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - SETANTA SPORTS RU AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - TAPMAD - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - ESPN DEPORTES HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - ESPN DEPORTES HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63084/load-playlist-multi?|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - HD SERVER
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8?auth_key=1797798411-0-0-8b3f8539236e06d96ed4e33e37603cae&token=8bfcc7f628d360ef&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - BeIN Arabic" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - BeIN Arabic
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cp11.adabmedia.com/hls2/bein1.m3u8
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_d246c67b9050" tvg-name="[UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] Deportivo de A Coruña vs Real Madrid - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.52/hls/UCCCaa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_66e94d53e242" tvg-name="[UPCOMING 2026-12-21 02:00] CD Castellón vs Granada - PlayZ TV LIVE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 02:00] CD Castellón vs Granada - PlayZ TV LIVE
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -438,14 +516,45 @@ https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
 #KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
-#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.48/hls/UYYYA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/c62e9f59-dafc-4bba-83db-a46addf3d99d/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_5fdc0744aab3" tvg-name="[UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:00] Brooklyn Nets vs Washington Wizards - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live200.kravonstreamdelivery.com/live/channel27.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5a97f897-0789-4375-a8f8-349359630111/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=22abf8f08d793d56bd24f5e739df37ed&wsABSTime=1797838744|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=3000001797795576-0-0-c0e43224b0227719964d00766ece4057|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_09d635e76539" tvg-name="[UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-21 02:30] Toronto Raptors vs Houston Rockets - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

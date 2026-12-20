@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T17:30:13.794Z
+#EXT-X-UPDATED: 2026-12-20T17:35:26.132Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -322,12 +322,29 @@ http://193.47.62.50/hls/L777AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; W
 #KODIPROP:inputstream.adaptive.license_key=86783c4631cb937e6ab6b3a266b4fd32:a7e3fc71338c99ae2e0db1ca570e2c7c
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/p8utjczoel/out/v1/a5fa170a38714206a8c1ce4003d04509/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_9a8cd1c46371" tvg-name="[LIVE] Getafe vs Levante UD - DAZN EN/ES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Getafe vs Levante UD - DAZN EN/ES - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=015dac71f3817e7e445071faad038960:5184ddbfc739729fdba05f0021d17aef
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3ttgmdqzif/out/v1/417e6ea294ad4fcd906456f0eb95d298/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_9a8cd1c46371" tvg-name="[LIVE] Getafe vs Levante UD - D Sports ES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Getafe vs Levante UD - D Sports ES - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_9a8cd1c46371" tvg-name="[LIVE] Getafe vs Levante UD - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Getafe vs Levante UD - HD SERVER
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565678_gqzm.m3u8?auth_key=1797790705-0-0-f033f544588ac95906bd349a24761f5d&token=23185a50d812b4e3&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="evt_9a8cd1c46371" tvg-name="[LIVE] Getafe vs Levante UD - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Getafe vs Levante UD - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/L777AAAAQQQQAQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_dc31f7bf1fc4" tvg-name="[LIVE] Deportivo Alavés vs Elche - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Deportivo Alavés vs Elche - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -388,11 +405,10 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qkvxe8ubng/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/NGGG.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
+#EXTINF:-1 tvg-id="evt_fb16e1fd88c6" tvg-name="[UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] Carolina Panthers vs Cincinnati Bengals - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=0d184fce4df431acadbd0ebf843391e14065bc6c-55-1797816694-1797762694|Referer=https://streamxhd1.com/live1.php?stream=espn5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/63038/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_27a64d445e40" tvg-name="[UPCOMING 2026-12-21 00:00] New York Giants vs Cleveland Browns - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-21 00:00] New York Giants vs Cleveland Browns - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

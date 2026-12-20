@@ -30,8 +30,10 @@ jobs:
           node-version: "20"
 
       - name: Probe deployed Events API
+        id: probe
         run: node scripts/check-events.mjs
 
       - name: Run Worker integration tests
+        if: steps.probe.outputs.healthy == 'true'
         working-directory: goplay-events-api
         run: node test/run-local.mjs

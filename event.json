@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-20T21:05:27.385Z",
+  "updatedAt": "2026-12-20T21:10:29.470Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 171,
+  "playlistEntries": 162,
   "counts": {
-    "total": 81,
-    "live": 22,
+    "total": 79,
+    "live": 20,
     "upcoming": 33,
     "ended": 26,
     "unknown": 0
   },
-  "total": 55,
+  "total": 53,
   "events": [
     {
       "id": "evt_d0ad76814d58",
@@ -261,171 +261,6 @@
       ]
     },
     {
-      "id": "evt_27a64d445e40",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NFL",
-      "teamA": "New York Giants",
-      "teamB": "Cleveland Browns",
-      "match": "New York Giants vs Cleveland Browns",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4426/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "startTime": "2026-12-20T18:00:00.000Z",
-      "endTime": "2026-12-20T21:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T21:30:00.000Z",
-      "date": "20/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "FOX NFL AQ",
-        "NFL GAMEPASS - AQ",
-        "PLAYZ TV Live",
-        "PLAYZTV Live [FHD]",
-        "PlayZTV Live",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_27a64d445e40/streams",
-      "startLocal": "2026-12-21 00:00",
-      "startLocalIso": "2026-12-21T00:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-21 03:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "FOX NFL AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vwg4lylmiq/out/v1/c9779092c77540b28d9b051e456538ec/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "bbb4bf49c145edc554d4e61335598323:57c84f71416e1252a703c43e71e066cb",
-            "kid": "bbb4bf49c145edc554d4e61335598323",
-            "key": "57c84f71416e1252a703c43e71e066cb",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "NFL GAMEPASS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4b5y9ozrhi/out/v1/54a727a9381b424593f4aace20ccc63b/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "1dc0b31513995035cff3bdc8e3485ee5:3367236d04e4dd99b4109c73fbd92f18",
-            "kid": "1dc0b31513995035cff3bdc8e3485ee5",
-            "key": "3367236d04e4dd99b4109c73fbd92f18",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "PLAYZ TV Live",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63074/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-20/cle-nyg",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/cle-nyg in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 5,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
-        },
-        {
-          "index": 6,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63037/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
       "id": "evt_3deba2b70685",
       "category": "American football",
       "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
@@ -612,232 +447,6 @@
             "customUa": false
           },
           "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_fe5a41249d15",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NFL",
-      "teamA": "Washington Commanders",
-      "teamB": "Atlanta Falcons",
-      "match": "Washington Commanders vs Atlanta Falcons",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4432/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4393/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "startTime": "2026-12-20T18:00:00.000Z",
-      "endTime": "2026-12-20T21:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-20T21:30:00.000Z",
-      "date": "20/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "FOX NFL AQ",
-        "NFL GAMEPASS - AQ",
-        "PlayZTV Live",
-        "PLAYZTV Live [FHD]",
-        "FHD STREAM",
-        "HD STREAM",
-        "XRREAM HM",
-        "AYA HD",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_fe5a41249d15/streams",
-      "startLocal": "2026-12-21 00:00",
-      "startLocalIso": "2026-12-21T00:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-21 03:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "FOX NFL AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lx3vioazsz/out/v1/0cca478a878b4ac7a1d7cd3d1fb3455b/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "4cf945e61bc74946f758c65b8ac29de2:39b71f67c9f3d2ca6d3f70057ac1f9cc",
-            "kid": "4cf945e61bc74946f758c65b8ac29de2",
-            "key": "39b71f67c9f3d2ca6d3f70057ac1f9cc",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "NFL GAMEPASS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91",
-            "kid": "9e3e56861728ad491720d7fac115c8cb",
-            "key": "c8917a5f5dac35296b92307c00906e91",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "PlayZTV Live",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63075/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-20/atl-wsh",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/atl-wsh in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 5,
-          "name": "FHD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63047/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "HD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://s5.crisphd.top/auth/80.m3u8?token=yGZoxAMAjR373CAXMpWS6yzDIhUzmTox9injpVx1Pt0xKhh6ud-yjrj1vgGIJ3ajlY8oPompkNic3nP6s53HWspwgH1nxDOLhhIBvCzvpsnKAEd_cqpvLWI0CDTHVFHRXWJk3l9dCE1_Q3-nNI_CRKhOc2HnyTW7nNlhYdljx1ZOBzX1drDN5WY2yFK9var8rHDxjO9AvLe5ATvL74nCVEIhY9TIICzpV9dsGR1CcSgGjrqg7shOFT8h6aF87RJ_lNmljnVLhNbQK1EBv2OVKnxThLzkyYhSbTiQrIjHd4C15ZWky7MB0AWZYMkiVlu3cOZhVM92QPvhgP2Rt7hL6fbPiuILqwfnxoi892FE9YSevPiqX-cMIS1rw7ofdeLoM8PhfEOXeDmH8HTdBn5zHdVvCxOsqy75REraEcj7hlox4miyKPHMmYjhV47w6-V0e1dAUnwYkXvJYdK9qQadDFoeLoCHFgsEzgSiV9ePaW9X-FGe5Z94idNkt22eYWedZ2f6IjVXZ10cYfJaYdPLEx_xNPOeoL_5qULK07Q97SsYF2JmI1et0Xr-opV6P_JxlcKKRznqSJ-OwzIiTvNa0HWTA3cROmRgkQ0MJ6AbYrP0XXvJQmKuAODjnvjdQjQGiuTXBCU8BsAyci01RS_39pgsJzn03ZeTVVVXLgeP8RM",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "XRREAM HM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://hls.xyzstreams.rw/nfl6/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101",
-          "headers": {
-            "Referer": "https://xyzstreams.space/embed?nfl6",
-            "Origin": "https://xyzstreams.space"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "AYA HD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamec.st/embed/ch30.php",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamec.st/embed/ch30.php in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 9,
-          "name": "SD STREAM",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://sportsguru.st/frame/espn-401873127?source=0",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://sportsguru.st/frame/espn-401873127?source=0 in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -3531,6 +3140,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "PlayZTV Live",
+        "HD STREAM",
         "PLAYZTV Live [FHD]",
         "NFL LIVE 2"
       ],
@@ -3563,6 +3173,27 @@
         },
         {
           "index": 2,
+          "name": "HD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://hls.xyzstreams.rw/nfl9/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101",
+          "headers": {
+            "Referer": "https://xyzstreams.space/embed?nfl6",
+            "Origin": "https://xyzstreams.space"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -3581,7 +3212,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/nyj-ari in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "NFL LIVE 2",
           "type": "direct",
           "resolverType": "direct",

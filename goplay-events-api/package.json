@@ -1,0 +1,12 @@
+{
+  "name": "goplay-events-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker: real-time sports events API in front of the PlayZ TV endpoints, for GoGoPlay.",
+  "scripts": {
+    "test": "node test/run-local.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  }
+}

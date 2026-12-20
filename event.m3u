@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T16:40:39.027Z
+#EXT-X-UPDATED: 2026-12-20T16:50:33.383Z
 
 #EXTINF:-1 tvg-id="evt_92978569a6fb" tvg-name="[LIVE] ILT T20 - WILLOW AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Live Events - Cricket", [LIVE] ILT T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -306,6 +306,11 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eX
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8
 
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - PEACOCK HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - PEACOCK HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi?|Referer=https://gooz.aapmains.net
+
 #EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - BeIN Arabic HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
@@ -316,17 +321,19 @@ https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live3979.zundrixmediapipeline.com/live/channel1.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - HD Server" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - HD Server
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi?|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - SD STREAM
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_8d337a06dfc5" tvg-name="[LIVE] Arsenal vs Manchester United - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Manchester United - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.55/hls/UCCCa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_e093b5f003dd" tvg-name="[UPCOMING 2026-12-20 23:00] Genoa vs Udinese - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-20 23:00] Genoa vs Udinese - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

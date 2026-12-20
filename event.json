@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T16:40:39.027Z",
+  "updatedAt": "2026-12-20T16:50:33.383Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 148,
+  "playlistEntries": 149,
   "counts": {
     "total": 102,
     "live": 14,
@@ -1653,12 +1653,14 @@
         "FUBO SPORTS - ALT",
         "SKY SPORTS PL - AQ",
         "SETANTA SPORTS RU AQ",
-        "PLAYZTV Live [FHD]",
+        "PEACOCK HD",
         "PlayZTV Live",
         "BeIN Arabic HD",
         "HD SERVER",
         "HD Server",
-        "SD STREAM"
+        "PLAYZTV Live [FHD]",
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8d337a06dfc5/streams",
@@ -1779,13 +1781,15 @@
         },
         {
           "index": 6,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
+          "name": "PEACOCK HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi?",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/pl/2026-12-20/ars-mun",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1793,8 +1797,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-20/ars-mun in a WebView (Resolver response did not contain 'playback_url')"
+          "playable": true
         },
         {
           "index": 7,
@@ -1876,7 +1879,26 @@
         },
         {
           "index": 11,
-          "name": "SD STREAM",
+          "name": "PLAYZTV Live [FHD]",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/pl/2026-12-20/ars-mun",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-20/ars-mun in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 12,
+          "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty",
@@ -1884,6 +1906,28 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 13,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/UCCCa.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,

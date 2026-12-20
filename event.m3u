@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-20T20:10:27.292Z
+#EXT-X-UPDATED: 2026-12-20T20:15:32.135Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -297,6 +297,12 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8?auth_key=1797794251
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/I666QQQQQAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5ce24e4f5997" tvg-name="[LIVE] Darts - DAZN DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2772a7d5cfb6b55614b09a049ec07de4:af6bb68902fcaf4a8e4d73d3253bca21
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nolqkkdhfu/out/v1/b797a082b3b040f7a2338edbcb660064/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_5ce24e4f5997" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

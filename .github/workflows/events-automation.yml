@@ -1,0 +1,37 @@
+name: Events API Automation
+
+on:
+  schedule:
+    # GitHub's shortest cron interval (UTC): every 5 minutes.
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  # Any repository_dispatch event, e.g. {"event_type": "cron-refresh"}
+  repository_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: events-api-automation
+  cancel-in-progress: false
+
+jobs:
+  events-check:
+    name: Check live events API
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Probe deployed Events API
+        run: node scripts/check-events.mjs
+
+      - name: Run Worker integration tests
+        working-directory: goplay-events-api
+        run: node test/run-local.mjs

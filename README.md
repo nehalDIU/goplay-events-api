@@ -68,7 +68,10 @@ Workflow: `.github/workflows/events-automation.yml`
 - **External trigger:** `repository_dispatch` or `workflow_dispatch` via the GitHub API.
 - **What it does:** probes `/health?deep=1`, `/api/v1/events/live`, and
   `/api/v1/events/active`, writes a Markdown summary to the run page, then runs the
-  Worker integration tests (`goplay-events-api/test/run-local.mjs`).
+  Worker integration tests (`goplay-events-api/test/run-local.mjs`) when the upstream feed
+  is healthy. If the upstream `events.txt` is unavailable, the run reports **DEGRADED**
+  and still succeeds (integration tests are skipped), so upstream outages don't spam
+  failed runs; real Worker failures still fail the run.
 
 ### Triggering every 5 minutes with cron-job.org
 

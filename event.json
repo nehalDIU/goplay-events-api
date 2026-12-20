@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T20:00:40.770Z",
+  "updatedAt": "2026-12-20T20:05:26.617Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 168,
+  "playlistEntries": 165,
   "counts": {
     "total": 81,
     "live": 20,
@@ -3267,6 +3267,7 @@
       "streamNames": [
         "TSN SPORTS - AQ",
         "AQ",
+        "SETANTA SPORTS RU AQ",
         "PLAYZTV Live [FHD]",
         "HD SERVER",
         "HD SERVER",
@@ -3327,6 +3328,24 @@
         },
         {
           "index": 3,
+          "name": "SETANTA SPORTS RU AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": true,
+            "hasVpnDetection": true,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -3345,7 +3364,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2026-12-20/hou-tor in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3366,7 +3385,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -3387,7 +3406,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -5978,93 +5997,8 @@
       "startLocalDate": "2027-01-24",
       "startLocalTime": "08:00:00",
       "endLocal": "2027-01-24 15:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "FUBO SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681",
-            "kid": "fa5e8db5359fc7d1f15207d5de2a3ac4",
-            "key": "78a6c0a41972dfdba2145ae0ad4bd681",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": true,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/62371/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://pl.playlist6.space/playlist/62371/simplefuturetower92/caxi",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/AGGGA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
+      "streams": [],
+      "streamsError": "INTERNAL_ERROR - Unexpected server error"
     },
     {
       "id": "evt_a90a84ec4d40",

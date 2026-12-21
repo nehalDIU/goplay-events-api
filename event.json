@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T13:45:31.975Z",
+  "updatedAt": "2026-12-21T13:50:31.223Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 130,
+  "playlistEntries": 129,
   "counts": {
-    "total": 62,
+    "total": 61,
     "live": 1,
-    "upcoming": 50,
+    "upcoming": 49,
     "ended": 11,
     "unknown": 0
   },
-  "total": 51,
+  "total": 50,
   "events": [
     {
       "id": "evt_4c0de061cd12",
@@ -290,58 +290,6 @@
           },
           "drm": null,
           "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_226fe3d2fbaa",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Indian Super League",
-      "teamA": "East Bengal FC",
-      "teamB": "NorthEast United FC",
-      "match": "East Bengal FC vs NorthEast United FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/40655/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/174602/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTime": "2026-12-21T14:00:00.000Z",
-      "endTime": "2026-12-21T16:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T16:20:00.000Z",
-      "date": "21/12/2026",
-      "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_226fe3d2fbaa/streams",
-      "startLocal": "2026-12-21 20:00",
-      "startLocalIso": "2026-12-21T20:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "20:00:00",
-      "endLocal": "2026-12-21 22:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RWFzdCUyMEJlbmdhbCUyMEZDJTIwdnMlMjBOb3J0aEVhc3QlMjBVbml0ZWQlMjBGQw==",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -3392,7 +3340,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=0 in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=0 in a WebView (This operation was aborted)"
         },
         {
           "index": 13,
@@ -3433,7 +3381,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=1 in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=1 in a WebView (This operation was aborted)"
         }
       ]
     },

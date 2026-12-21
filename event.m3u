@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T15:35:26.334Z
+#EXT-X-UPDATED: 2026-12-21T15:45:32.763Z
 
 #EXTINF:-1 tvg-id="evt_4c0de061cd12" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -96,16 +96,18 @@ http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8|Referer=http://www.fawanews.sc/&Orig
 https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_a244f6ec33b0" tvg-name="[UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=fox_deportes_usa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com:443/fox_deportes_usa/mono.m3u8?token=fae97f9bb9329c62b88bafd8bdea47c0c3f2a2ba-b8-1797875108-1797857108|Referer=https://streamtp99a.sbs/global1.php?stream=fox_deportes_usa&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/DIIIIAAAQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_bc5302e1fa15" tvg-name="[UPCOMING 2026-12-21 23:00] Trabzonspor vs Kocaelispor - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Trabzonspor vs Kocaelispor - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com:443/espn5/mono.m3u8?token=1761c207515a9f0bed18b8e6180e3467d1d13ffe-90-1797875107-1797857107|Referer=https://streamtp99a.sbs/global1.php?stream=espn5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/DIIIIAAAQQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_7125178f8fa8" tvg-name="[UPCOMING 2026-12-22 00:00] SNOOKER - TNT SPORTS 1 - AQ" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [UPCOMING 2026-12-22 00:00] SNOOKER - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -147,10 +149,11 @@ http://193.47.62.41/hls/D333AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 http://193.47.62.41/hls/D333AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_4b6098c694d3" tvg-name="[UPCOMING 2026-12-22 00:45] Rio Ave vs Benfica - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 00:45] Rio Ave vs Benfica - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=dsports2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com:443/dsports2/mono.m3u8?token=43ed37fa6465d528448674f7746e2bad9ec3e47e-cc-1797875108-1797857108|Referer=https://streamtp99a.sbs/global1.php?stream=dsports2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.50/hls/KERRRAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_dbec49fab7ff" tvg-name="[UPCOMING 2026-12-22 01:00] Toronto Maple Leafs vs Washington Capitals - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-22 01:00] Toronto Maple Leafs vs Washington Capitals - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -309,7 +312,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c04512
 
 #EXTINF:-1 tvg-id="evt_80c57ffd827d" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797910318~acl=/*~id=78009961047856005816089737190007~hmac=7d3cc62020e3b6fa4d46e7ec70954fd46da7eae6d34f08bb26eebc81c76827f8
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797910925~acl=/*~id=70701443590712207660575027538940~hmac=d34635acf55b75670ffb22f0eed37f5883ff96ef725590eee831edc36f02f7ed
 
 #EXTINF:-1 tvg-id="evt_38a9de238f34" tvg-name="[UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo" group-title="Live Events - Sailing", [UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

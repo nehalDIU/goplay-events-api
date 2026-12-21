@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T13:15:33.922Z
+#EXT-X-UPDATED: 2026-12-21T13:20:39.418Z
 
 #EXTINF:-1 tvg-id="evt_4c0de061cd12" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -116,12 +116,6 @@ https://khala.futvivosk.com/global/dsports/index.m3u8?token=9a406748a70f217877e6
 #EXTINF:-1 tvg-id="evt_47983e643f38" tvg-name="[UPCOMING 2026-12-22 02:00] Chelsea vs Aston Villa - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 02:00] Chelsea vs Aston Villa - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_21b46bede092" tvg-name="[UPCOMING 2026-12-22 02:45] Famalicão vs FC Porto - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 02:45] Famalicão vs FC Porto - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports2
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/dsports2/index.m3u8?token=bc46fe61be87f3c9feb13c64848bed2fde277911-da-1797865217-1797811217|Referer=https://streamxhd1.com/live1.php?stream=dsports2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a225a9354e8c" tvg-name="[UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -254,7 +248,7 @@ https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c04512
 
 #EXTINF:-1 tvg-id="evt_80c57ffd827d" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901809~acl=/*~id=80756140381521974371804972533947~hmac=7603b8ca41940407dcc4d69c19ef35037a6937dc4caa7e64a7345b7112328d65
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797902416~acl=/*~id=35715788799668114631434979403918~hmac=f55207e884166972a056b15dda807a437b9d2f0375c960a31978bcdeb5aa21a7
 
 #EXTINF:-1 tvg-id="evt_38a9de238f34" tvg-name="[UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo" group-title="Live Events - Sailing", [UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

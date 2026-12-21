@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T19:10:29.487Z",
+  "updatedAt": "2026-12-21T19:15:31.692Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 141,
+  "playlistEntries": 149,
   "counts": {
-    "total": 62,
+    "total": 66,
     "live": 7,
-    "upcoming": 43,
+    "upcoming": 47,
     "ended": 12,
     "unknown": 0
   },
-  "total": 50,
+  "total": 54,
   "events": [
     {
       "id": "evt_3ea70bdb3fb9",
@@ -1007,7 +1007,7 @@
       "status": "upcoming",
       "isLive": false,
       "isHot": false,
-      "priority": -1,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "PREMIER SPORTS - AQ",
@@ -1022,8 +1022,106 @@
       "startLocalDate": "2026-12-22",
       "startLocalTime": "02:00:00",
       "endLocal": "2026-12-22 04:20",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
+      "streams": [
+        {
+          "index": 1,
+          "name": "PREMIER SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+            "kid": "1444f4235529f183f0a5a486befe9cdb",
+            "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "beIN ENGLISH - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "kid": "7995c724a13748ed970840a8ab5bb9b3",
+            "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "D SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
+            "kid": "f836853d8eac19446ed9535f5fc568b1",
+            "key": "b3bc5ef00602b29abac7e482d3d9fbf3",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "FANCODE - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0"
+          },
+          "drm": {
+            "raw": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+            "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+            "key": "f2886951de89b084ef21e4281ec20ab6",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
     },
     {
       "id": "evt_47983e643f38",
@@ -1046,7 +1144,7 @@
       "status": "upcoming",
       "isLive": false,
       "isHot": false,
-      "priority": -1,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "SKY SPORTS - AQ",
@@ -2295,6 +2393,58 @@
       ]
     },
     {
+      "id": "evt_a2c2258f6233",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Indian Super League",
+      "teamA": "Bengaluru FC",
+      "teamB": "Punjab FC",
+      "match": "Bengaluru FC vs Punjab FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/118670/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/230661/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
+      "startTime": "2026-12-22T11:30:00.000Z",
+      "endTime": "2026-12-22T13:50:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-22T13:50:00.000Z",
+      "date": "22/12/2026",
+      "time": "11:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a2c2258f6233/streams",
+      "startLocal": "2026-12-22 17:30",
+      "startLocalIso": "2026-12-22T17:30:00",
+      "startLocalDate": "2026-12-22",
+      "startLocalTime": "17:30:00",
+      "endLocal": "2026-12-22 19:50",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmVuZ2FsdXJ1JTIwRkMlMjB2cyUyMFB1bmphYiUyMEZD",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
       "id": "evt_1d4b6087f940",
       "category": "Cricket",
       "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
@@ -2639,6 +2789,162 @@
           "headers": {},
           "drm": null,
           "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_1dc121c16231",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Football League Trophy",
+      "teamA": "Barnet",
+      "teamB": "Leicester City",
+      "match": "Barnet vs Leicester City",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/77/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
+      "startTime": "2026-12-22T19:00:00.000Z",
+      "endTime": "2026-12-22T21:20:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-22T21:20:00.000Z",
+      "date": "22/12/2026",
+      "time": "19:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_1dc121c16231/streams",
+      "startLocal": "2026-12-23 01:00",
+      "startLocalIso": "2026-12-23T01:00:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "01:00:00",
+      "endLocal": "2026-12-23 03:20",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmFybmV0JTIwdnMlMjBMZWljZXN0ZXIlMjBDaXR5",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_b7eba2a64ad2",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Supercoppa Italiana",
+      "teamA": "Inter",
+      "teamB": "Lazio",
+      "match": "Inter vs Lazio",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/2697/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/2699/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",
+      "startTime": "2026-12-22T20:00:00.000Z",
+      "endTime": "2026-12-22T22:20:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-22T22:20:00.000Z",
+      "date": "22/12/2026",
+      "time": "20:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b7eba2a64ad2/streams",
+      "startLocal": "2026-12-23 02:00",
+      "startLocalIso": "2026-12-23T02:00:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "02:00:00",
+      "endLocal": "2026-12-23 04:20",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SW50ZXIlMjB2cyUyMExhemlv",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_c3cb75cd358e",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Liga Portugal Betclic",
+      "teamA": "Sporting CP",
+      "teamB": "Estoril Praia",
+      "match": "Sporting CP vs Estoril Praia",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/3001/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4500/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
+      "startTime": "2026-12-22T20:45:00.000Z",
+      "endTime": "2026-12-22T23:05:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-22T23:05:00.000Z",
+      "date": "22/12/2026",
+      "time": "20:45:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c3cb75cd358e/streams",
+      "startLocal": "2026-12-23 02:45",
+      "startLocalIso": "2026-12-23T02:45:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "02:45:00",
+      "endLocal": "2026-12-23 05:05",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U3BvcnRpbmclMjBDUCUyMHZzJTIwRXN0b3JpbCUyMFByYWlh",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

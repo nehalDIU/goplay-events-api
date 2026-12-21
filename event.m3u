@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T11:25:36.448Z
+#EXT-X-UPDATED: 2026-12-21T11:30:41.589Z
 
 #EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -48,12 +48,6 @@ https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/IIIIA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_4c0de061cd12" tvg-name="[UPCOMING 2026-12-21 18:45] Darts - DAZN DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-21 18:45] Darts - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=2772a7d5cfb6b55614b09a049ec07de4:af6bb68902fcaf4a8e4d73d3253bca21
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nolqkkdhfu/out/v1/b797a082b3b040f7a2338edbcb660064/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_4c0de061cd12" tvg-name="[UPCOMING 2026-12-21 18:45] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-21 18:45] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

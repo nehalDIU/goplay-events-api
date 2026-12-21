@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T22:20:30.769Z
+#EXT-X-UPDATED: 2026-12-21T22:25:27.704Z
 
 #EXTINF:-1 tvg-id="evt_1569267c133d" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -348,6 +348,12 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie=hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+
+#EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba9
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba9/index.m3u8?token=2bd12b31d3bb5d16e7a9eb96bf0d1624dc48f05d-5d-1797926438-1797872438|Referer=https://streamxhd1.com/live1.php?stream=nba9&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_38a9de238f34" tvg-name="[UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo" group-title="Live Events - Sailing", [UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

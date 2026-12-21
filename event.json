@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T09:55:28.683Z",
+  "updatedAt": "2026-12-21T10:20:28.731Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 138,
+  "playlistEntries": 137,
   "counts": {
     "total": 65,
-    "live": 3,
+    "live": 2,
     "upcoming": 51,
-    "ended": 11,
+    "ended": 12,
     "unknown": 0
   },
-  "total": 54,
+  "total": 53,
   "events": [
     {
       "id": "evt_235b6418173c",
@@ -83,65 +83,6 @@
             "Referer": "https://fancode.com/"
           },
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_4784a95547c1",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "A-League Men",
-      "teamA": "Macarthur FC",
-      "teamB": "Central Coast Mariners",
-      "match": "Macarthur FC vs Central Coast Mariners",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/5966/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTime": "2026-12-21T08:00:00.000Z",
-      "endTime": "2026-12-21T10:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T10:20:00.000Z",
-      "date": "21/12/2026",
-      "time": "08:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS - AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_4784a95547c1/streams",
-      "startLocal": "2026-12-21 14:00",
-      "startLocalIso": "2026-12-21T14:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "14:00:00",
-      "endLocal": "2026-12-21 16:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

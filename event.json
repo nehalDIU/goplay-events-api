@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:30:41.589Z",
+  "updatedAt": "2026-12-21T11:35:29.727Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 134,
@@ -285,6 +285,7 @@
       "streamNames": [
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
+        "SKY SPORTS DARTS FHD",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -343,6 +344,25 @@
         },
         {
           "index": 3,
+          "name": "SKY SPORTS DARTS FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/sky-sports-darts-33944",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

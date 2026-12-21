@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T08:00:45.376Z
+#EXT-X-UPDATED: 2026-12-21T08:10:31.026Z
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -70,18 +70,22 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_0eb777078b05" tvg-name="[LIVE] Nepal vs Kuwait - ICC TV EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark" group-title="Live Events - Cricket", [LIVE] Nepal vs Kuwait - ICC TV EN AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797850852~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=fed0f223f5c9dad45a21c54cb95f3edf96e6385d51a66457674fadd0d399d951/manifest.mpd?vcfilter=a7b18a6d-9660-44a2-8695-92189d0a00b6|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797864571~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1d0ed22d939b194ae7b65b2f6d2123efa53aaed1354f71e4763bd538dd36abee/manifest.mpd?vcfilter=0ce9001a-8fd0-49d8-9d05-2e071903eb72&|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.icc-cricket.com/&Origin=https://www.icc-cricket.com
 
 #EXTINF:-1 tvg-id="evt_0eb777078b05" tvg-name="[LIVE] Nepal vs Kuwait - ICC TV NEP AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark" group-title="Live Events - Cricket", [LIVE] Nepal vs Kuwait - ICC TV NEP AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTVLCOPT:http-origin=https://www.icc-cricket.com
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797850855~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b6147712a30fdae4cabeef8c09fab369099a9f94b93215c965bd21ce10335ca2/manifest.mpd?vcfilter=9a2b426c-1cd5-4be5-8101-79925807b6a2|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.icc-cricket.com/&Origin=https://www.icc-cricket.com
 
 #EXTINF:-1 tvg-id="evt_4784a95547c1" tvg-name="[LIVE] Macarthur FC vs Central Coast Mariners - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Macarthur FC vs Central Coast Mariners - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -94,6 +98,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[UPCOMING 2026-12-21 14:15] Melbourne Stars vs Brisbane Heat - SKY CRICKET - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-21 14:15] Melbourne Stars vs Brisbane Heat - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|User-Agent=Mozilla
 
 #EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[UPCOMING 2026-12-21 14:15] Melbourne Stars vs Brisbane Heat - WILLOW S2" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-21 14:15] Melbourne Stars vs Brisbane Heat - WILLOW S2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -281,8 +290,10 @@ https://khala.futvivosk.com/global/nba5/index.m3u8?token=456f0c33eba825d708fcc1b
 https://khala.futvivosk.com/global/nba4/index.m3u8?token=8b046519e17fcbeb240f22f0972efefcf372d8e8-6c-1797865221-1797811221|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_af5ec27e2365" tvg-name="[UPCOMING 2026-12-22 07:00] New Orleans Pelicans vs Memphis Grizzlies - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] New Orleans Pelicans vs Memphis Grizzlies - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/3794755142663262016_1_8868394206927144184/playlist.m3u8?sign=7fac10f47c7996e086ab4e3545c0314f&t=1797817420|http-referer=https://sportslivenow.top/
+https://khala.futvivosk.com/global/nba6/index.m3u8?token=26a0c74fa63132a4ac7490a8014989d4f830b187-34-1797865223-1797811223|Referer=https://streamxhd1.com/live1.php?stream=nba6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_0207194ea59c" tvg-name="[UPCOMING 2026-12-22 07:00] Minnesota Timberwolves vs Phoenix Suns - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] Minnesota Timberwolves vs Phoenix Suns - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -291,8 +302,10 @@ https://live-en.aisports.cc/moviebox/3794755142663262016_1_8868394206927144184/p
 https://khala.futvivosk.com/global/nba7/index.m3u8?token=0318254fd0d0b82574c47cd935241fb39caa05c3-f6-1797865224-1797811224|Referer=https://streamxhd1.com/live1.php?stream=nba7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cbf88b992ad0" tvg-name="[UPCOMING 2026-12-22 07:00] San Antonio Spurs vs Milwaukee Bucks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] San Antonio Spurs vs Milwaukee Bucks - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/3794755142663262016_1_8868394206927144184/playlist.m3u8?sign=7fac10f47c7996e086ab4e3545c0314f&t=1797817420|http-referer=https://sportslivenow.top/
+https://khala.futvivosk.com/global/nba8/index.m3u8?token=32cb61f4c37df9009fa29f72c4d64c849dc1aa77-39-1797865225-1797811225|Referer=https://streamxhd1.com/live1.php?stream=nba8&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ed4cb02e5c1d" tvg-name="[UPCOMING 2026-12-22 07:00] WWE RAW - PLAYZ TV" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-22 07:00] WWE RAW - PLAYZ TV
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:00:45.376Z",
+  "updatedAt": "2026-12-21T08:10:31.026Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 137,
+  "playlistEntries": 138,
   "counts": {
     "total": 66,
     "live": 5,
@@ -426,9 +426,11 @@
           "name": "ICC TV EN AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797850852~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=fed0f223f5c9dad45a21c54cb95f3edf96e6385d51a66457674fadd0d399d951/manifest.mpd?vcfilter=a7b18a6d-9660-44a2-8695-92189d0a00b6",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797864571~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1d0ed22d939b194ae7b65b2f6d2123efa53aaed1354f71e4763bd538dd36abee/manifest.mpd?vcfilter=0ce9001a-8fd0-49d8-9d05-2e071903eb72&",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+            "Referer": "https://www.icc-cricket.com/",
+            "Origin": "https://www.icc-cricket.com"
           },
           "drm": {
             "raw": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
@@ -451,9 +453,11 @@
           "name": "ICC TV NEP AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797850855~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b6147712a30fdae4cabeef8c09fab369099a9f94b93215c965bd21ce10335ca2/manifest.mpd?vcfilter=9a2b426c-1cd5-4be5-8101-79925807b6a2",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+            "Referer": "https://www.icc-cricket.com/",
+            "Origin": "https://www.icc-cricket.com"
           },
           "drm": {
             "raw": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
@@ -557,6 +561,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "WILLOW - AQ",
+        "SKY CRICKET - AQ",
         "WILLOW S2",
         "EUROSPORT EN AQ",
         "PTV SPORTS HD",
@@ -596,6 +601,26 @@
         },
         {
           "index": 2,
+          "name": "SKY CRICKET - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "headers": {
+            "User-Agent": "Mozilla"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "WILLOW S2",
           "type": "direct",
           "resolverType": "direct",
@@ -618,7 +643,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -636,7 +661,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -654,7 +679,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -672,7 +697,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2013,9 +2038,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://live-en.aisports.cc/moviebox/3794755142663262016_1_8868394206927144184/playlist.m3u8?sign=7fac10f47c7996e086ab4e3545c0314f&t=1797817420",
+          "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=26a0c74fa63132a4ac7490a8014989d4f830b187-34-1797865223-1797811223",
           "headers": {
-            "http-referer": "https://sportslivenow.top/"
+            "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwT3JsZWFucyUyMFBlbGljYW5zJTIwdnMlMjBNZW1waGlzJTIwR3JpenpsaWVz",
@@ -2122,9 +2148,10 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://live-en.aisports.cc/moviebox/3794755142663262016_1_8868394206927144184/playlist.m3u8?sign=7fac10f47c7996e086ab4e3545c0314f&t=1797817420",
+          "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=32cb61f4c37df9009fa29f72c4d64c849dc1aa77-39-1797865225-1797811225",
           "headers": {
-            "http-referer": "https://sportslivenow.top/"
+            "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U2FuJTIwQW50b25pbyUyMFNwdXJzJTIwdnMlMjBNaWx3YXVrZWUlMjBCdWNrcw==",

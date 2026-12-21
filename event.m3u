@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T14:25:28.251Z
+#EXT-X-UPDATED: 2026-12-21T14:40:31.552Z
 
 #EXTINF:-1 tvg-id="evt_4c0de061cd12" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -52,6 +52,12 @@ https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d3257f0db90f" tvg-name="[UPCOMING 2026-12-21 20:45] Al-Riyadh vs Al-Hilal - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 20:45] Al-Riyadh vs Al-Hilal - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_d3257f0db90f" tvg-name="[UPCOMING 2026-12-21 20:45] Al-Riyadh vs Al-Hilal - FOX SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 20:45] Al-Riyadh vs Al-Hilal - FOX SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

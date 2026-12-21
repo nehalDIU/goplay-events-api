@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T07:25:26.805Z",
+  "updatedAt": "2026-12-21T07:35:29.222Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 123,
+  "playlistEntries": 130,
   "counts": {
     "total": 66,
     "live": 4,
-    "upcoming": 46,
-    "ended": 16,
+    "upcoming": 48,
+    "ended": 14,
     "unknown": 0
   },
-  "total": 50,
+  "total": 52,
   "events": [
     {
       "id": "evt_9e603beb33a0",
@@ -4366,6 +4366,87 @@
       ]
     },
     {
+      "id": "evt_eb0b66166d7c",
+      "category": "Boxing",
+      "categoryLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+      "eventName": "MISFITS",
+      "teamA": "MISFITS",
+      "teamB": "MISFITS",
+      "match": "MISFITS",
+      "teamAFlag": "https://pbs.twimg.com/profile_images/1524910562164998162/aPSdO8zt_400x400.jpg",
+      "teamBFlag": "https://pbs.twimg.com/profile_images/1524910562164998162/aPSdO8zt_400x400.jpg",
+      "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "startTime": "2027-01-23T19:00:00.000Z",
+      "endTime": "2027-01-24T02:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-24T02:30:00.000Z",
+      "date": "23/01/2027",
+      "time": "19:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "DAZN AQ",
+        "HD SERVER"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_eb0b66166d7c/streams",
+      "startLocal": "2027-01-24 01:00",
+      "startLocalIso": "2027-01-24T01:00:00",
+      "startLocalDate": "2027-01-24",
+      "startLocalTime": "01:00:00",
+      "endLocal": "2027-01-24 08:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "DAZN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cvg6g4xzw3/out/v1/432703ab15534e4185cf069ae3a00427/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "4b1bd0a6a35c3cceb6b8cdbebf78c6d8:44b31d388a2d8480426cee0b17687ed7",
+            "kid": "4b1bd0a6a35c3cceb6b8cdbebf78c6d8",
+            "key": "44b31d388a2d8480426cee0b17687ed7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/62864/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
+        }
+      ]
+    },
+    {
       "id": "evt_2d229fa9259b",
       "category": "Mixed Martial Arts",
       "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHbEJt3op74b1gQgMtNwHZZG4QCRa71KXyJT18LFte7A&s",
@@ -4639,6 +4720,174 @@
           "resolverType": "direct",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796437333~acl=/*~id=06578464938506574017550027032169~hmac=250eec0f7ef294ebabb3681fc122ee0a8dfc45b96ef687ed3c4c2f55943af253",
           "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_db0eb96eb716",
+      "category": "Boxing",
+      "categoryLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+      "eventName": "QUEENSBERRY",
+      "teamA": "DUBOIS",
+      "teamB": "PARKER",
+      "match": "DUBOIS vs PARKER",
+      "teamAFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
+      "teamBFlag": "https://yt3.googleusercontent.com/ZDxjZ8h2wr4lmRcY5_BAnGobfigOkms214VijvBGpgp_7Pds3Jf2yPQm5BbuEdczp6woAbsxSA=s900-c-k-c0x00ffffff-no-rj",
+      "eventLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+      "startTime": "2027-01-30T19:00:00.000Z",
+      "endTime": "2027-01-31T02:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-31T02:30:00.000Z",
+      "date": "30/01/2027",
+      "time": "19:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "DAZN AQ",
+        "DAZN ALT AQ",
+        "DAZN HD Live",
+        "HD SERVER",
+        "HD SERVER",
+        "SD STREAM"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_db0eb96eb716/streams",
+      "startLocal": "2027-01-31 01:00",
+      "startLocalIso": "2027-01-31T01:00:00",
+      "startLocalDate": "2027-01-31",
+      "startLocalTime": "01:00:00",
+      "endLocal": "2027-01-31 08:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "DAZN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jvht3mu0x2/out/v1/9fc5552b438e401c87fa4e16453432bd/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "dcfa62b5f935b7fe033a9e35a69750f7:667791f8b69dc065c70dc65126113891",
+            "kid": "dcfa62b5f935b7fe033a9e35a69750f7",
+            "key": "667791f8b69dc065c70dc65126113891",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "DAZN ALT AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/konflgxuwo/out/v1/78ccf226af3d41f59eeb90b1875b982c/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "7efe4077d52f75e1a37f636a0c131b65:c6e5c4f3055a93ff4ce79b42c19e546c",
+            "kid": "7efe4077d52f75e1a37f636a0c131b65",
+            "key": "c6e5c4f3055a93ff4ce79b42c19e546c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "DAZN HD Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/61248/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/KIKIKIAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

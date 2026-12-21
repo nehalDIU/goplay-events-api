@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:15:37.525Z",
+  "updatedAt": "2026-12-21T08:20:45.758Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 138,
+  "playlistEntries": 140,
   "counts": {
     "total": 66,
     "live": 6,
@@ -562,10 +562,12 @@
       "streamNames": [
         "WILLOW - AQ",
         "SKY CRICKET - AQ",
-        "WILLOW S2",
+        "WILLOW S2 - AQ",
         "EUROSPORT EN AQ",
         "PTV SPORTS HD",
         "TEN SPORTS HD",
+        "SD STREAM",
+        "FANCODE [IND]",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -581,12 +583,12 @@
           "name": "WILLOW - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd",
+          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c",
-            "kid": "a5a4fc93eeea1d33d848b54adafd8b6b",
-            "key": "78e0c4ff5d3ebe8b5aab9272a20d6a9c",
+            "raw": "00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc",
+            "kid": "00ba1246b8dc4783fb36511dc0333e1f",
+            "key": "0626f88483f3aec1592f4ef815b92ebc",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -621,15 +623,15 @@
         },
         {
           "index": 3,
-          "name": "WILLOW S2",
+          "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c",
-            "kid": "a5a4fc93eeea1d33d848b54adafd8b6b",
-            "key": "78e0c4ff5d3ebe8b5aab9272a20d6a9c",
+            "raw": "ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
+            "kid": "ce9ed6327283800ba15d04f215906084",
+            "key": "b9e0ce8befa3c427df393476f18047e1",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -702,6 +704,49 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "http://193.47.62.50/hls/LLLLA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.41/hls/IIIIA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",

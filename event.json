@@ -1,68 +1,62 @@
 {
-  "updatedAt": "2026-12-21T16:50:31.661Z",
+  "updatedAt": "2026-12-21T17:01:00.625Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 133,
   "counts": {
-    "total": 61,
-    "live": 1,
+    "total": 62,
+    "live": 3,
     "upcoming": 47,
-    "ended": 13,
+    "ended": 12,
     "unknown": 0
   },
-  "total": 48,
+  "total": 50,
   "events": [
     {
-      "id": "evt_d3257f0db90f",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al-Riyadh",
-      "teamB": "Al-Hilal",
-      "match": "Al-Riyadh vs Al-Hilal",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2026-12-21T14:45:00.000Z",
-      "endTime": "2026-12-21T17:05:00.000Z",
+      "id": "evt_3ea70bdb3fb9",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "Middle Tennessee Blue Raiders",
+      "teamB": "Appalachian State Mountaineers",
+      "match": "Middle Tennessee Blue Raiders vs Appalachian State Mountaineers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4360/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/46642/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2026-12-21T16:00:00.000Z",
+      "endTime": "2026-12-21T19:30:00.000Z",
       "openEnded": false,
       "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T17:05:00.000Z",
+      "estimatedEndTime": "2026-12-21T19:30:00.000Z",
       "date": "21/12/2026",
-      "time": "14:45:00",
+      "time": "16:00:00",
       "status": "live",
       "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "DAZN SPORTS - AQ",
-        "FOX SPORTS AQ",
-        "TAPMAD - AQ",
-        "HD SERVER",
-        "Arabic HD",
-        "SD STREAM",
-        "FANCODE [IND]"
+        "TSN SPORTS AQ"
       ],
       "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d3257f0db90f/streams",
-      "startLocal": "2026-12-21 20:45",
-      "startLocalIso": "2026-12-21T20:45:00",
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_3ea70bdb3fb9/streams",
+      "startLocal": "2026-12-21 22:00",
+      "startLocalIso": "2026-12-21T22:00:00",
       "startLocalDate": "2026-12-21",
-      "startLocalTime": "20:45:00",
-      "endLocal": "2026-12-21 23:05",
+      "startLocalTime": "22:00:00",
+      "endLocal": "2026-12-22 01:30",
       "streams": [
         {
           "index": 1,
-          "name": "DAZN SPORTS - AQ",
+          "name": "TSN SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xbxenytzqs/out/v1/2a3c01f08f8342259fce84d7de6242bf/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "70553d934840c8b2c494c48a7cfeada1:36fb010eabc5a48be336262d989b5090",
-            "kid": "70553d934840c8b2c494c48a7cfeada1",
-            "key": "36fb010eabc5a48be336262d989b5090",
+            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "kid": "14eeabf30c14b7fbf3008c03099ce011",
+            "key": "17d2ac8dbc5429bd70af3433aa12158d",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -74,135 +68,6 @@
             "customUa": false
           },
           "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FOX SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-            "kid": "09453ce820d65fbc675de3185f9e454c",
-            "key": "98cff9600995fa381c76fdacf3c7edae",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "TAPMAD - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
-          "headers": {
-            "Referer": "https://tapmad.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel19.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "Arabic HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://lferdaa.publicvm.com/my/3/index.m3u8",
-          "headers": {
-            "Referer": "https://lferda.publicvm.com/",
-            "Origin": "https://lferda.publicvm.com"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "FANCODE [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8",
-          "headers": {
-            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-            "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
         }
       ]
     },
@@ -224,8 +89,8 @@
       "estimatedEndTime": "2026-12-21T19:20:00.000Z",
       "date": "21/12/2026",
       "time": "17:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -315,7 +180,9 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "headers": {},
+          "headers": {
+            "Referer": "https://tapmad.com/"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -390,15 +257,17 @@
       "estimatedEndTime": "2026-12-21T19:20:00.000Z",
       "date": "21/12/2026",
       "time": "17:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "beIN SPORTS - AQ",
         "beIN ENGLISH - AQ",
-        "beIN SPANISH - AQ"
+        "beIN SPANISH - AQ",
+        "HD SERVER",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_bc5302e1fa15/streams",
@@ -473,6 +342,49 @@
             "key": "65d612238736eec3794c7e75a6fd362c",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel24.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/DIIIIAAAQQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -721,6 +633,132 @@
       ]
     },
     {
+      "id": "evt_1569267c133d",
+      "category": "Darts",
+      "categoryLogo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "eventName": "Darts Live - WM",
+      "teamA": "Darts",
+      "teamB": "Darts",
+      "match": "Darts",
+      "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "eventLogo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
+      "startTime": "2026-12-21T19:00:00.000Z",
+      "endTime": "2026-12-21T22:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T22:30:00.000Z",
+      "date": "21/12/2026",
+      "time": "19:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "SPORT 1 DE AQ",
+        "NOVA SPORT CZ AQ",
+        "SKY SPORTS DARTS FHD",
+        "SD STREAM"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_1569267c133d/streams",
+      "startLocal": "2026-12-22 01:00",
+      "startLocalIso": "2026-12-22T01:00:00",
+      "startLocalDate": "2026-12-22",
+      "startLocalTime": "01:00:00",
+      "endLocal": "2026-12-22 04:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "SPORT 1 DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
+            "kid": "98f2ab49605f0469a4b97de40277fca0",
+            "key": "7ed06b6908edc372f2cb8ef2df2615d0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": true,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "NOVA SPORT CZ AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "kid": "11223344556677889900112233445566",
+            "key": "4b80724d0ef86bcb2c21f7999d67739d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SKY SPORTS DARTS FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/sky-sports-darts-33944",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/ycccaaa.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
       "id": "evt_dbec49fab7ff",
       "category": "Hockey",
       "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
@@ -816,6 +854,60 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q2VsdGElMjBGb3J0dW5hJTIwdnMlMjBDRCUyMEVsZGVuc2U=",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_ab2fab5ae146",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "Texas State Bobcats",
+      "teamB": "Western Michigan Broncos",
+      "match": "Texas State Bobcats vs Western Michigan Broncos",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/188144/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4356/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2026-12-21T19:30:00.000Z",
+      "endTime": "2026-12-21T23:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-21T23:00:00.000Z",
+      "date": "21/12/2026",
+      "time": "19:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ab2fab5ae146/streams",
+      "startLocal": "2026-12-22 01:30",
+      "startLocalIso": "2026-12-22T01:30:00",
+      "startLocalDate": "2026-12-22",
+      "startLocalTime": "01:30:00",
+      "endLocal": "2026-12-22 05:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VGV4YXMlMjBTdGF0ZSUyMEJvYmNhdHMlMjB2cyUyMFdlc3Rlcm4lMjBNaWNoaWdhbiUyMEJyb25jb3M=",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

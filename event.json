@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T20:00:45.929Z",
+  "updatedAt": "2026-12-21T20:05:30.130Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 149,
+  "playlistEntries": 153,
   "counts": {
     "total": 66,
     "live": 8,
@@ -781,7 +781,11 @@
         "beIN ENGLISH - AQ",
         "D SPORTS - AQ",
         "FANCODE - AQ",
-        "SETANTA SPORTS RU AQ"
+        "SETANTA SPORTS RU AQ",
+        "PlayZTV Live",
+        "HD SERVER",
+        "Arabic HD",
+        "PLAYZTV Live [FHD]"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6c6f5e116837/streams",
@@ -906,6 +910,86 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 6,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 7,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63164/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "Arabic HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://lferdaa.publicvm.com/my/2/index.m3u8",
+          "headers": {
+            "Referer": "https://lferda.publicvm.com/",
+            "Origin": "https://lferda.publicvm.com"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "PLAYZTV Live [FHD]",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/laliga/2026-12-21/ath-bet",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "tag": "----no---",
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/laliga/2026-12-21/ath-bet in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -942,7 +1026,9 @@
         "HD SERVER",
         "BeIN Arabic HDI",
         "BeIN Arabic SD",
-        "PLAYZTV Live [FHD]"
+        "FHD STREAM CN",
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_47983e643f38/streams",
@@ -1143,6 +1229,24 @@
         },
         {
           "index": 10,
+          "name": "FHD STREAM CN",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1798228460-0-0-f8a3140a8eb51553837feb92191079dc",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 11,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1159,6 +1263,26 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-21/che-avl in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 12,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/SJJJJ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T20:00:45.929Z
+#EXT-X-UPDATED: 2026-12-21T20:05:30.130Z
 
 #EXTINF:-1 tvg-id="evt_f6d7d7696d25" tvg-name="[LIVE] SNOOKER - TNT SPORTS - AQ" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80" group-title="Live Events - Snooker", [LIVE] SNOOKER - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -153,6 +153,17 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
 
+#EXTINF:-1 tvg-id="evt_6c6f5e116837" tvg-name="[LIVE] Athletic Club vs Real Betis - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Athletic Club vs Real Betis - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63164/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_6c6f5e116837" tvg-name="[LIVE] Athletic Club vs Real Betis - Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Athletic Club vs Real Betis - Arabic HD
+#EXTVLCOPT:http-referrer=https://lferda.publicvm.com/
+#EXTVLCOPT:http-origin=https://lferda.publicvm.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://lferdaa.publicvm.com/my/2/index.m3u8|Referer=https://lferda.publicvm.com/&Origin=https://lferda.publicvm.com
+
 #EXTINF:-1 tvg-id="evt_47983e643f38" tvg-name="[LIVE] Chelsea vs Aston Villa - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Chelsea vs Aston Villa - FUBO SPORTS - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -198,6 +209,15 @@ https://cp11.adabmedia.com/hls2/bein1.m3u8
 #EXTVLCOPT:http-origin=https://lferda.publicvm.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://lferdaa.publicvm.com/my/1/index.m3u8|Referer=https://lferda.publicvm.com/&Origin=https://lferda.publicvm.com
+
+#EXTINF:-1 tvg-id="evt_47983e643f38" tvg-name="[LIVE] Chelsea vs Aston Villa - FHD STREAM CN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Chelsea vs Aston Villa - FHD STREAM CN
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1798228460-0-0-f8a3140a8eb51553837feb92191079dc
+
+#EXTINF:-1 tvg-id="evt_47983e643f38" tvg-name="[LIVE] Chelsea vs Aston Villa - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Chelsea vs Aston Villa - SD STREAM
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/SJJJJ.m3u8|Referer=http://www.fawanews.sc/
 
 #EXTINF:-1 tvg-id="evt_21b46bede092" tvg-name="[UPCOMING 2026-12-22 02:45] Famalicão vs FC Porto - D SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 02:45] Famalicão vs FC Porto - D SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T18:00:47.556Z",
+  "updatedAt": "2026-12-21T18:05:41.506Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 143,
+  "playlistEntries": 139,
   "counts": {
     "total": 62,
     "live": 4,
@@ -433,10 +433,10 @@
       "teamBFlag": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
       "eventLogo": "https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",
       "startTime": "2026-12-21T18:00:00.000Z",
-      "endTime": "2026-12-21T23:30:00.000Z",
+      "endTime": "2026-12-21T21:30:00.000Z",
       "openEnded": false,
       "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T23:30:00.000Z",
+      "estimatedEndTime": "2026-12-21T21:30:00.000Z",
       "date": "21/12/2026",
       "time": "18:00:00",
       "status": "live",
@@ -445,11 +445,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "TNT SPORTS - AQ",
-        "EUROSPORT EN - AQ",
-        "EUROSPORT CZ - AQ",
-        "TABLE 1 SD",
-        "TABLE 2 SD"
+        "TNT SPORTS - AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_f6d7d7696d25/streams",
@@ -457,7 +453,7 @@
       "startLocalIso": "2026-12-22T00:00:00",
       "startLocalDate": "2026-12-22",
       "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-22 05:30",
+      "endLocal": "2026-12-22 03:30",
       "streams": [
         {
           "index": 1,
@@ -472,98 +468,6 @@
             "key": "567c863bc12eb74788ea74888c042e1b",
             "type": "clearkey"
           },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "EUROSPORT EN - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae",
-            "kid": "8c17752768447a2ff801b87f7a390781",
-            "key": "90375b77c0f6d271caef3c8accd4f1ae",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "EUROSPORT CZ - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          },
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "TABLE 1 SD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/D333AAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "TABLE 2 SD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/D333AA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

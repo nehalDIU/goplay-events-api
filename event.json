@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T20:30:39.701Z",
+  "updatedAt": "2026-12-21T20:35:27.912Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 157,
+  "playlistEntries": 158,
   "counts": {
     "total": 66,
     "live": 8,
@@ -783,6 +783,7 @@
         "D SPORTS - AQ",
         "FANCODE - AQ",
         "SETANTA SPORTS RU AQ",
+        "TAPMAD - AQ",
         "PlayZTV Live",
         "HD SERVER",
         "Arabic HD",
@@ -941,6 +942,24 @@
         },
         {
           "index": 7,
+          "name": "TAPMAD - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -959,7 +978,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -979,7 +998,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1000,7 +1019,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1019,7 +1038,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/laliga/2026-12-21/ath-bet in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 11,
+          "index": 12,
           "name": "HD QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -1041,7 +1060,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 13,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",

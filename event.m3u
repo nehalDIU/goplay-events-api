@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T17:05:27.492Z
+#EXT-X-UPDATED: 2026-12-21T17:15:31.422Z
 
 #EXTINF:-1 tvg-id="evt_3ea70bdb3fb9" tvg-name="[LIVE] Middle Tennessee Blue Raiders vs Appalachian State Mountaineers - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Middle Tennessee Blue Raiders vs Appalachian State Mountaineers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -142,8 +142,11 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 http://193.47.62.59/hls/ycccaaa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_dbec49fab7ff" tvg-name="[UPCOMING 2026-12-22 01:00] Toronto Maple Leafs vs Washington Capitals - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-22 01:00] Toronto Maple Leafs vs Washington Capitals - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ce4a3af0-672c-42af-9bde-8917266adbb8/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_9b73a1020862" tvg-name="[UPCOMING 2026-12-22 01:30] Celta Fortuna vs CD Eldense - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 01:30] Celta Fortuna vs CD Eldense - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -152,14 +155,18 @@ https://playztv.pages.dev/sss/index.m3u8
 https://khala.futvivosk.com/global/laligahypermotion/index.m3u8?token=1d782fe9ffbeaa86d9f6de6d2c4e5cad2fad2c18-9f-1797906615-1797852615|Referer=https://streamxhd1.com/live1.php?stream=laligahypermotion&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ab2fab5ae146" tvg-name="[UPCOMING 2026-12-22 01:30] Texas State Bobcats vs Western Michigan Broncos - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-22 01:30] Texas State Bobcats vs Western Michigan Broncos - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/DIIII.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_6c6f5e116837" tvg-name="[UPCOMING 2026-12-22 02:00] Athletic Club vs Real Betis - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 02:00] Athletic Club vs Real Betis - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espnplus1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://99.envivos85x.beer:443/espnplus1/mono.m3u8?token=5a07231f75c4143b3eb4ce01aed6fcd7145cff1a-18-1797875108-1797857108|Referer=https://stream85x.sbs/global1.php?channel=espnplus1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/KERRRAAQQQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_47983e643f38" tvg-name="[UPCOMING 2026-12-22 02:00] Chelsea vs Aston Villa - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 02:00] Chelsea vs Aston Villa - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -168,10 +175,11 @@ https://99.envivos85x.beer:443/espnplus1/mono.m3u8?token=5a07231f75c4143b3eb4ce0
 https://99.envivos85x.beer:443/disney2/mono.m3u8?token=a49519c7bfe1b7f1d2402d1d9353b71091f85e3f-7-1797875108-1797857108|Referer=https://stream85x.sbs/global1.php?channel=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_21b46bede092" tvg-name="[UPCOMING 2026-12-22 02:45] Famalicão vs FC Porto - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 02:45] Famalicão vs FC Porto - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsports2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/dsports2/index.m3u8?token=67a0177b620ce49d660533e972c724e0a1daf258-23-1797906618-1797852618|Referer=https://streamxhd1.com/live1.php?stream=dsports2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/KERRRAAQQQQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a225a9354e8c" tvg-name="[UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

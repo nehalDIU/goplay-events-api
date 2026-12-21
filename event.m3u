@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T23:10:31.611Z
+#EXT-X-UPDATED: 2026-12-21T23:15:30.996Z
 
 #EXTINF:-1 tvg-id="evt_dbec49fab7ff" tvg-name="[LIVE] Toronto Maple Leafs vs Washington Capitals - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Toronto Maple Leafs vs Washington Capitals - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -23,10 +23,11 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ce4a3af0-672c-42af-9bde-8917266adbb8/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a225a9354e8c" tvg-name="[UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba1/index.m3u8?token=f1dbc2025bcef6c805e4ccc32f28264e16b412a8-15-1797926432-1797872432|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/LMLMLMA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a225a9354e8c" tvg-name="[UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Charlotte Hornets vs Philadelphia 76ers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -48,10 +49,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cb0e3c092cc7" tvg-name="[UPCOMING 2026-12-22 06:00] Cleveland Cavaliers vs New York Knicks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Cleveland Cavaliers vs New York Knicks - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba2/index.m3u8?token=6a96e0fe563573b7b503ae333b5cdd6f9c8c2889-40-1797926433-1797872433|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/J666.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cb0e3c092cc7" tvg-name="[UPCOMING 2026-12-22 06:00] Cleveland Cavaliers vs New York Knicks - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Cleveland Cavaliers vs New York Knicks - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -60,10 +62,11 @@ https://khala.futvivosk.com/global/nba2/index.m3u8?token=6a96e0fe563573b7b503ae3
 https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_2b26f224ee2a" tvg-name="[UPCOMING 2026-12-22 06:00] Orlando Magic vs Sacramento Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Orlando Magic vs Sacramento Kings - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=ec12bf42997eb01a0a911a667b5561158619f666-3c-1797926433-1797872433|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/L333.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_2b26f224ee2a" tvg-name="[UPCOMING 2026-12-22 06:00] Orlando Magic vs Sacramento Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:00] Orlando Magic vs Sacramento Kings - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -84,19 +87,25 @@ https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=529baae14ed0b43
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_dfee0f97dea2" tvg-name="[UPCOMING 2026-12-22 06:00] Florida Panthers vs St. Louis Blues - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-22 06:00] Florida Panthers vs St. Louis Blues - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/bd047ffd-fb9a-4f24-9b97-809e5183e5c3/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_73df9845e3d8" tvg-name="[UPCOMING 2026-12-22 06:00] Philadelphia Flyers vs Columbus Blue Jackets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-22 06:00] Philadelphia Flyers vs Columbus Blue Jackets - PlayZ TV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63197/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80d08aee-6f47-4e7e-b7e1-165fe1a7429c/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f2ae760d90e4" tvg-name="[UPCOMING 2026-12-22 06:30] Miami Heat vs Chicago Bulls - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:30] Miami Heat vs Chicago Bulls - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba5/index.m3u8?token=d290292a075bc5b56813703816a0e2045306b3b9-a3-1797926435-1797872435|Referer=https://streamxhd1.com/live1.php?stream=nba5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/J66A6.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f2ae760d90e4" tvg-name="[UPCOMING 2026-12-22 06:30] Miami Heat vs Chicago Bulls - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:30] Miami Heat vs Chicago Bulls - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -111,10 +120,11 @@ https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=621b258e455d45f
 https://live1080.nyxelledgepipeline.com/live/channel27.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3c11db8a2e51" tvg-name="[UPCOMING 2026-12-22 06:30] Brooklyn Nets vs Portland Trail Blazers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:30] Brooklyn Nets vs Portland Trail Blazers - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba4/index.m3u8?token=79d29d3afd9b867a16a94a3066290194bd19dfa6-35-1797926434-1797872434|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/LMLMLMAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3c11db8a2e51" tvg-name="[UPCOMING 2026-12-22 06:30] Brooklyn Nets vs Portland Trail Blazers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 06:30] Brooklyn Nets vs Portland Trail Blazers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -123,10 +133,11 @@ https://khala.futvivosk.com/global/nba4/index.m3u8?token=79d29d3afd9b867a16a94a3
 https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=d2b32d4596de4b410c2789a8173db4ba&wsABSTime=1797931217|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_af5ec27e2365" tvg-name="[UPCOMING 2026-12-22 07:00] New Orleans Pelicans vs Memphis Grizzlies - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] New Orleans Pelicans vs Memphis Grizzlies - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba6/index.m3u8?token=48f4c13990a8ee18406f32275a2d1a59742c1cf2-56-1797926436-1797872436|Referer=https://streamxhd1.com/live1.php?stream=nba6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/LMLMLMAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_af5ec27e2365" tvg-name="[UPCOMING 2026-12-22 07:00] New Orleans Pelicans vs Memphis Grizzlies - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] New Orleans Pelicans vs Memphis Grizzlies - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -135,10 +146,11 @@ https://khala.futvivosk.com/global/nba6/index.m3u8?token=48f4c13990a8ee18406f322
 https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=a617357005d4c10b344f307c4d178f7c&wsABSTime=1797931397|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_0207194ea59c" tvg-name="[UPCOMING 2026-12-22 07:00] Minnesota Timberwolves vs Phoenix Suns - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] Minnesota Timberwolves vs Phoenix Suns - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba7/index.m3u8?token=d0a89cdc1d313d6d10aad297f3d1ec736bb0254c-92-1797926436-1797872436|Referer=https://streamxhd1.com/live1.php?stream=nba7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/L333A.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_0207194ea59c" tvg-name="[UPCOMING 2026-12-22 07:00] Minnesota Timberwolves vs Phoenix Suns - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] Minnesota Timberwolves vs Phoenix Suns - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -147,10 +159,11 @@ https://khala.futvivosk.com/global/nba7/index.m3u8?token=d0a89cdc1d313d6d10aad29
 https://live1080.nyxelledgepipeline.com/live/channel25.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cbf88b992ad0" tvg-name="[UPCOMING 2026-12-22 07:00] San Antonio Spurs vs Milwaukee Bucks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] San Antonio Spurs vs Milwaukee Bucks - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba8/index.m3u8?token=63b08314d34523625221b04245156a4ef1d12841-8f-1797926437-1797872437|Referer=https://streamxhd1.com/live1.php?stream=nba8&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.44/hls/J66AA6.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cbf88b992ad0" tvg-name="[UPCOMING 2026-12-22 07:00] San Antonio Spurs vs Milwaukee Bucks - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 07:00] San Antonio Spurs vs Milwaukee Bucks - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -173,8 +186,11 @@ https://chatgpt.hereisman.net/playlist/58315/load-playlist|Referer=https://gooz.
 https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ed4cb02e5c1d" tvg-name="[UPCOMING 2026-12-22 07:00] WWE RAW - SD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-22 07:00] WWE RAW - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_da83ecba513c" tvg-name="[UPCOMING 2026-12-22 07:15] Kansas City Chiefs vs New England Patriots - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-22 07:15] Kansas City Chiefs vs New England Patriots - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -211,14 +227,18 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_87a4b0604740" tvg-name="[UPCOMING 2026-12-22 08:00] Vancouver Canucks vs Utah Mammoth - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-22 08:00] Vancouver Canucks vs Utah Mammoth - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1e583425-b3bd-4de2-aa2c-0bb935b3e12b/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[UPCOMING 2026-12-22 09:00] Los Angeles Lakers vs Indiana Pacers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 09:00] Los Angeles Lakers vs Indiana Pacers - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba9/index.m3u8?token=2bd12b31d3bb5d16e7a9eb96bf0d1624dc48f05d-5d-1797926438-1797872438|Referer=https://streamxhd1.com/live1.php?stream=nba9&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/L333AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[UPCOMING 2026-12-22 09:00] Los Angeles Lakers vs Indiana Pacers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 09:00] Los Angeles Lakers vs Indiana Pacers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -233,14 +253,18 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.d
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_ba97a074d65e" tvg-name="[UPCOMING 2026-12-22 09:00] Vegas Golden Knights vs Carolina Hurricanes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-22 09:00] Vegas Golden Knights vs Carolina Hurricanes - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/d5f19e46-3848-42d2-b317-030b28c196f2/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_276cf11218c0" tvg-name="[UPCOMING 2026-12-22 09:30] Los Angeles Clippers vs Denver Nuggets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 09:30] Los Angeles Clippers vs Denver Nuggets - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba10/index.m3u8?token=c2fb61236b4664e657234a64c606cdbd0adbf261-00-1797926439-1797872439|Referer=https://streamxhd1.com/live1.php?stream=nba10&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/LMLMLMAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_276cf11218c0" tvg-name="[UPCOMING 2026-12-22 09:30] Los Angeles Clippers vs Denver Nuggets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-22 09:30] Los Angeles Clippers vs Denver Nuggets - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -282,10 +306,11 @@ https://live.msnetworks.net/a-sports/master.m3u8
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie=hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
 
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba9/index.m3u8?token=2bd12b31d3bb5d16e7a9eb96bf0d1624dc48f05d-5d-1797926438-1797872438|Referer=https://streamxhd1.com/live1.php?stream=nba9&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.59/hls/L333AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_38a9de238f34" tvg-name="[UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo" group-title="Live Events - Sailing", [UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -343,8 +368,11 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 
 #EXTINF:-1 tvg-id="evt_f0067748d434" tvg-name="[UPCOMING 2026-12-23 07:00] WWE NXT - WWE SD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-23 07:00] WWE NXT - WWE SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f0067748d434" tvg-name="[UPCOMING 2026-12-23 07:00] WWE NXT - NXT HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-23 07:00] WWE NXT - NXT HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -492,8 +520,11 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
 
 #EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[UPCOMING 2026-12-26 07:00] SmackDown - PLAYZ TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-26 07:00] SmackDown - PLAYZ TV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[UPCOMING 2026-12-26 07:00] SmackDown - SD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-26 07:00] SmackDown - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

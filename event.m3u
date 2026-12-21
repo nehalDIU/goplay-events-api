@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T08:20:45.758Z
+#EXT-X-UPDATED: 2026-12-21T08:35:25.173Z
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -121,13 +121,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - TEN SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/LLLLA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - FANCODE [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1

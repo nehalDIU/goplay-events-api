@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:20:45.758Z",
+  "updatedAt": "2026-12-21T08:35:25.173Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 140,
+  "playlistEntries": 139,
   "counts": {
     "total": 66,
     "live": 6,
@@ -566,7 +566,6 @@
         "EUROSPORT EN AQ",
         "PTV SPORTS HD",
         "TEN SPORTS HD",
-        "SD STREAM",
         "FANCODE [IND]",
         "SD STREAM"
       ],
@@ -700,28 +699,6 @@
         },
         {
           "index": 7,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/LLLLA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
           "name": "FANCODE [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -742,7 +719,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 8,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

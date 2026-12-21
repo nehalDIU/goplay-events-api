@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:10:32.070Z",
+  "updatedAt": "2026-12-21T09:35:43.504Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 138,
@@ -185,6 +185,7 @@
         "EUROSPORT EN AQ",
         "PTV SPORTS HD",
         "TEN SPORTS HD",
+        "FOX CRICKET FHD",
         "FANCODE [IND]",
         "SD STREAM"
       ],
@@ -338,6 +339,25 @@
         },
         {
           "index": 8,
+          "name": "FOX CRICKET FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/?id=247-fox-cricket",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/?id=247-fox-cricket in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 9,
           "name": "FANCODE [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -358,7 +378,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

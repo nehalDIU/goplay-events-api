@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T20:10:39.957Z",
+  "updatedAt": "2026-12-21T20:30:39.701Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 157,
   "counts": {
     "total": 66,
     "live": 8,
@@ -777,6 +777,7 @@
       "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN [Multi-Audio]",
         "PREMIER SPORTS - AQ",
         "beIN ENGLISH - AQ",
         "D SPORTS - AQ",
@@ -785,7 +786,9 @@
         "PlayZTV Live",
         "HD SERVER",
         "Arabic HD",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "HD QUALITY",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6c6f5e116837/streams",
@@ -797,6 +800,31 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN [Multi-Audio]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pzxzsmkdxs/out/v1/ac51a6d16a804570ac12012bb950df89/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "0b82e9e64b4832929b7f3a7f7269baf7:233579bff8aef9a3dd9d7e3cf0083208",
+            "kid": "0b82e9e64b4832929b7f3a7f7269baf7",
+            "key": "233579bff8aef9a3dd9d7e3cf0083208",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PREMIER SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -819,7 +847,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "beIN ENGLISH - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -844,7 +872,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "D SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -869,7 +897,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "FANCODE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -894,7 +922,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "SETANTA SPORTS RU AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -912,7 +940,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -931,7 +959,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -951,7 +979,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -972,7 +1000,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -988,8 +1016,51 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/laliga/2026-12-21/ath-bet in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 11,
+          "name": "HD QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB8RxuX8NAJ.m3u8?auth_key=1798228460-0-0-e7717089acdf22d775c5252556295024",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 12,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.41/hls/KERRRAAQQQQ.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

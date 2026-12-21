@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T16:30:53.166Z
+#EXT-X-UPDATED: 2026-12-21T16:50:31.661Z
 
 #EXTINF:-1 tvg-id="evt_d3257f0db90f" tvg-name="[LIVE] Al-Riyadh vs Al-Hilal - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Riyadh vs Al-Hilal - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -44,9 +44,25 @@ http://193.47.62.41/hls/EEEEAAAAAAQQQQ.m3u8|Referer=http://www.fawanews.sc/&Orig
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251002_english_hls_9b3feb99e447730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
+#EXTINF:-1 tvg-id="evt_a244f6ec33b0" tvg-name="[UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - FOX SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - FOX SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_a244f6ec33b0" tvg-name="[UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - FOX DEPORTES - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - FOX DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_a244f6ec33b0" tvg-name="[UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - SPORTDIGITAL FUSSBALL 2 AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - SPORTDIGITAL FUSSBALL 2 AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
+
+#EXTINF:-1 tvg-id="evt_a244f6ec33b0" tvg-name="[UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - TAPMAD - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
 #EXTINF:-1 tvg-id="evt_a244f6ec33b0" tvg-name="[UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 23:00] Al-Ittihad vs Al-Shabab - Arabic HD
 #EXTVLCOPT:http-referrer=https://lferda.publicvm.com/

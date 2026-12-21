@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T07:45:32.294Z",
+  "updatedAt": "2026-12-21T07:50:31.572Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 131,
+  "playlistEntries": 134,
   "counts": {
     "total": 66,
     "live": 4,
-    "upcoming": 49,
-    "ended": 13,
+    "upcoming": 50,
+    "ended": 12,
     "unknown": 0
   },
-  "total": 53,
+  "total": 54,
   "events": [
     {
       "id": "evt_9e603beb33a0",
@@ -4932,6 +4932,109 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "http://193.47.62.55/hls/KIKIKIAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_728edfad9ef5",
+      "category": "Boxing",
+      "categoryLogo": "https://cat-logo.pages.dev/boxing-gloves-1-1.png",
+      "eventName": "MatchRoom Boxing",
+      "teamA": "ENNIS",
+      "teamB": "KELLY",
+      "match": "ENNIS vs KELLY",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",
+      "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",
+      "startTime": "2027-02-28T01:00:00.000Z",
+      "endTime": "2027-02-28T08:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-02-28T08:30:00.000Z",
+      "date": "28/02/2027",
+      "time": "01:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "DAZN AQ",
+        "HD SERVER",
+        "SD STREAM"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_728edfad9ef5/streams",
+      "startLocal": "2027-02-28 07:00",
+      "startLocalIso": "2027-02-28T07:00:00",
+      "startLocalDate": "2027-02-28",
+      "startLocalTime": "07:00:00",
+      "endLocal": "2027-02-28 14:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "DAZN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1/fedadd873ceb4e3eba43361dc51d67e8/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "5e1e238ed34f8fc18c2f195abc9bac7a:bc05a48d6621d3b7e99a519296d5d55f",
+            "kid": "5e1e238ed34f8fc18c2f195abc9bac7a",
+            "key": "bc05a48d6621d3b7e99a519296d5d55f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63069/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/LOLOLOLOLO.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",

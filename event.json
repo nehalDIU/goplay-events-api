@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T16:15:32.928Z",
+  "updatedAt": "2026-12-21T16:20:32.689Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 139,
+  "playlistEntries": 133,
   "counts": {
     "total": 61,
-    "live": 3,
+    "live": 2,
     "upcoming": 47,
-    "ended": 11,
+    "ended": 12,
     "unknown": 0
   },
-  "total": 50,
+  "total": 49,
   "events": [
     {
       "id": "evt_4c0de061cd12",
@@ -120,169 +120,6 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "http://193.47.62.59/hls/ycccaaa.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_291a0e81fe88",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Indian Super League",
-      "teamA": "Mumbai City FC",
-      "teamB": "Inter Kashi FC",
-      "match": "Mumbai City FC vs Inter Kashi FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/174600/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/494686/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-      "startTime": "2026-12-21T14:00:00.000Z",
-      "endTime": "2026-12-21T16:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T16:20:00.000Z",
-      "date": "21/12/2026",
-      "time": "14:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SONYLIV PPV - AQ",
-        "SONYLIV ENG - AQ",
-        "SONYLIV HIN - AQ",
-        "HD SERVER",
-        "FHD STREAM",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_291a0e81fe88/streams",
-      "startLocal": "2026-12-21 20:00",
-      "startLocalIso": "2026-12-21T20:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "20:00:00",
-      "endLocal": "2026-12-21 22:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SONYLIV PPV - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/5txbnfohr6/out/v1/6201f492e7a247d1b26e10b788eedc91/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "8efde2bd4af38faa798c06bb9c0f3d19:3bc761dea31fc6cc3f4b4530020f5af3",
-            "kid": "8efde2bd4af38faa798c06bb9c0f3d19",
-            "key": "3bc761dea31fc6cc3f4b4530020f5af3",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SONYLIV ENG - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901809~acl=/*~id=80756140381521974371804972533947~hmac=7603b8ca41940407dcc4d69c19ef35037a6937dc4caa7e64a7345b7112328d65",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SONYLIV HIN - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797901809~acl=/*~id=80756140381521974371804972533947~hmac=7603b8ca41940407dcc4d69c19ef35037a6937dc4caa7e64a7345b7112328d65",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel20.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "FHD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
-          "headers": {
-            "Referer": "https://live.chuoichien.tv/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/EEEEAAAAAAQQ.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",

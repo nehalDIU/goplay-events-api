@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T00:50:31.668Z
+#EXT-X-UPDATED: 2026-12-21T00:55:25.733Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -19,59 +19,6 @@ https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/LOLOLOLOLO.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - NFL GAMEPASS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - NFL GAMEPASS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=49d6238b5e3f8aa45e411ccf2c617d24:d8b2fab79399c1cfc88b1b352b8f8d21
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/cm2ai4slkj/out/v1/535215ee639c407da8552aaae029d459/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - Sky Top Event- AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - Sky Top Event- AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63094/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-aaa0e7c6b62ae7331ae3.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - NFL GAMEPASS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - NFL GAMEPASS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=43a96716328a08570f567366c828193c:0320df0d7a58ef59ddaee709e602198a
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/h7d6hmbahp/out/v1/5bb55372642b40a78b68b5cf2b6dcb5a/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - SporTV BR - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - SporTV BR - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
-
-#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63095/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_633a6125eb6c" tvg-name="[LIVE] Los Angeles Rams vs Dallas Cowboys - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Los Angeles Rams vs Dallas Cowboys - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-5a3d57fa957327564a55.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_6f2f8e4074e4" tvg-name="[LIVE] Bahamondes vs Covington - DAZN AQ" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [LIVE] Bahamondes vs Covington - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -137,7 +84,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797857009~acl=/*~id=11200205989344010259364280928172~hmac=267c2a55c228e8b41187a93a4d3559f04eb349b389656fed66727a7dc32ca264
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797857614~acl=/*~id=21785190861402911035149236391332~hmac=16edfc5881ab391cdd9a71cc4d378ee3bd61114fbdd40729f98de8924d957067
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - SONYLIV AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - SONYLIV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls

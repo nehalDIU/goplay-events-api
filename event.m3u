@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T07:40:32.843Z
+#EXT-X-UPDATED: 2026-12-21T07:45:32.294Z
 
 #EXTINF:-1 tvg-id="evt_9e603beb33a0" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -592,6 +592,12 @@ https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi|Referer=https
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/JBBBAa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_a487d984918e" tvg-name="[UPCOMING 2026-12-30 11:00] YEREVAN vs ARMENIA - DAZN AQ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2026-12-30 11:00] YEREVAN vs ARMENIA - DAZN AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_5aeae99cdbcb" tvg-name="[UPCOMING 2027-01-16 23:00] Smaili vs Afakir - GLORY" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Live Events - Boxing", [UPCOMING 2027-01-16 23:00] Smaili vs Afakir - GLORY
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

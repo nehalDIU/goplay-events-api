@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T07:40:32.843Z",
+  "updatedAt": "2026-12-21T07:45:32.294Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 130,
+  "playlistEntries": 131,
   "counts": {
     "total": 66,
     "live": 4,
-    "upcoming": 48,
-    "ended": 14,
+    "upcoming": 49,
+    "ended": 13,
     "unknown": 0
   },
-  "total": 52,
+  "total": 53,
   "events": [
     {
       "id": "evt_9e603beb33a0",
@@ -4193,6 +4193,65 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://taifood-blog.asia/embed/oktagon-97-severino-vs-holzer-31913_540p in a WebView (fetch failed)"
+        }
+      ]
+    },
+    {
+      "id": "evt_a487d984918e",
+      "category": "Mixed Martial Arts",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHbEJt3op74b1gQgMtNwHZZG4QCRa71KXyJT18LFte7A&s",
+      "eventName": "Hype Dubai",
+      "teamA": "YEREVAN",
+      "teamB": "ARMENIA",
+      "match": "YEREVAN vs ARMENIA",
+      "teamAFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "teamBFlag": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "eventLogo": "https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "startTime": "2026-12-30T05:00:00.000Z",
+      "endTime": "2026-12-30T11:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-30T11:30:00.000Z",
+      "date": "30/12/2026",
+      "time": "05:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "DAZN AQ"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a487d984918e/streams",
+      "startLocal": "2026-12-30 11:00",
+      "startLocalIso": "2026-12-30T11:00:00",
+      "startLocalDate": "2026-12-30",
+      "startLocalTime": "11:00:00",
+      "endLocal": "2026-12-30 17:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "DAZN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796",
+            "kid": "5df5adf50da0ba3a3b74a3897b7fef5b",
+            "key": "56932386794d03e1ba97a188b7efb796",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

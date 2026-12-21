@@ -1,76 +1,17 @@
 {
-  "updatedAt": "2026-12-21T19:25:28.754Z",
+  "updatedAt": "2026-12-21T19:30:36.147Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 141,
+  "playlistEntries": 142,
   "counts": {
     "total": 66,
-    "live": 5,
-    "upcoming": 47,
-    "ended": 14,
+    "live": 6,
+    "upcoming": 45,
+    "ended": 15,
     "unknown": 0
   },
-  "total": 52,
+  "total": 51,
   "events": [
-    {
-      "id": "evt_3ea70bdb3fb9",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "Middle Tennessee Blue Raiders",
-      "teamB": "Appalachian State Mountaineers",
-      "match": "Middle Tennessee Blue Raiders vs Appalachian State Mountaineers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4360/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/46642/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-21T16:00:00.000Z",
-      "endTime": "2026-12-21T19:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T19:30:00.000Z",
-      "date": "21/12/2026",
-      "time": "16:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_3ea70bdb3fb9/streams",
-      "startLocal": "2026-12-21 22:00",
-      "startLocalIso": "2026-12-21T22:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "22:00:00",
-      "endLocal": "2026-12-22 01:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-            "kid": "14eeabf30c14b7fbf3008c03099ce011",
-            "key": "17d2ac8dbc5429bd70af3433aa12158d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_f6d7d7696d25",
       "category": "Snooker",
@@ -561,8 +502,8 @@
       "estimatedEndTime": "2026-12-21T21:50:00.000Z",
       "date": "21/12/2026",
       "time": "19:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -707,13 +648,16 @@
       "estimatedEndTime": "2026-12-21T23:00:00.000Z",
       "date": "21/12/2026",
       "time": "19:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "PlayZ TV Live"
+        "TSN SPORTS AQ",
+        "HD SERVER",
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ab2fab5ae146/streams",
@@ -725,9 +669,71 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "kid": "14eeabf30c14b7fbf3008c03099ce011",
+            "key": "17d2ac8dbc5429bd70af3433aa12158d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63163/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "PLAYZTV Live [FHD]",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/cbb/2026-12-22/wmu-usc",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/cbb/2026-12-22/wmu-usc in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
           "url": "http://193.47.62.41/hls/DIIII.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -735,7 +741,7 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VGV4YXMlMjBTdGF0ZSUyMEJvYmNhdHMlMjB2cyUyMFdlc3Rlcm4lMjBNaWNoaWdhbiUyMEJyb25jb3M=",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

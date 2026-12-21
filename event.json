@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:00:42.668Z",
+  "updatedAt": "2026-12-21T07:25:26.805Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 123,
@@ -343,7 +343,7 @@
           "name": "ICC TV AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797850853~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=db48f4e09f6aac148ac76c4c1037bf7b83e6dc97640812f5d3b3bb17535987c4/manifest.mpd?vcfilter=421ed29b-76d2-4d03-b243-03d35de0a6a0",
+          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797864936~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=d683ff8f83118d632c6fa8be0b6762b5d26955da52d89f521c6aecf84913890d/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
           },

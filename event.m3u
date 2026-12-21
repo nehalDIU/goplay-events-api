@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T13:00:41.598Z
+#EXT-X-UPDATED: 2026-12-21T13:05:27.782Z
 
 #EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -70,7 +70,7 @@ http://193.47.62.59/hls/ycccaaa.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 
 #EXTINF:-1 tvg-id="evt_291a0e81fe88" tvg-name="[UPCOMING 2026-12-21 20:00] Mumbai City FC vs Inter Kashi FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 20:00] Mumbai City FC vs Inter Kashi FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901202~acl=/*~id=34867022735783524746529670386210~hmac=0b0fea33b64255b4b14ab527342cb3ae87e53a9d476f895fcad126f5e126e6a9
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_226fe3d2fbaa" tvg-name="[UPCOMING 2026-12-21 20:00] East Bengal FC vs NorthEast United FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-21 20:00] East Bengal FC vs NorthEast United FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -296,8 +296,10 @@ https://live.msnetworks.net/a-sports/master.m3u8
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie=hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
 
 #EXTINF:-1 tvg-id="evt_80c57ffd827d" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901202~acl=/*~id=34867022735783524746529670386210~hmac=0b0fea33b64255b4b14ab527342cb3ae87e53a9d476f895fcad126f5e126e6a9
+https://sportsbite.org/selfhost/cdn/s-5d65a1571408f09e472d.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_38a9de238f34" tvg-name="[UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo" group-title="Live Events - Sailing", [UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

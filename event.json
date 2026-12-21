@@ -1,100 +1,17 @@
 {
-  "updatedAt": "2026-12-21T10:45:33.493Z",
+  "updatedAt": "2026-12-21T10:50:33.637Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 132,
+  "playlistEntries": 135,
   "counts": {
-    "total": 65,
-    "live": 2,
+    "total": 64,
+    "live": 1,
     "upcoming": 51,
     "ended": 12,
     "unknown": 0
   },
-  "total": 53,
+  "total": 52,
   "events": [
-    {
-      "id": "evt_235b6418173c",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "Mens CWC Qualifiers Playoff",
-      "teamA": "Canada",
-      "teamB": "Uganda",
-      "match": "Canada vs Uganda",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/189195/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/402381/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",
-      "startTime": "2026-12-21T03:15:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-22T03:15:00.000Z",
-      "date": "21/12/2026",
-      "time": "03:15:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "ICC TV AQ",
-        "FANCODE [IND]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_235b6418173c/streams",
-      "startLocal": "2026-12-21 09:15",
-      "startLocalIso": "2026-12-21T09:15:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "09:15:00",
-      "endLocal": "2026-12-22 09:15",
-      "streams": [
-        {
-          "index": 1,
-          "name": "ICC TV AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797864936~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=d683ff8f83118d632c6fa8be0b6762b5d26955da52d89f521c6aecf84913890d/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c",
-            "kid": "39bd302cdeed3710a89fb004d232ab67",
-            "key": "9869f804ba18d7e508cbff781829221c",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FANCODE [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8",
-          "headers": {
-            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-            "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_7f8802b98c01",
       "category": "Cricket",
@@ -2229,8 +2146,117 @@
       "startLocalDate": "2026-12-22",
       "startLocalTime": "18:00:00",
       "endLocal": "2026-12-23 18:00",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
+      "streams": [
+        {
+          "index": 1,
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0",
+            "kid": "d68aeff39fdd85e8db1278a79fa76a8d",
+            "key": "1f3835bf503d430c68fa98bf02f846b0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SKY CRICKET AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "WILLOW S2 - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0",
+            "kid": "d68aeff39fdd85e8db1278a79fa76a8d",
+            "key": "1f3835bf503d430c68fa98bf02f846b0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "A SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "HOTSTAR -IN",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
+          "headers": {
+            "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45",
+            "Referer": "https://www.hotstar.com/",
+            "Origin": "https://www.hotstar.com"
+          },
+          "drm": {
+            "raw": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb",
+            "kid": "f718ac1c70414b7ead6ebffa05fa0000",
+            "key": "7b3a3cb3eda946de88aa44bbaaa179bb",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
     },
     {
       "id": "evt_80c57ffd827d",

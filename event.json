@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:45:34.477Z",
+  "updatedAt": "2026-12-21T13:00:41.598Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 134,
@@ -422,7 +422,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901202~acl=/*~id=34867022735783524746529670386210~hmac=0b0fea33b64255b4b14ab527342cb3ae87e53a9d476f895fcad126f5e126e6a9",
           "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TXVtYmFpJTIwQ2l0eSUyMEZDJTIwdnMlMjBJbnRlciUyMEthc2hpJTIwRkM=",
@@ -2291,11 +2291,8 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://sportsbite.org/selfhost/cdn/s-5d65a1571408f09e472d.m3u8?cdn=1",
-          "headers": {
-            "Referer": "https://sportsbite.org",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797901202~acl=/*~id=34867022735783524746529670386210~hmac=0b0fea33b64255b4b14ab527342cb3ae87e53a9d476f895fcad126f5e126e6a9",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SW5kaWElMjB2cyUyMFNyaSUyMExhbmth",
           "resolverKey": null,

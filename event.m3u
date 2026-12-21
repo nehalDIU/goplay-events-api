@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T08:40:42.832Z
+#EXT-X-UPDATED: 2026-12-21T08:45:34.816Z
 
 #EXTINF:-1 tvg-id="evt_235b6418173c" tvg-name="[LIVE] Canada vs Uganda - ICC TV AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark" group-title="Live Events - Cricket", [LIVE] Canada vs Uganda - ICC TV AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
@@ -49,6 +49,11 @@ https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r
 #EXTVLCOPT:http-user-agent=Mozilla
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|User-Agent=Mozilla
+
+#EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - TAPMAD AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - TAPMAD AQ
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|Referer=https://tapmad.com/
 
 #EXTINF:-1 tvg-id="evt_7f8802b98c01" tvg-name="[LIVE] Melbourne Stars vs Brisbane Heat - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Stars vs Brisbane Heat - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

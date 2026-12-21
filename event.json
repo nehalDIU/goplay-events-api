@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:40:42.832Z",
+  "updatedAt": "2026-12-21T08:45:34.816Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 139,
+  "playlistEntries": 140,
   "counts": {
     "total": 66,
     "live": 4,
@@ -271,6 +271,7 @@
       "streamNames": [
         "WILLOW - AQ",
         "SKY CRICKET - AQ",
+        "TAPMAD AQ",
         "WILLOW S2 - AQ",
         "EUROSPORT EN AQ",
         "PTV SPORTS HD",
@@ -331,6 +332,26 @@
         },
         {
           "index": 3,
+          "name": "TAPMAD AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+          "headers": {
+            "Referer": "https://tapmad.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -353,7 +374,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -371,7 +392,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -389,7 +410,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -407,7 +428,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "FANCODE [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -428,7 +449,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

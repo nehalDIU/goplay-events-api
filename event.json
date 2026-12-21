@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T00:30:36.300Z",
+  "updatedAt": "2026-12-21T00:35:30.160Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 115,
+  "playlistEntries": 112,
   "counts": {
     "total": 65,
-    "live": 17,
+    "live": 16,
     "upcoming": 18,
-    "ended": 30,
+    "ended": 31,
     "unknown": 0
   },
-  "total": 35,
+  "total": 34,
   "events": [
     {
       "id": "evt_d0ad76814d58",
@@ -101,148 +101,6 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_9f6899fc9dfb",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NFL",
-      "teamA": "Arizona Cardinals",
-      "teamB": "New York Jets",
-      "match": "Arizona Cardinals vs New York Jets",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4412/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4427/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "startTime": "2026-12-20T21:05:00.000Z",
-      "endTime": "2026-12-21T00:35:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-21T00:35:00.000Z",
-      "date": "20/12/2026",
-      "time": "21:05:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "NFL GAMEPASS AQ",
-        "PlayZTV Live",
-        "HD STREAM",
-        "PLAYZTV Live [FHD]",
-        "NFL LIVE 2"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9f6899fc9dfb/streams",
-      "startLocal": "2026-12-21 03:05",
-      "startLocalIso": "2026-12-21T03:05:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "03:05:00",
-      "endLocal": "2026-12-21 06:35",
-      "streams": [
-        {
-          "index": 1,
-          "name": "NFL GAMEPASS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rtjcojuiot/out/v1/af8cf69494ea4986a864dd35a8824baa/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "e97a8b3638c26cb54e790ee786a90371:358e65e207adfcc5c6c2affb43df9b45",
-            "kid": "e97a8b3638c26cb54e790ee786a90371",
-            "key": "358e65e207adfcc5c6c2affb43df9b45",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
-        },
-        {
-          "index": 3,
-          "name": "HD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://hls.xyzstreams.rw/nfl9/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101",
-          "headers": {
-            "Referer": "https://xyzstreams.space/embed?nfl6",
-            "Origin": "https://xyzstreams.space"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-20/nyj-ari",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-20/nyj-ari in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 5,
-          "name": "NFL LIVE 2",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63098/load-playlist?",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
           },
           "drm": null,
           "resolverUrl": null,

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-21T00:30:36.300Z
+#EXT-X-UPDATED: 2026-12-21T00:35:30.160Z
 
 #EXTINF:-1 tvg-id="evt_d0ad76814d58" tvg-name="[LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10" group-title="Live Events - Boxing", [LIVE] Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -19,23 +19,6 @@ https://chatgpt.hereisman.net/playlist/63069/load-playlist|Referer=https://gooz.
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/LOLOLOLOLO.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_9f6899fc9dfb" tvg-name="[LIVE] Arizona Cardinals vs New York Jets - NFL GAMEPASS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Arizona Cardinals vs New York Jets - NFL GAMEPASS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e97a8b3638c26cb54e790ee786a90371:358e65e207adfcc5c6c2affb43df9b45
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rtjcojuiot/out/v1/af8cf69494ea4986a864dd35a8824baa/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_9f6899fc9dfb" tvg-name="[LIVE] Arizona Cardinals vs New York Jets - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Arizona Cardinals vs New York Jets - HD STREAM
-#EXTVLCOPT:http-referrer=https://xyzstreams.space/embed?nfl6
-#EXTVLCOPT:http-origin=https://xyzstreams.space
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://hls.xyzstreams.rw/nfl9/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101|Referer=https://xyzstreams.space/embed?nfl6&Origin=https://xyzstreams.space
-
-#EXTINF:-1 tvg-id="evt_9f6899fc9dfb" tvg-name="[LIVE] Arizona Cardinals vs New York Jets - NFL LIVE 2" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Arizona Cardinals vs New York Jets - NFL LIVE 2
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63098/load-playlist?|Referer=https://gooz.aapmains.net
 
 #EXTINF:-1 tvg-id="evt_3de194a5a9eb" tvg-name="[LIVE] Las Vegas Raiders vs Denver Broncos - NFL GAMEPASS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Las Vegas Raiders vs Denver Broncos - NFL GAMEPASS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

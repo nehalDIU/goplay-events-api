@@ -1,308 +1,17 @@
 {
-  "updatedAt": "2026-12-21T08:35:25.173Z",
+  "updatedAt": "2026-12-21T08:40:42.832Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 139,
   "counts": {
     "total": 66,
-    "live": 6,
-    "upcoming": 49,
+    "live": 4,
+    "upcoming": 51,
     "ended": 11,
     "unknown": 0
   },
   "total": 55,
   "events": [
-    {
-      "id": "evt_9e603beb33a0",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "One Day International Women",
-      "teamA": "New Zealand Women",
-      "teamB": "Bangladesh Women",
-      "match": "New Zealand Women vs Bangladesh Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-      "startTime": "2026-12-20T22:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-21T22:00:00.000Z",
-      "date": "20/12/2026",
-      "time": "22:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS AQ",
-        "SONYLIV AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9e603beb33a0/streams",
-      "startLocal": "2026-12-21 04:00",
-      "startLocalIso": "2026-12-21T04:00:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "04:00:00",
-      "endLocal": "2026-12-22 04:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-            "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-            "key": "643e5474d9edd87c7d9091c8c97994ca",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SONYLIV AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_5f0ce7c4adda",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "Trans-Tasman Trophy",
-      "teamA": "Australia",
-      "teamB": "New Zealand",
-      "match": "Australia vs New Zealand",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
-      "startTime": "2026-12-21T00:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-22T00:30:00.000Z",
-      "date": "21/12/2026",
-      "time": "00:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "WILLOW AQ",
-        "TNT SPORTS - AQ",
-        "FANCODE AQ",
-        "TAPMAD - AQ [50 FPS]",
-        "WILLOW SPORTS AQ",
-        "TEN SPORTS HD",
-        "PTV SPORTS HD",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5f0ce7c4adda/streams",
-      "startLocal": "2026-12-21 06:30",
-      "startLocalIso": "2026-12-21T06:30:00",
-      "startLocalDate": "2026-12-21",
-      "startLocalTime": "06:30:00",
-      "endLocal": "2026-12-22 06:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "WILLOW AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71",
-            "kid": "804d9f965f24d87f0e6d37312ef7a9dc",
-            "key": "4985f8259eceda7a4fd9c29670990b71",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "TNT SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "FANCODE AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-            "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-            "key": "f2886951de89b084ef21e4281ec20ab6",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "TAPMAD - AQ [50 FPS]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "headers": {
-            "Referer": "https://tapmad.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "WILLOW SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-            "kid": "290e09c837da78d5cd961978d390515c",
-            "key": "b748836c71e6a4ca68ef5b5652db6247",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "TEN SPORTS HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "PTV SPORTS HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/55GGG.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_235b6418173c",
       "category": "Cricket",
@@ -2948,6 +2657,84 @@
       ]
     },
     {
+      "id": "evt_a8079a4de305",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "One Day International Women",
+      "teamA": "New Zealand Women",
+      "teamB": "Bangladesh Women",
+      "match": "New Zealand Women vs Bangladesh Women",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/213115/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187809/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+      "startTime": "2026-12-22T22:00:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-23T22:00:00.000Z",
+      "date": "22/12/2026",
+      "time": "22:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TNT SPORTS AQ",
+        "SONYLIV AQ"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a8079a4de305/streams",
+      "startLocal": "2026-12-23 04:00",
+      "startLocalIso": "2026-12-23T04:00:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "04:00:00",
+      "endLocal": "2026-12-24 04:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "TNT SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+            "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+            "key": "643e5474d9edd87c7d9091c8c97994ca",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SONYLIV AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
       "id": "evt_f0067748d434",
       "category": "WWE",
       "categoryLogo": "https://static.wikia.nocookie.net/wweuniverse/images/f/f6/Wwelogo.png/revision/latest?cb=20101124080717",
@@ -3443,6 +3230,219 @@
             "key": "1b8743adee559f27845f55e8b4d639fe",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_99b4406a6773",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "Trans-Tasman Trophy",
+      "teamA": "Australia",
+      "teamB": "New Zealand",
+      "match": "Australia vs New Zealand",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187746/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187755/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",
+      "startTime": "2026-12-25T23:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-26T23:30:00.000Z",
+      "date": "25/12/2026",
+      "time": "23:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "WILLOW AQ",
+        "TNT SPORTS - AQ",
+        "FANCODE AQ",
+        "TAPMAD - AQ [50 FPS]",
+        "WILLOW SPORTS AQ",
+        "TEN SPORTS HD",
+        "PTV SPORTS HD",
+        "SD STREAM"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_99b4406a6773/streams",
+      "startLocal": "2026-12-26 05:30",
+      "startLocalIso": "2026-12-26T05:30:00",
+      "startLocalDate": "2026-12-26",
+      "startLocalTime": "05:30:00",
+      "endLocal": "2026-12-27 05:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "WILLOW AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71",
+            "kid": "804d9f965f24d87f0e6d37312ef7a9dc",
+            "key": "4985f8259eceda7a4fd9c29670990b71",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "TNT SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "kid": "69a5aa835a061ce64a630d1046727e40",
+            "key": "d02feac8a999bd06bf4059bf33411749",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "FANCODE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+            "kid": "0e47c9f3fc42508890477a3c08bdbefa",
+            "key": "f2886951de89b084ef21e4281ec20ab6",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "TAPMAD - AQ [50 FPS]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "headers": {
+            "Referer": "https://tapmad.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "WILLOW SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "kid": "290e09c837da78d5cd961978d390515c",
+            "key": "b748836c71e6a4ca68ef5b5652db6247",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "TEN SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "PTV SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/55GGG.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

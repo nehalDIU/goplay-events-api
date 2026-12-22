@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T13:15:31.593Z
+#EXT-X-UPDATED: 2026-12-22T13:20:35.180Z
 
 #EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -223,6 +223,30 @@ https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
 https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?
+
+#EXTINF:-1 tvg-id="evt_0ae403b33de9" tvg-name="[UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV PPV - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_0ae403b33de9" tvg-name="[UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV ENG - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV ENG - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237
+
+#EXTINF:-1 tvg-id="evt_0ae403b33de9" tvg-name="[UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV HIN - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV HIN - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237
+
+#EXTINF:-1 tvg-id="evt_0ae403b33de9" tvg-name="[UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV BEN - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV BEN - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237
+
+#EXTINF:-1 tvg-id="evt_0ae403b33de9" tvg-name="[UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel9.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a282068dea40" tvg-name="[UPCOMING 2026-12-22 21:00] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 21:00] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

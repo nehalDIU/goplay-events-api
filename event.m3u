@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T11:15:31.321Z
+#EXT-X-UPDATED: 2026-12-22T11:30:38.932Z
 
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -58,27 +58,27 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/WWWWWAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
+#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9
 https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ
+#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
 
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ
+#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
 
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 17:30] Bengaluru FC vs Punjab FC - HD SERVER
+#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel20.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_0e285e388725" tvg-name="[UPCOMING 2026-12-22 17:30] Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 17:30] Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
+#EXTINF:-1 tvg-id="evt_0e285e388725" tvg-name="[LIVE] Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [LIVE] Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8

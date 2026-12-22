@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T06:30:38.128Z
+#EXT-X-UPDATED: 2026-12-22T07:10:30.929Z
 
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[UPCOMING 2026-12-22 14:15] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 14:15] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -179,6 +179,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce
 
+#EXTINF:-1 tvg-id="evt_f8c19542edbd" tvg-name="[UPCOMING 2026-12-23 06:00] Washington Wizards vs Toronto Raptors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 06:00] Washington Wizards vs Toronto Raptors - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_0b2e5bb5ba04" tvg-name="[UPCOMING 2026-12-23 07:00] Oklahoma City Thunder vs Detroit Pistons - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 07:00] Oklahoma City Thunder vs Detroit Pistons - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_f0067748d434" tvg-name="[UPCOMING 2026-12-23 07:00] WWE NXT - HD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-23 07:00] WWE NXT - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
@@ -204,6 +212,14 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 
 #EXTINF:-1 tvg-id="evt_dd29513dce16" tvg-name="[UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_48dd4d8f770c" tvg-name="[UPCOMING 2026-12-23 09:30] Golden State Warriors vs Dallas Mavericks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 09:30] Golden State Warriors vs Dallas Mavericks - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_dd1d652b704a" tvg-name="[UPCOMING 2026-12-23 15:00] Melbourne United vs Cairns Taipans - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 15:00] Melbourne United vs Cairns Taipans - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

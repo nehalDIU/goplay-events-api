@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T20:35:29.937Z
+#EXT-X-UPDATED: 2026-12-22T20:40:31.454Z
 
 #EXTINF:-1 tvg-id="evt_be1c656d04e2" tvg-name="[LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -219,11 +219,10 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f0jsb0i2z1/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_b7eba2a64ad2" tvg-name="[LIVE] Inter vs Lazio - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Live Events - Football", [LIVE] Inter vs Lazio - PREMIER SPORTS - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_b7eba2a64ad2" tvg-name="[LIVE] Inter vs Lazio - DAZN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Live Events - Football", [LIVE] Inter vs Lazio - DAZN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -246,12 +245,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1
 #KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_b7eba2a64ad2" tvg-name="[LIVE] Inter vs Lazio - ITALIA1 SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Live Events - Football", [LIVE] Inter vs Lazio - ITALIA1 SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587
-https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
-
 #EXTINF:-1 tvg-id="evt_b7eba2a64ad2" tvg-name="[LIVE] Inter vs Lazio - SPORT1 CZ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark" group-title="Live Events - Football", [LIVE] Inter vs Lazio - SPORT1 CZ - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -272,18 +265,18 @@ https://pullal-ibo.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=179831482
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/SKKKK.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_c3cb75cd358e" tvg-name="[UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - SportDigital FussBall" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
 #EXTINF:-1 tvg-id="evt_c3cb75cd358e" tvg-name="[UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - beIN SPORTS - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_c3cb75cd358e" tvg-name="[UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - SportDigital FussBall" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_c3cb75cd358e" tvg-name="[UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - beIN SPANISH - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - beIN SPANISH - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -339,6 +332,12 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-id="evt_12f01c72da96" tvg-name="[UPCOMING 2026-12-23 06:00] Columbus Blue Jackets vs Montréal Canadiens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-23 06:00] Columbus Blue Jackets vs Montréal Canadiens - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_bd613a6be2ec" tvg-name="[UPCOMING 2026-12-23 07:00] Oklahoma City Thunder vs Detroit Pistons - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 07:00] Oklahoma City Thunder vs Detroit Pistons - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba2/index.m3u8?token=3e283e941f8294d0ed3f75f6516dc850a7f70793-48-1798012820-1797958820|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_846d469893d4" tvg-name="[UPCOMING 2026-12-23 07:00] Minnesota Wild vs Los Angeles Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-23 07:00] Minnesota Wild vs Los Angeles Kings - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

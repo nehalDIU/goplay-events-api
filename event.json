@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:35:29.937Z",
+  "updatedAt": "2026-12-22T20:40:31.454Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 146,
@@ -1268,7 +1268,6 @@
         "DAZN SPORTS FHD",
         "FUBO SPORTS ALT",
         "D SPORTS - AQ",
-        "ITALIA1 SPORTS - AQ",
         "SPORT1 CZ - AQ",
         "HD QUALITY",
         "LOW QUALITY"
@@ -1336,14 +1335,12 @@
           "name": "PREMIER SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+          "headers": {},
           "drm": {
-            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-            "kid": "1a5df53609ebc9857898c490f4724918",
-            "key": "77f62980d582ec541280796acf8b2d19",
+            "raw": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+            "kid": "1444f4235529f183f0a5a486befe9cdb",
+            "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1433,29 +1430,6 @@
         },
         {
           "index": 7,
-          "name": "ITALIA1 SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587",
-            "kid": "00f9f3c0783536b8ee91704e23b78016",
-            "key": "bfd04d6f544c9cc4d35cb13ab6778587",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
           "name": "SPORT1 CZ - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1478,7 +1452,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 8,
           "name": "HD QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -1500,7 +1474,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 9,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -1561,15 +1535,17 @@
       "streams": [
         {
           "index": 1,
-          "name": "SportDigital FussBall",
+          "name": "beIN SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "headers": {},
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
           "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
+            "raw": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+            "kid": "27759a440e8ad821b800b3de00cd5851",
+            "key": "1b8743adee559f27845f55e8b4d639fe",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1584,17 +1560,15 @@
         },
         {
           "index": 2,
-          "name": "beIN SPORTS - AQ",
+          "name": "SportDigital FussBall",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "headers": {},
           "drm": {
-            "raw": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-            "kid": "27759a440e8ad821b800b3de00cd5851",
-            "key": "1b8743adee559f27845f55e8b4d639fe",
+            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+            "kid": "0ad4080cdff8c60b1233b22087f0b340",
+            "key": "285f129c5eca01dd08a5d5a14ad801c8",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -2168,8 +2142,29 @@
       "startLocalDate": "2026-12-23",
       "startLocalTime": "07:00:00",
       "endLocal": "2026-12-23 10:00",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=3e283e941f8294d0ed3f75f6516dc850a7f70793-48-1798012820-1797958820",
+          "headers": {
+            "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=T2tsYWhvbWElMjBDaXR5JTIwVGh1bmRlciUyMHZzJTIwRGV0cm9pdCUyMFBpc3RvbnM=",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
     },
     {
       "id": "evt_846d469893d4",

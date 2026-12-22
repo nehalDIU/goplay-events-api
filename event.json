@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T18:45:31.373Z",
+  "updatedAt": "2026-12-22T18:50:33.247Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 137,
+  "playlistEntries": 136,
   "counts": {
     "total": 71,
     "live": 7,
@@ -639,10 +639,9 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "D SPORTS - AQ",
-        "SportDigital FussBall",
-        "beIN SPORTS - AQ",
-        "beIN SPANISH - AQ"
+        "HD SERVER",
+        "Arabic HD",
+        "LOW"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8944c9e16905/streams",
@@ -654,17 +653,15 @@
       "streams": [
         {
           "index": 1,
-          "name": "D SPORTS - AQ",
+          "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504",
-            "kid": "03f12d6a3dbfd3a6fa7dd7f6417e0c11",
-            "key": "ea07b87acdf2e45be824cde4a1cf3504",
-            "type": "clearkey"
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
           },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -677,17 +674,15 @@
         },
         {
           "index": 2,
-          "name": "SportDigital FussBall",
+          "name": "Arabic HD",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
-            "type": "clearkey"
+          "url": "https://culzz.publicvm.com/my/6/index.m3u8",
+          "headers": {
+            "Referer": "https://culz.publicvm.com/",
+            "Origin": "https://culz.publicvm.com"
           },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -700,44 +695,16 @@
         },
         {
           "index": 3,
-          "name": "beIN SPORTS - AQ",
+          "name": "LOW",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "url": "http://193.47.62.50/hls/QYYYAAAAQ.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
           },
-          "drm": {
-            "raw": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
-            "kid": "27759a440e8ad821b800b3de00cd5851",
-            "key": "1b8743adee559f27845f55e8b4d639fe",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "beIN SPANISH - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
-            "kid": "74cbe15488783fab07ff8c702fabafcd",
-            "key": "bb607803a49c2d6104f845e7886c971c",
-            "type": "clearkey"
-          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

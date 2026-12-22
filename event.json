@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T18:50:33.247Z",
+  "updatedAt": "2026-12-22T18:55:27.182Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 136,
+  "playlistEntries": 131,
   "counts": {
     "total": 71,
-    "live": 7,
+    "live": 6,
     "upcoming": 52,
-    "ended": 12,
+    "ended": 13,
     "unknown": 0
   },
-  "total": 59,
+  "total": 58,
   "events": [
     {
       "id": "evt_1d4b6087f940",
@@ -149,158 +149,6 @@
             "key": "7b3a3cb3eda946de88aa44bbaaa179bb",
             "type": "clearkey"
           },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_38a9de238f34",
-      "category": "Sailing",
-      "categoryLogo": null,
-      "eventName": "Rolex SailGP Championship",
-      "teamA": "SailGP",
-      "teamB": "SailGP",
-      "match": "SailGP",
-      "teamAFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-      "teamBFlag": "https://image.discovery.indazn.com/jp/v3/jp/none/24e231db-6805-4f7d-ada3-cf94a83f4fe6/fill/center/top/none/80/1200/630/webp/image?brand=kayo",
-      "eventLogo": "https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",
-      "startTime": "2026-12-22T16:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-23T16:30:00.000Z",
-      "date": "22/12/2026",
-      "time": "16:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SONYLIV PPV AQ",
-        "TNT SPORTS AQ",
-        "TSN SPORTS AQ",
-        "SPOTV AQ",
-        "SONYLIV AQ ASIA"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_38a9de238f34/streams",
-      "startLocal": "2026-12-22 22:30",
-      "startLocalIso": "2026-12-22T22:30:00",
-      "startLocalDate": "2026-12-22",
-      "startLocalTime": "22:30:00",
-      "endLocal": "2026-12-23 22:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SONYLIV PPV AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/5niwkapwzy/out/v1/c6fd1fd921d848d6baee5355712b460d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "f6bfe7e7e20c80cb5593272463a69397:7de70b7e6a4f8b1bef9bbb8f0b5ae7fa",
-            "kid": "f6bfe7e7e20c80cb5593272463a69397",
-            "key": "7de70b7e6a4f8b1bef9bbb8f0b5ae7fa",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "TNT SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
-            "kid": "fa34fa8c90336dd528c7a23871cad1fe",
-            "key": "552a78d1aeb74f1650d68255c5749408",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-            "kid": "abc5b2883121012850ebda05b528c5ec",
-            "key": "e5250924f4b738905f7163a0134587a7",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SPOTV AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e",
-            "kid": "ec7ee27d83764e4b845c48cca31c8eef",
-            "key": "9c0e4191203fccb0fde34ee29999129e",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "SONYLIV AQ ASIA",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48",
-          "headers": {},
-          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

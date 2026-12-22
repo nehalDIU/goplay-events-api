@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T19:45:34.158Z
+#EXT-X-UPDATED: 2026-12-22T19:50:43.105Z
 
 #EXTINF:-1 tvg-id="evt_be1c656d04e2" tvg-name="[LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -643,10 +643,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/y3mtc7phj2/out/v1
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/JXXX.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_939e5e06d1f4" tvg-name="[UPCOMING 2027-01-17 06:00] Yair Rodriguez vs Steve Garcia - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2027-01-17 06:00] Yair Rodriguez vs Steve Garcia - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_eb0b66166d7c" tvg-name="[UPCOMING 2027-01-24 01:00] MISFITS - DAZN AQ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Live Events - Boxing", [UPCOMING 2027-01-24 01:00] MISFITS - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

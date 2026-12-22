@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T20:45:32.456Z
+#EXT-X-UPDATED: 2026-12-22T21:05:27.807Z
 
 #EXTINF:-1 tvg-id="evt_be1c656d04e2" tvg-name="[LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -36,30 +36,6 @@ https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=8cc09d55f3df835
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/QYYYAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_8944c9e16905" tvg-name="[LIVE] Sporting Braga vs Académico Viseu FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Sporting Braga vs Académico Viseu FC - PlayZ TV Live
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4578278.m3u8?txSecret=9e21eba60cdf403715cf29845a68b9bb&txTime=6B2ADA4E|Referer=https://player.on7z.com/
-
-#EXTINF:-1 tvg-id="evt_8944c9e16905" tvg-name="[LIVE] Sporting Braga vs Académico Viseu FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Sporting Braga vs Académico Viseu FC - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel15.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_8944c9e16905" tvg-name="[LIVE] Sporting Braga vs Académico Viseu FC - Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Sporting Braga vs Académico Viseu FC - Arabic HD
-#EXTVLCOPT:http-referrer=https://culz.publicvm.com/
-#EXTVLCOPT:http-origin=https://culz.publicvm.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://culzz.publicvm.com/my/6/index.m3u8|Referer=https://culz.publicvm.com/&Origin=https://culz.publicvm.com
-
-#EXTINF:-1 tvg-id="evt_8944c9e16905" tvg-name="[LIVE] Sporting Braga vs Académico Viseu FC - LOW" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Sporting Braga vs Académico Viseu FC - LOW
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/QYYYAAAAQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_5df1e3d8dfd8" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

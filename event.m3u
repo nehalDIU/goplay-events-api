@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T07:10:30.929Z
+#EXT-X-UPDATED: 2026-12-22T07:55:28.987Z
 
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[UPCOMING 2026-12-22 14:15] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 14:15] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -102,11 +102,10 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 http://193.47.62.59/hls/ycccaaa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/L333AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-8b29d52aa53a8986a3ae.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_38a9de238f34" tvg-name="[UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo" group-title="Live Events - Sailing", [UPCOMING 2026-12-22 22:30] SailGP - SONYLIV PPV AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -192,11 +191,8 @@ https://playztv.pages.dev/sss/index.m3u8
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 
 #EXTINF:-1 tvg-id="evt_f0067748d434" tvg-name="[UPCOMING 2026-12-23 07:00] WWE NXT - WWE SD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-23 07:00] WWE NXT - WWE SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_f0067748d434" tvg-name="[UPCOMING 2026-12-23 07:00] WWE NXT - NXT HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-23 07:00] WWE NXT - NXT HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -364,11 +360,8 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
 
 #EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[UPCOMING 2026-12-26 07:00] SmackDown - PLAYZ TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-26 07:00] SmackDown - PLAYZ TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[UPCOMING 2026-12-26 07:00] SmackDown - SD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-26 07:00] SmackDown - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -463,11 +456,8 @@ https://chatgpt.hereisman.net/playlist/58315/load-playlist|Referer=https://gooz.
 https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_6b5a02d598fe" tvg-name="[UPCOMING 2026-12-29 07:00] WWE RAW - SD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-29 07:00] WWE RAW - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_a487d984918e" tvg-name="[UPCOMING 2026-12-30 11:00] YEREVAN vs ARMENIA - DAZN AQ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2026-12-30 11:00] YEREVAN vs ARMENIA - DAZN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

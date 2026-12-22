@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T21:05:27.807Z",
+  "updatedAt": "2026-12-22T21:20:32.018Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 142,
+  "playlistEntries": 131,
   "counts": {
     "total": 69,
-    "live": 13,
+    "live": 9,
     "upcoming": 42,
-    "ended": 14,
+    "ended": 18,
     "unknown": 0
   },
-  "total": 55,
+  "total": 51,
   "events": [
     {
       "id": "evt_be1c656d04e2",
@@ -505,413 +505,6 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "http://193.47.62.44/hls/AJJJ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_175d296113f8",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Football League Trophy",
-      "teamA": "Barnet",
-      "teamB": "Leicester City",
-      "match": "Barnet vs Leicester City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/77/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/31/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-      "startTime": "2026-12-22T19:00:00.000Z",
-      "endTime": "2026-12-22T21:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-22T21:20:00.000Z",
-      "date": "22/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PlayZ TV Live",
-        "HD SERVER",
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_175d296113f8/streams",
-      "startLocal": "2026-12-23 01:00",
-      "startLocalIso": "2026-12-23T01:00:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-23 03:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live.vivo155.com/live/sd-1-4675749.m3u8?txSecret=4e89878ac7fdb1d23ea558f5b0dcfe14&txTime=6B2ADB0F",
-          "headers": {
-            "Referer": "https://player.on7z.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "http://193.47.62.59/hls/DUUU.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmFybmV0JTIwdnMlMjBMZWljZXN0ZXIlMjBDaXR5",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/efl-trophy/2026-12-22/bar-lei",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/efl-trophy/2026-12-22/bar-lei in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 5,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/DUUU.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_e869da4bba47",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Football League Trophy",
-      "teamA": "Luton Town",
-      "teamB": "Crystal Palace U21",
-      "match": "Luton Town vs Crystal Palace U21",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/72/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/77869/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-      "startTime": "2026-12-22T19:00:00.000Z",
-      "endTime": "2026-12-22T21:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-22T21:20:00.000Z",
-      "date": "22/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD QUALITY",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_e869da4bba47/streams",
-      "startLocal": "2026-12-23 01:00",
-      "startLocalIso": "2026-12-23T01:00:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-23 03:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel6/playlist.m3u8?wsSecret=80aa6f5a11769ef91358f0b6459d22d1&wsABSTime=1798008814",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=d74fea1e2cfa18641b1e99fb701e043c&wsABSTime=1798007727",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel6/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        },
-        {
-          "index": 3,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/DUUUA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_b491b30179af",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Football League Trophy",
-      "teamA": "Wycombe Wanderers",
-      "teamB": "Arsenal U21",
-      "match": "Wycombe Wanderers vs Arsenal U21",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/62/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/36554/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-      "startTime": "2026-12-22T19:00:00.000Z",
-      "endTime": "2026-12-22T21:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-22T21:20:00.000Z",
-      "date": "22/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b491b30179af/streams",
-      "startLocal": "2026-12-23 01:00",
-      "startLocalIso": "2026-12-23T01:00:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-23 03:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e375ee6b19d5522b978cfd5d1c33f74e&wsABSTime=1798007950",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel4/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/DUUUAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_b5b485d40d62",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Football League Trophy",
-      "teamA": "Notts County",
-      "teamB": "Blackpool",
-      "match": "Notts County vs Blackpool",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/56/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/67/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",
-      "startTime": "2026-12-22T19:00:00.000Z",
-      "endTime": "2026-12-22T21:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-22T21:20:00.000Z",
-      "date": "22/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b5b485d40d62/streams",
-      "startLocal": "2026-12-23 01:00",
-      "startLocalIso": "2026-12-23T01:00:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-23 03:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7e9d8bc24f1f636b1f8404cdebf2a210&wsABSTime=1798007784",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/DUUUAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -1564,8 +1157,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "TNT SPORTS AQ",
-        "SONYLIV AQ"
+        "TNT SPORTS - AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a8079a4de305/streams",
@@ -1577,35 +1169,17 @@
       "streams": [
         {
           "index": 1,
-          "name": "TNT SPORTS AQ",
+          "name": "TNT SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-            "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
-            "key": "643e5474d9edd87c7d9091c8c97994ca",
+            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "kid": "69a5aa835a061ce64a630d1046727e40",
+            "key": "d02feac8a999bd06bf4059bf33411749",
             "type": "clearkey"
           },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SONYLIV AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce",
-          "headers": {},
-          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

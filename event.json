@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T14:05:30.759Z",
+  "updatedAt": "2026-12-22T14:55:29.151Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 136,
+  "playlistEntries": 137,
   "counts": {
     "total": 63,
     "live": 4,
@@ -345,7 +345,8 @@
         "HOTSTAR KAN - [IND]",
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
-        "FOX CRICKET FHD"
+        "FOX CRICKET FHD",
+        "STAR SPORTS FHD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_e0a8af377856/streams",
@@ -615,6 +616,24 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
+        },
+        {
+          "index": 12,
+          "name": "STAR SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

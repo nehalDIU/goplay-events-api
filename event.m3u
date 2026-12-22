@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T04:45:32.512Z
+#EXT-X-UPDATED: 2026-12-22T05:00:42.215Z
 
 #EXTINF:-1 tvg-id="evt_87a4b0604740" tvg-name="[LIVE] Vancouver Canucks vs Utah Mammoth - SPORTSNET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Vancouver Canucks vs Utah Mammoth - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -186,6 +186,10 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48
 
+#EXTINF:-1 tvg-id="evt_be1c656d04e2" tvg-name="[UPCOMING 2026-12-23 00:30] Miami (Oh) Red Hawks vs Delaware Blue Hens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 00:30] Miami (Oh) Red Hawks vs Delaware Blue Hens - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_1dc121c16231" tvg-name="[UPCOMING 2026-12-23 01:00] Barnet vs Leicester City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 01:00] Barnet vs Leicester City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -195,6 +199,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_c3cb75cd358e" tvg-name="[UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 02:45] Sporting CP vs Estoril Praia - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_e7711641acab" tvg-name="[UPCOMING 2026-12-23 04:00] Georgia Southern Eagles vs Toledo Rockets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 04:00] Georgia Southern Eagles vs Toledo Rockets - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -231,6 +239,10 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
+
+#EXTINF:-1 tvg-id="evt_dd29513dce16" tvg-name="[UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_9c44f6bafcc6" tvg-name="[UPCOMING 2026-12-24 07:00] DYNAMITE - TSN SPORTS AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2026-12-24 07:00] DYNAMITE - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

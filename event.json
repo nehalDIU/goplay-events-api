@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T12:55:27.361Z",
+  "updatedAt": "2026-12-22T13:00:45.314Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 143,
+  "playlistEntries": 142,
   "counts": {
     "total": 64,
     "live": 4,
@@ -615,7 +615,6 @@
         "HOTSTAR KAN - [IND]",
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
-        "TAPMAD S2 - AQ",
         "SS HINDI - IN",
         "SS HINDI HD - IN",
         "SS TAMIL - iN",
@@ -835,24 +834,6 @@
         },
         {
           "index": 9,
-          "name": "TAPMAD S2 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 10,
           "name": "SS HINDI - IN",
           "type": "direct",
           "resolverType": "direct",
@@ -874,7 +855,7 @@
           "playable": true
         },
         {
-          "index": 11,
+          "index": 10,
           "name": "SS HINDI HD - IN",
           "type": "direct",
           "resolverType": "direct",
@@ -896,7 +877,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 11,
           "name": "SS TAMIL - iN",
           "type": "direct",
           "resolverType": "direct",
@@ -918,7 +899,7 @@
           "playable": true
         },
         {
-          "index": 13,
+          "index": 12,
           "name": "SS TELUGU - IN",
           "type": "direct",
           "resolverType": "direct",

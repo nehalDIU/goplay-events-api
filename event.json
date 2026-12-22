@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:30:38.932Z",
+  "updatedAt": "2026-12-22T11:40:44.345Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 140,
@@ -522,12 +522,12 @@
           "name": "WILLOW - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wglhcorvok/out/v1/692f569cdefa495d943a103afeaaf6b9/cenc.mpd",
+          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/bds1jakdom/out/v1/77096328decb4e279324efa142900db3/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "d68aeff39fdd85e8db1278a79fa76a8d:1f3835bf503d430c68fa98bf02f846b0",
-            "kid": "d68aeff39fdd85e8db1278a79fa76a8d",
-            "key": "1f3835bf503d430c68fa98bf02f846b0",
+            "raw": "445055d3364cbadf122c7b396c2784ea:aeda5eb22576b790f5b510785bcd60c5",
+            "kid": "445055d3364cbadf122c7b396c2784ea",
+            "key": "aeda5eb22576b790f5b510785bcd60c5",
             "type": "clearkey"
           },
           "resolverUrl": null,

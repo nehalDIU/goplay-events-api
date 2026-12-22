@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T15:00:45.169Z",
+  "updatedAt": "2026-12-22T15:05:27.440Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 138,
+  "playlistEntries": 139,
   "counts": {
     "total": 63,
     "live": 5,
@@ -818,7 +818,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "SPORTDIGITAL FUSSBALL AQ"
+        "SPORTDIGITAL FUSSBALL AQ",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a282068dea40/streams",
@@ -850,6 +851,29 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/CRRRAAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

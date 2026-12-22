@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T05:50:29.560Z
+#EXT-X-UPDATED: 2026-12-22T05:55:28.509Z
 
 #EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[LIVE] Los Angeles Lakers vs Indiana Pacers - NBA PACER AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Lakers vs Indiana Pacers - NBA PACER AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -168,6 +168,10 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8?hdnea=exp=1795995748~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5a4ec25434fec02509e728f7f493ff59cab00e65f717f56780d4ce0f9e3b9e48
 
+#EXTINF:-1 tvg-id="evt_e5ee67fb272b" tvg-name="[UPCOMING 2026-12-22 23:30] Fenerbahçe vs Erzincan Spor Kulübü - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 23:30] Fenerbahçe vs Erzincan Spor Kulübü - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_be1c656d04e2" tvg-name="[UPCOMING 2026-12-23 00:30] Miami (Oh) Red Hawks vs Delaware Blue Hens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 00:30] Miami (Oh) Red Hawks vs Delaware Blue Hens - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -235,6 +239,10 @@ https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[UPCOMING 2026-12-23 22:00] Al-Ahli vs Al-Nassr - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 22:00] Al-Ahli vs Al-Nassr - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_983611d68b8f" tvg-name="[UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

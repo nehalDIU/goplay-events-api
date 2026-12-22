@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T05:00:42.215Z
+#EXT-X-UPDATED: 2026-12-22T05:15:28.572Z
 
 #EXTINF:-1 tvg-id="evt_87a4b0604740" tvg-name="[LIVE] Vancouver Canucks vs Utah Mammoth - SPORTSNET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Vancouver Canucks vs Utah Mammoth - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -190,7 +190,15 @@ https://sonydaimenew.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_8944c9e16905" tvg-name="[UPCOMING 2026-12-23 00:45] Sporting Braga vs Académico Viseu FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 00:45] Sporting Braga vs Académico Viseu FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_1dc121c16231" tvg-name="[UPCOMING 2026-12-23 01:00] Barnet vs Leicester City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 01:00] Barnet vs Leicester City - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_8c61cbfb3304" tvg-name="[UPCOMING 2026-12-23 01:45] Mansfield Town vs Leyton Orient - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 01:45] Mansfield Town vs Leyton Orient - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

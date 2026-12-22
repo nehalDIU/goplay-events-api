@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T17:50:32.670Z
+#EXT-X-UPDATED: 2026-12-22T17:55:37.279Z
 
 #EXTINF:-1 tvg-id="evt_1d4b6087f940" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -82,13 +82,34 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_148b3135373b" tvg-name="[UPCOMING 2026-12-23 00:45] Hapoel Tel-Aviv vs KK Partizan Mozzart Bet - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 00:45] Hapoel Tel-Aviv vs KK Partizan Mozzart Bet - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/QYYYAAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_8944c9e16905" tvg-name="[UPCOMING 2026-12-23 00:45] Sporting Braga vs Académico Viseu FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 00:45] Sporting Braga vs Académico Viseu FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_5e7714c82b1b" tvg-name="[UPCOMING 2026-12-23 01:00] LDLC ASVEL Lyon-Villeurbanne vs Barça Basket - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 01:00] LDLC ASVEL Lyon-Villeurbanne vs Barça Basket - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_83e3e0e2c869" tvg-name="[UPCOMING 2026-12-23 01:00] Bayern München vs Olympiacos BC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 01:00] Bayern München vs Olympiacos BC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_1dc121c16231" tvg-name="[UPCOMING 2026-12-23 01:00] Barnet vs Leicester City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 01:00] Barnet vs Leicester City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_3c1666420054" tvg-name="[UPCOMING 2026-12-23 01:30] Virtus Bologna vs Real Madrid - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 01:30] Virtus Bologna vs Real Madrid - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsplus
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=c37db9af9c9535af637c6eaf421f9632661c1ca4-85-1797993009-1797939009|Referer=https://streamxhd1.com/live1.php?stream=dsportsplus&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_8c61cbfb3304" tvg-name="[UPCOMING 2026-12-23 01:45] Mansfield Town vs Leyton Orient - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 01:45] Mansfield Town vs Leyton Orient - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

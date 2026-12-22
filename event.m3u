@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T15:05:27.440Z
+#EXT-X-UPDATED: 2026-12-22T15:20:30.124Z
 
 #EXTINF:-1 tvg-id="evt_1d4b6087f940" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -340,6 +340,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba3/index.m3u8?token=06d5faaafe6946c175008e2a707cf5c1e16bcd57-31-1797993021-1797939021|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_940e8c76eb3c" tvg-name="[UPCOMING 2026-12-23 14:15] Adelaide Strikers vs Sydney Thunder - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-23 14:15] Adelaide Strikers vs Sydney Thunder - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_dd1d652b704a" tvg-name="[UPCOMING 2026-12-23 15:00] Melbourne United vs Cairns Taipans - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 15:00] Melbourne United vs Cairns Taipans - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T13:10:29.636Z
+#EXT-X-UPDATED: 2026-12-22T13:15:31.593Z
 
 #EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -111,8 +111,8 @@ http://193.47.62.59/hls/ycccaaa.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?
+#KODIPROP:inputstream.adaptive.license_key=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -123,8 +123,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - TAPMAD - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -217,6 +217,12 @@ https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1798030383~acl=%2f*~id=13fcfc2a14a1f287267ca5a79c7325c5~data=hdntl~hmac=e5f8baa48a8af227ee5c99d422205b20a1fd63d9a9459a0248b22dc8423d6e84&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+
+#EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[UPCOMING 2026-12-22 19:30] India vs Sri Lanka - WILLOW HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-22 19:30] India vs Sri Lanka - WILLOW HD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?
 
 #EXTINF:-1 tvg-id="evt_a282068dea40" tvg-name="[UPCOMING 2026-12-22 21:00] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 21:00] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

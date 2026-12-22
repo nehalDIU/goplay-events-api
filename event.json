@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T13:10:29.636Z",
+  "updatedAt": "2026-12-22T13:15:31.593Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 144,
+  "playlistEntries": 145,
   "counts": {
     "total": 64,
     "live": 4,
@@ -620,7 +620,8 @@
         "SS HINDI HD - IN",
         "SS TAMIL - iN",
         "SS TELUGU - IN",
-        "SS HINDI DIGITAL IN"
+        "SS HINDI DIGITAL IN",
+        "WILLOW HD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_e0a8af377856/streams",
@@ -635,12 +636,12 @@
           "name": "WILLOW - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
-            "kid": "0a1b5aebb086d5765b8b970dde0b154d",
-            "key": "41942588e7a50f0bc20c4da6957edddb",
+            "raw": "e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
+            "kid": "e65c393edc6df1b4cd6056284c7cc540",
+            "key": "85ce971277f03d3216f4c98ffe724cb5",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -681,12 +682,12 @@
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f",
-            "kid": "ea624855d71fa25142c38707f3c84f6a",
-            "key": "3949dce507866d6f6a90884828b3092f",
+            "raw": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
+            "kid": "9462863cec81e52e085be6f0f34e9a74",
+            "key": "becb52bf23db292ea249e5417d396f24",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -961,6 +962,29 @@
             "raw": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774",
             "kid": "b9f1cb8a1361457bbd8097f8c2590000",
             "key": "1960274b7ba344cb899eba2e80916774",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 15,
+          "name": "WILLOW HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?",
+          "headers": {},
+          "drm": {
+            "raw": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
+            "kid": "0a1b5aebb086d5765b8b970dde0b154d",
+            "key": "41942588e7a50f0bc20c4da6957edddb",
             "type": "clearkey"
           },
           "resolverUrl": null,

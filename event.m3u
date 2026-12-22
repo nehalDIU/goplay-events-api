@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T05:30:38.105Z
+#EXT-X-UPDATED: 2026-12-22T05:50:29.560Z
 
 #EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[LIVE] Los Angeles Lakers vs Indiana Pacers - NBA PACER AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Lakers vs Indiana Pacers - NBA PACER AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -231,6 +231,10 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 
 #EXTINF:-1 tvg-id="evt_dd29513dce16" tvg-name="[UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[UPCOMING 2026-12-23 22:00] Al-Ahli vs Al-Nassr - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 22:00] Al-Ahli vs Al-Nassr - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

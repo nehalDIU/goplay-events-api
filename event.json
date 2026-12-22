@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T12:15:31.099Z",
+  "updatedAt": "2026-12-22T12:45:27.615Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 130,
+  "playlistEntries": 131,
   "counts": {
     "total": 64,
-    "live": 3,
-    "upcoming": 51,
+    "live": 4,
+    "upcoming": 50,
     "ended": 10,
     "unknown": 0
   },
@@ -451,12 +451,13 @@
       "estimatedEndTime": "2026-12-22T16:30:00.000Z",
       "date": "22/12/2026",
       "time": "12:45:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN EN AQ",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
         "SKY SPORTS DARTS FHD",
@@ -472,6 +473,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN EN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lkbsoltql8/out/v1/460d80449cc2466b8e7588fed8018dd6/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "b2d401229eaaeffff253c4a95da2f626:6f5236580506479b270e57f82d8da3f0",
+            "kid": "b2d401229eaaeffff253c4a95da2f626",
+            "key": "6f5236580506479b270e57f82d8da3f0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -494,7 +518,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -517,7 +541,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SKY SPORTS DARTS FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -536,7 +560,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

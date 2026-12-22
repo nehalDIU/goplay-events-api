@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T20:15:30.838Z
+#EXT-X-UPDATED: 2026-12-22T20:35:29.937Z
 
 #EXTINF:-1 tvg-id="evt_be1c656d04e2" tvg-name="[LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -339,12 +339,6 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-id="evt_12f01c72da96" tvg-name="[UPCOMING 2026-12-23 06:00] Columbus Blue Jackets vs Montréal Canadiens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-23 06:00] Columbus Blue Jackets vs Montréal Canadiens - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_bd613a6be2ec" tvg-name="[UPCOMING 2026-12-23 07:00] Oklahoma City Thunder vs Detroit Pistons - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 07:00] Oklahoma City Thunder vs Detroit Pistons - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba2/index.m3u8?token=3e283e941f8294d0ed3f75f6516dc850a7f70793-48-1798012820-1797958820|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_846d469893d4" tvg-name="[UPCOMING 2026-12-23 07:00] Minnesota Wild vs Los Angeles Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-23 07:00] Minnesota Wild vs Los Angeles Kings - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T22:05:26.802Z",
+  "updatedAt": "2026-12-22T22:10:29.067Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 130,
+  "playlistEntries": 132,
   "counts": {
     "total": 67,
     "live": 6,
@@ -694,7 +694,9 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "TNT SPORTS - AQ"
+        "SONYLIV PPV - AQ",
+        "TNT SPORTS - AQ",
+        "SONYLIV ENG - AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a8079a4de305/streams",
@@ -706,6 +708,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "SONYLIV PPV - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8",
+            "kid": "728e8be7d3992774a0e9a750ebdc8d25",
+            "key": "d9e0147519e69f5c2f6f2c95c9a692f8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "TNT SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -717,6 +742,24 @@
             "key": "d02feac8a999bd06bf4059bf33411749",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SONYLIV ENG - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8",
+          "headers": {},
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

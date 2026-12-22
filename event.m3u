@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T17:55:37.279Z
+#EXT-X-UPDATED: 2026-12-22T18:05:29.526Z
 
 #EXTINF:-1 tvg-id="evt_1d4b6087f940" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -129,8 +129,10 @@ https://khala.futvivosk.com/global/dsports/index.m3u8?token=c6cf6111bd436cd1925a
 http://193.47.62.50/hls/QYYY.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e7711641acab" tvg-name="[UPCOMING 2026-12-23 04:00] Georgia Southern Eagles vs Toledo Rockets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 04:00] Georgia Southern Eagles vs Toledo Rockets - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/63237?ad=111
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://chatgpt.hereisman.net/playlist/63237/load-playlist|Referer=https://gooz.aapmains.net/new-stream-embed/63237?ad=111&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a8079a4de305" tvg-name="[UPCOMING 2026-12-23 04:00] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-23 04:00] New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

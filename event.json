@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T22:20:31.770Z",
+  "updatedAt": "2026-12-22T22:30:36.479Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 123,
+  "playlistEntries": 120,
   "counts": {
     "total": 67,
-    "live": 5,
+    "live": 4,
     "upcoming": 40,
-    "ended": 22,
+    "ended": 23,
     "unknown": 0
   },
-  "total": 45,
+  "total": 44,
   "events": [
     {
       "id": "evt_5df1e3d8dfd8",
@@ -121,112 +121,6 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "http://193.47.62.59/hls/ycccaaa.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_3c1666420054",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "Euroleague",
-      "teamA": "Virtus Bologna",
-      "teamB": "Real Madrid",
-      "match": "Virtus Bologna vs Real Madrid",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3540/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-      "startTime": "2026-12-22T19:30:00.000Z",
-      "endTime": "2026-12-22T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-22T22:30:00.000Z",
-      "date": "22/12/2026",
-      "time": "19:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "YAHHO SPORTS",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_3c1666420054/streams",
-      "startLocal": "2026-12-23 01:30",
-      "startLocalIso": "2026-12-23T01:30:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "01:30:00",
-      "endLocal": "2026-12-23 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "YAHHO SPORTS",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
-            "kid": "d6b2a631aa11e559d6afff25aceb1a92",
-            "key": "46850a955085e407041827e8fa127f20",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=7d493e4fbf41946b4ae99546d767647e&wsABSTime=1798007939",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/sssss.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",

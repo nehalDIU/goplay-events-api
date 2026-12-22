@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T14:55:29.151Z
+#EXT-X-UPDATED: 2026-12-22T15:00:45.169Z
 
 #EXTINF:-1 tvg-id="evt_1d4b6087f940" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -128,6 +128,10 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?|Cookie=hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
 
+#EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[LIVE] India vs Sri Lanka - SKY SPORT NZ FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SKY SPORT NZ FHD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://testleaf.papacito.cfd/m3u/696473/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjk2NDczIiwiaWF0IjoxNzk3OTUwNjU4LCJleHAiOjE3OTc5Nzk0NTgsImlwIjoiMTU3LjQ4Ljc1LjYxIiwidWlkIjoiMzRmNzk5MGQtMmJjYi00YzMyLTg5Y2ItOTQyYzNhOTJkMTNmIn0.SV9NlJJRQRdQOwtR5LCvPPXjG3FBfPNYu-9fMs4BZWY
+
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[LIVE] India vs Sri Lanka - STAR SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - STAR SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8
@@ -156,7 +160,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel9.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_a282068dea40" tvg-name="[UPCOMING 2026-12-22 21:00] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 21:00] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ
+#EXTINF:-1 tvg-id="evt_a282068dea40" tvg-name="[LIVE] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [LIVE] Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8

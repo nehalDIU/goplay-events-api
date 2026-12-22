@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T14:55:29.151Z",
+  "updatedAt": "2026-12-22T15:00:45.169Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 137,
+  "playlistEntries": 138,
   "counts": {
     "total": 63,
-    "live": 4,
-    "upcoming": 49,
+    "live": 5,
+    "upcoming": 48,
     "ended": 10,
     "unknown": 0
   },
@@ -346,6 +346,7 @@
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
         "FOX CRICKET FHD",
+        "SKY SPORT NZ FHD",
         "STAR SPORTS FHD"
       ],
       "hasStreams": true,
@@ -619,6 +620,24 @@
         },
         {
           "index": 12,
+          "name": "SKY SPORT NZ FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://testleaf.papacito.cfd/m3u/696473/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjk2NDczIiwiaWF0IjoxNzk3OTUwNjU4LCJleHAiOjE3OTc5Nzk0NTgsImlwIjoiMTU3LjQ4Ljc1LjYxIiwidWlkIjoiMzRmNzk5MGQtMmJjYi00YzMyLTg5Y2ItOTQyYzNhOTJkMTNmIn0.SV9NlJJRQRdQOwtR5LCvPPXjG3FBfPNYu-9fMs4BZWY",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 13,
           "name": "STAR SPORTS FHD",
           "type": "direct",
           "resolverType": "direct",
@@ -793,8 +812,8 @@
       "estimatedEndTime": "2026-12-22T17:20:00.000Z",
       "date": "22/12/2026",
       "time": "15:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

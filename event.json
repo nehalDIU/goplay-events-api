@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T11:05:28.853Z",
+  "updatedAt": "2026-12-22T11:15:31.321Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 137,
+  "playlistEntries": 140,
   "counts": {
     "total": 75,
     "live": 1,
@@ -37,12 +37,15 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "WILLOW - AQ",
+        "FANCODE - AQ",
         "SKY CRICKET - AQ",
         "TAPMAD - AQ",
         "WILLOW S2 - AQ",
         "EUROSPORT EN AQ",
         "PTV SPORTS HD",
         "TEN SPORTS HD",
+        "FOX CRICKET - HD",
+        "SandBrix - HD",
         "FOX CRICKET FHD",
         "SD STREAM"
       ],
@@ -79,6 +82,31 @@
         },
         {
           "index": 2,
+          "name": "FANCODE - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "kid": "59410808ba6e9198106152d447b84b3b",
+            "key": "06cdafdbc983147a5e19f6f3fac21e47",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SKY CRICKET - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -98,7 +126,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -118,7 +146,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -141,7 +169,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -159,7 +187,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -177,7 +205,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -195,7 +223,43 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
+          "name": "FOX CRICKET - HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
+          "name": "SandBrix - HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 11,
           "name": "FOX CRICKET FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -214,7 +278,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/247-fox-cricket in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 9,
+          "index": 12,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

@@ -1,12 +1,19 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T11:05:28.853Z
+#EXT-X-UPDATED: 2026-12-22T11:15:31.321Z
 
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - FANCODE - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - SKY CRICKET - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - SKY CRICKET - AQ
 #EXTVLCOPT:http-user-agent=Mozilla
@@ -35,6 +42,14 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - TEN SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - FOX CRICKET - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - FOX CRICKET - HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - SandBrix - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - SandBrix - HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 tvg-id="evt_14b08b35afe3" tvg-name="[LIVE] Sydney Sixers vs Melbourne Renegades - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Melbourne Renegades - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

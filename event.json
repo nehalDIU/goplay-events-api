@@ -1,146 +1,17 @@
 {
-  "updatedAt": "2026-12-22T13:35:23.501Z",
+  "updatedAt": "2026-12-22T13:40:31.649Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 141,
+  "playlistEntries": 136,
   "counts": {
-    "total": 64,
-    "live": 4,
+    "total": 63,
+    "live": 3,
     "upcoming": 50,
     "ended": 10,
     "unknown": 0
   },
-  "total": 54,
+  "total": 53,
   "events": [
-    {
-      "id": "evt_0e285e388725",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Türkiye Kupası",
-      "teamA": "Konyaspor",
-      "teamB": "Ümraniyespor",
-      "match": "Konyaspor vs Ümraniyespor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3085/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/55625/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-      "startTime": "2026-12-22T11:30:00.000Z",
-      "endTime": "2026-12-22T13:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-22T13:50:00.000Z",
-      "date": "22/12/2026",
-      "time": "11:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SPORTDIGITAL FUSSBALL AQ",
-        "HD SERVER",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_0e285e388725/streams",
-      "startLocal": "2026-12-22 17:30",
-      "startLocalIso": "2026-12-22T17:30:00",
-      "startLocalDate": "2026-12-22",
-      "startLocalTime": "17:30:00",
-      "endLocal": "2026-12-22 19:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SPORTDIGITAL FUSSBALL AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797937501-0-0-ed8226dc51baf20f7a6104b962d309b9",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/FTTTAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
     {
       "id": "evt_1d4b6087f940",
       "category": "Cricket",
@@ -596,17 +467,16 @@
           "name": "HOTSTAR EN - [IND]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193",
-            "User-Agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)",
+            "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
           "drm": {
-            "raw": "14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1",
-            "kid": "14d0c8ee09944c32bafea44a987d0000",
-            "key": "74d35f4034b14854bd3ca83dd3aa2fb1",
+            "raw": "e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
+            "kid": "e85897bf6e594d698b7c82646c8e0000",
+            "key": "d2dda31234ae40538843e871cd4dcc2a",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -624,17 +494,16 @@
           "name": "HOTSTAR HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193",
-            "User-Agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)",
+            "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
           "drm": {
-            "raw": "effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc",
-            "kid": "effcadcbcc634296a6cf65e231f10000",
-            "key": "569c794c69ea496e9ad1887f557ea4dc",
+            "raw": "b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774",
+            "kid": "b9f1cb8a1361457bbd8097f8c2590000",
+            "key": "1960274b7ba344cb899eba2e80916774",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -652,17 +521,16 @@
           "name": "HOTSTAR KAN - [IND]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?",
+          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193",
+            "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
             "Referer": "https://www.hotstar.com/",
-            "Origin": "https://www.hotstar.com",
-            "User-Agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)"
+            "Origin": "https://www.hotstar.com"
           },
           "drm": {
-            "raw": "ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e",
-            "kid": "ae315fa52d544372a525f8b947a50000",
-            "key": "8224183f754244c09664e825535aea4e",
+            "raw": "eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065",
+            "kid": "eb2f9710abf44bb1bcf51400ccc00000",
+            "key": "5f29f372823346e78934431f2a924065",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -680,17 +548,16 @@
           "name": "HOTSTAR TAM - [IND]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?",
+          "url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193",
+            "Cookie": "hdntl=exp=1797432817~acl=%2f*~hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
             "Referer": "https://www.hotstar.com/",
-            "Origin": "https://www.hotstar.com",
-            "User-Agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)"
+            "Origin": "https://www.hotstar.com"
           },
           "drm": {
-            "raw": "8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0",
-            "kid": "8cecd7ec1ee04eecb49ddbdc8c420000",
-            "key": "499ea72b59f14337a0acb057cd9dffc0",
+            "raw": "01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf",
+            "kid": "01cc63d414394296bb3e6cfaffee0000",
+            "key": "c1fba587fc8b4218ade5ace1e62e5aaf",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -708,17 +575,16 @@
           "name": "HOTSTAR TEL - [IND]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?",
+          "url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193",
+            "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
             "Referer": "https://www.hotstar.com/",
-            "Origin": "https://www.hotstar.com",
-            "User-Agent": "Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)"
+            "Origin": "https://www.hotstar.com"
           },
           "drm": {
-            "raw": "4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22",
-            "kid": "4de245d511444b37a263c1d86ce70000",
-            "key": "b326780ffb3d4dcf8d30fbc0f3008a22",
+            "raw": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc",
+            "kid": "4634b32328f242e3be51c3e06cde0000",
+            "key": "42e90ab215bf4a438b55851b5e0f50dc",
             "type": "clearkey"
           },
           "resolverUrl": null,

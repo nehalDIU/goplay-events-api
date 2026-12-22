@@ -1,27 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T05:55:28.509Z
-
-#EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[LIVE] Los Angeles Lakers vs Indiana Pacers - NBA PACER AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Lakers vs Indiana Pacers - NBA PACER AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://digitalstream.nba.com/s/q/iq__2yGqkxHdmuTYDQYJmBG8JrN7ybc2/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[LIVE] Los Angeles Lakers vs Indiana Pacers - NBA LAKERS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Lakers vs Indiana Pacers - NBA LAKERS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://digitalstream.nba.com/s/q/iq__i4JB1RhZ61PW9yqNaGz3zkem2iK/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[LIVE] Los Angeles Lakers vs Indiana Pacers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Lakers vs Indiana Pacers - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/L333AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3c4c16b9e905" tvg-name="[LIVE] Los Angeles Lakers vs Indiana Pacers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Lakers vs Indiana Pacers - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-22T06:00:39.717Z
 
 #EXTINF:-1 tvg-id="evt_ba97a074d65e" tvg-name="[LIVE] Vegas Golden Knights vs Carolina Hurricanes - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Vegas Golden Knights vs Carolina Hurricanes - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

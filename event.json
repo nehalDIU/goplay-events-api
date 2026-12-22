@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T20:00:42.172Z",
+  "updatedAt": "2026-12-22T20:15:30.838Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 141,
+  "playlistEntries": 147,
   "counts": {
     "total": 69,
     "live": 13,
@@ -1258,14 +1258,20 @@
       "time": "20:00:00",
       "status": "live",
       "isLive": true,
-      "isHot": false,
-      "priority": -1,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ FHD",
+        "FUBO SPORTS FHD",
         "PREMIER SPORTS - AQ",
+        "DAZN SPORTS FHD",
+        "FUBO SPORTS ALT",
         "D SPORTS - AQ",
         "ITALIA1 SPORTS - AQ",
-        "SPORT1 CZ - AQ"
+        "SPORT1 CZ - AQ",
+        "HD QUALITY",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b7eba2a64ad2/streams",
@@ -1277,6 +1283,56 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f0jsb0i2z1/out/v1/9ddfd10b61a948399182d39752c247e3/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "7aee50ee50cce8a0c14aaf8fc2e30f24:c5a3b315e86e440b5d82c19e49f9dcc2",
+            "kid": "7aee50ee50cce8a0c14aaf8fc2e30f24",
+            "key": "c5a3b315e86e440b5d82c19e49f9dcc2",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FUBO SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+            "key": "3e7d40c4b2ca331fe48bd65acae439d7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PREMIER SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1301,7 +1357,57 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
+          "name": "DAZN SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1syakspfo7/out/v1/f023f28975ae4680a45c49b11888a807/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "e3a08794e048605e7b0a3b39155e14cc:a6c3bc0197b19efb649515ad8a3c1134",
+            "kid": "e3a08794e048605e7b0a3b39155e14cc",
+            "key": "a6c3bc0197b19efb649515ad8a3c1134",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "FUBO SPORTS ALT",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+            "kid": "42f72c025dd53039244adc13b7e31dad",
+            "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
           "name": "D SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1326,7 +1432,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 7,
           "name": "ITALIA1 SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1349,7 +1455,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 8,
           "name": "SPORT1 CZ - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1361,6 +1467,50 @@
             "key": "4b80724d0ef86bcb2c21f7999d67739d",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "HD QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://pullal-ibo.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1798314823-0-0-a0d4fac8ff8397d4722902b27b32e647",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/SKKKK.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

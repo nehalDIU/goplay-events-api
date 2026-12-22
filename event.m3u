@@ -1,33 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-22T13:30:38.557Z
-
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
-
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
-
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel20.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_a2c2258f6233" tvg-name="[LIVE] Bengaluru FC vs Punjab FC - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [LIVE] Bengaluru FC vs Punjab FC - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/FTTTAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-22T13:35:23.501Z
 
 #EXTINF:-1 tvg-id="evt_0e285e388725" tvg-name="[LIVE] Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [LIVE] Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -130,6 +103,11 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
+#EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[LIVE] India vs Sri Lanka - TAPMAD S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - TAPMAD S2 - AQ
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8|Referer=https://tapmad.com/
+
 #EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[LIVE] India vs Sri Lanka - HOTSTAR EN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - HOTSTAR EN - [IND]
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
@@ -189,12 +167,6 @@ https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1798030383~acl=%2f*~id=13fcfc2a14a1f287267ca5a79c7325c5~data=hdntl~hmac=e5f8baa48a8af227ee5c99d422205b20a1fd63d9a9459a0248b22dc8423d6e84&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
-#EXTINF:-1 tvg-id="evt_e0a8af377856" tvg-name="[LIVE] India vs Sri Lanka - WILLOW HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - WILLOW HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd?
 
 #EXTINF:-1 tvg-id="evt_0ae403b33de9" tvg-name="[UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-22 20:00] FC Goa vs Mohun Bagan Super Giant - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

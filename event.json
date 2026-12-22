@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:35:34.791Z",
+  "updatedAt": "2026-12-22T23:40:41.338Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 117,
@@ -275,10 +275,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://edge.candyshop.st/live3/tv401910169/index.m3u8?st=gQlCWoMbGVW_d5VuZf2OiQ&e=1797993006",
+          "url": "http://193.47.62.44/hls/BDDD.m3u8",
           "headers": {
-            "Referer": "https://xstream.st/livetv.php?stream=tv401910169",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=V2FzaGluZ3RvbiUyMFdpemFyZHMlMjB2cyUyMFRvcm9udG8lMjBSYXB0b3Jz",
@@ -395,10 +396,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://edge.candyshop.st/live3/tv401892985/index.m3u8?st=q6b9CjGwHwOhigdqzPjSLg&e=1797993009",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e252f0ce-2221-4098-a1ef-5330f76b5eb9/master.m3u8",
           "headers": {
-            "Referer": "https://xstream.st/livetv.php?stream=tv401892985",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMFJhbmdlcnMlMjB2cyUyME5ldyUyMEplcnNleSUyMERldmlscw==",
@@ -523,10 +525,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://bgvnzw5k.fubo18.com/espn3/mono.m3u8?token=f9fd90d61ef093f462177dadd5ca84d56e1d333e-11-1797999313-1797981313",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4a42cee6-ea7a-4234-b781-74d11b090ff4/master.m3u8",
           "headers": {
-            "Referer": "https://la18tv.su/vivo/canales.php?stream=espn3",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBUb3JvbnRvJTIwTWFwbGUlMjBMZWFmcw==",
@@ -600,10 +603,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://edge3.candyshop.st/live3/tv401892984/index.m3u8?st=43nwUs59mWLbhE2EOah8-w&e=1797993008",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f5fddf34-b1ae-4f94-981e-4f46a0bc9762/master.m3u8",
           "headers": {
-            "Referer": "https://xstream.st/livetv.php?stream=tv401892984",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMElzbGFuZGVycyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z",
@@ -678,10 +682,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://edge.candyshop.st/live3/tv401892986/index.m3u8?st=pNNI-MQYaRaX0PMyEFovSA&e=1797993009",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9db51a65-3237-4cbd-87f9-f68551c6a444/master.m3u8",
           "headers": {
-            "Referer": "https://xstream.st/livetv.php?stream=tv401892986",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGl0dHNidXJnaCUyMFBlbmd1aW5zJTIwdnMlMjBCdWZmYWxvJTIwU2FicmVz",
@@ -757,10 +762,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://edge2.candyshop.st/live3/tv401892983/index.m3u8?st=qRvadZQcuWPKbO5JMYWgmw&e=1797993008",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/59807f72-be94-497a-8213-225b50b62129/master.m3u8",
           "headers": {
-            "Referer": "https://xstream.st/livetv.php?stream=tv401892983",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VGFtcGElMjBCYXklMjBMaWdodG5pbmclMjB2cyUyMFN0LiUyMExvdWlzJTIwQmx1ZXM=",
@@ -885,10 +891,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://am91cm5leq.fubo18.com/disney1/mono.m3u8?token=24f386e7f014e7eba3ce86fc496e5a4ab076e3d5-d-1797999308-1797981308",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cb148863-d965-430a-b6a3-9c24d42d736b/master.m3u8",
           "headers": {
-            "Referer": "https://la18tv.su/vivo/canales.php?stream=disney1",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwTW9udHIlQzMlQTlhbCUyMENhbmFkaWVucw==",
@@ -987,10 +994,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=3e283e941f8294d0ed3f75f6516dc850a7f70793-48-1798012820-1797958820",
+          "url": "http://193.47.62.55/hls/BDDDA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=T2tsYWhvbWElMjBDaXR5JTIwVGh1bmRlciUyMHZzJTIwRGV0cm9pdCUyMFBpc3RvbnM=",
@@ -1085,8 +1093,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/36d44fb2-b05f-434f-abc8-da71a46d8d9f/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWlubmVzb3RhJTIwV2lsZCUyMHZzJTIwTG9zJTIwQW5nZWxlcyUyMEtpbmdz",
           "resolverKey": null,
@@ -1184,8 +1196,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9ba96ff7-179a-4876-aab4-d70bb5873b6d/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmFzaHZpbGxlJTIwUHJlZGF0b3JzJTIwdnMlMjBXaW5uaXBlZyUyMEpldHM=",
           "resolverKey": null,
@@ -1258,8 +1274,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/4a289ba1-7d4d-4a4c-87c5-438264587233/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RGFsbGFzJTIwU3RhcnMlMjB2cyUyMENhbGdhcnklMjBGbGFtZXM=",
           "resolverKey": null,
@@ -1502,8 +1522,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/sssssa.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=V2FzaGluZ3RvbiUyMEh1c2tpZXMlMjB2cyUyMEFyaXpvbmElMjBTdGF0ZSUyMFN1biUyMERldmlscw==",
           "resolverKey": null,
@@ -1581,10 +1605,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=fa46c1fbea488ffd3d076af30e8ddaabb193d363-80-1798012821-1797958821",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e4a03060-ecb3-4eb7-b292-a6a83ee415df/master.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=espn3",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QW5haGVpbSUyMER1Y2tzJTIwdnMlMjBWZWdhcyUyMEdvbGRlbiUyMEtuaWdodHM=",
@@ -1658,8 +1683,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a54083d3-0d4a-4392-8d4c-b3e48396bfa9/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U2VhdHRsZSUyMEtyYWtlbiUyMHZzJTIwU2FuJTIwSm9zZSUyMFNoYXJrcw==",
           "resolverKey": null,
@@ -1784,10 +1813,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=3aa8ac7e33f07f8e144e30c55b62e77452da5cdf-5e-1798012821-1797958821",
+          "url": "http://193.47.62.55/hls/BDDDA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=R29sZGVuJTIwU3RhdGUlMjBXYXJyaW9ycyUyMHZzJTIwRGFsbGFzJTIwTWF2ZXJpY2tz",

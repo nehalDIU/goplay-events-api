@@ -1,181 +1,17 @@
 {
-  "updatedAt": "2026-12-23T22:00:47.638Z",
+  "updatedAt": "2026-12-23T22:30:49.708Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 172,
+  "playlistEntries": 168,
   "counts": {
     "total": 94,
-    "live": 2,
-    "upcoming": 79,
-    "ended": 13,
+    "live": 1,
+    "upcoming": 78,
+    "ended": 15,
     "unknown": 0
   },
-  "total": 81,
+  "total": 79,
   "events": [
-    {
-      "id": "evt_2f93949b6ac8",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "Jacksonville State Gamecocks",
-      "teamB": "Louisiana Ragin Cajuns",
-      "match": "Jacksonville State Gamecocks vs Louisiana Ragin Cajuns",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/305180/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4364/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-23T19:00:00.000Z",
-      "endTime": "2026-12-23T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-23T22:30:00.000Z",
-      "date": "23/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS FHD",
-        "SERVER 1 HD",
-        "LOW QUALITY"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_2f93949b6ac8/streams",
-      "startLocal": "2026-12-24 01:00",
-      "startLocalIso": "2026-12-24T01:00:00",
-      "startLocalDate": "2026-12-24",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-24 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-            "kid": "d3250252765347a0c2603c6cb4869f8c",
-            "key": "0c19319460da7e9ed816db46ce839b37",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SERVER 1 HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/LFFF.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_eac75cd1ae5d",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "Euroleague",
-      "teamA": "EA7 Emporio Armani Milano",
-      "teamB": "Paris Basketball",
-      "match": "EA7 Emporio Armani Milano vs Paris Basketball",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3580/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/295374/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-      "startTime": "2026-12-23T19:30:00.000Z",
-      "endTime": "2026-12-23T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-23T22:30:00.000Z",
-      "date": "23/12/2026",
-      "time": "19:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "YAHOO SPORTS FHD"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_eac75cd1ae5d/streams",
-      "startLocal": "2026-12-24 01:30",
-      "startLocalIso": "2026-12-24T01:30:00",
-      "startLocalDate": "2026-12-24",
-      "startLocalTime": "01:30:00",
-      "endLocal": "2026-12-24 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "YAHOO SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
-            "kid": "d6b2a631aa11e559d6afff25aceb1a92",
-            "key": "46850a955085e407041827e8fa127f20",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_e3f49a4021b3",
       "category": "American football",
@@ -194,8 +30,8 @@
       "estimatedEndTime": "2026-12-24T02:00:00.000Z",
       "date": "23/12/2026",
       "time": "22:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,

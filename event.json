@@ -1,99 +1,17 @@
 {
-  "updatedAt": "2026-12-23T12:20:36.125Z",
+  "updatedAt": "2026-12-23T12:25:30.374Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 149,
+  "playlistEntries": 146,
   "counts": {
-    "total": 99,
-    "live": 4,
+    "total": 95,
+    "live": 3,
     "upcoming": 80,
-    "ended": 15,
+    "ended": 12,
     "unknown": 0
   },
-  "total": 84,
+  "total": 83,
   "events": [
-    {
-      "id": "evt_8cba6b09dd80",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "East Asia Super League",
-      "teamA": "Nagasaki Velca",
-      "teamB": "Fubon Braves",
-      "match": "Nagasaki Velca vs Fubon Braves",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/405014/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/266680/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-      "startTime": "2026-12-23T10:10:00.000Z",
-      "endTime": "2026-12-23T13:10:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-23T13:10:00.000Z",
-      "date": "23/12/2026",
-      "time": "10:10:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "BEIN SPORTS AQ",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8cba6b09dd80/streams",
-      "startLocal": "2026-12-23 16:10",
-      "startLocalIso": "2026-12-23T16:10:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "16:10:00",
-      "endLocal": "2026-12-23 19:10",
-      "streams": [
-        {
-          "index": 1,
-          "name": "BEIN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
-            "kid": "335dad778109954503dcbb21dc92015f",
-            "key": "24bfd75d436cbf73168a2a2dccd40281",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=96768bcc462b1914a62fead24c7478b1&wsABSTime=1798056477",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
     {
       "id": "evt_c93e4e089f18",
       "category": "Basketball",
@@ -4509,26 +4427,8 @@
       "startLocalDate": "2026-12-27",
       "startLocalTime": "09:20:00",
       "endLocal": "2026-12-28 09:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=T3RhZ28lMjBWb2x0cyUyMHZzJTIwQ2FudGVyYnVyeQ==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
+      "streams": [],
+      "streamsError": "INTERNAL_ERROR - Unexpected server error"
     },
     {
       "id": "evt_d12668376e23",

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T12:30:55.636Z",
+  "updatedAt": "2026-12-23T12:35:27.332Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 147,
+  "playlistEntries": 148,
   "counts": {
     "total": 95,
     "live": 4,
@@ -214,7 +214,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "T SPORTS HD",
-        "T SPORTS FHD"
+        "T SPORTS FHD",
+        "FANCODE [IND]"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9f6b54576a99/streams",
@@ -249,6 +250,27 @@
           "resolverType": "direct",
           "url": "http://103.209.196.22:84/feed1001/index.m3u8",
           "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

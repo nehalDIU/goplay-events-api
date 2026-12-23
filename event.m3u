@@ -1,24 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T18:20:33.972Z
-
-#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-
-#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.209.196.22:84/feed1001/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - FANCODE [IND]" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXT-X-UPDATED: 2026-12-23T18:30:41.472Z
 
 #EXTINF:-1 tvg-id="evt_b75507c8f0e2" tvg-name="[LIVE] BC Dubai vs Panathinaikos BC - PRIME VIDEO - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] BC Dubai vs Panathinaikos BC - PRIME VIDEO - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -199,6 +181,24 @@ https://khala.futvivosk.com/global/nba14/index.m3u8?token=80d6c6cf9643e06bef7352
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba15
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba15/index.m3u8?token=bae9d73d0bfd34e29a90892bc20c517640cfedbe-04-1798079428-1798025428|Referer=https://stream04.xyz/libre/live1.php?stream=nba15&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_2c48079aa91b" tvg-name="[UPCOMING 2026-12-24 11:00] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 11:00] D3 Trophy T20 - T SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_2c48079aa91b" tvg-name="[UPCOMING 2026-12-24 11:00] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 11:00] D3 Trophy T20 - T SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+#EXTINF:-1 tvg-id="evt_2c48079aa91b" tvg-name="[UPCOMING 2026-12-24 11:00] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 11:00] D3 Trophy T20 - T SPORTS FHD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_2c48079aa91b" tvg-name="[UPCOMING 2026-12-24 11:00] D3 Trophy T20 - FANCODE [IND]" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 11:00] D3 Trophy T20 - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[UPCOMING 2026-12-24 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 19:30] India vs Sri Lanka - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T08:15:28.583Z",
+  "updatedAt": "2026-12-23T08:45:33.560Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 145,
+  "playlistEntries": 147,
   "counts": {
     "total": 96,
     "live": 1,
@@ -36,6 +36,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "WILLOW - AQ",
         "FANCODE - AQ",
         "SKY CRICKET - AQ",
         "WILLOW S2 - AQ",
@@ -45,7 +46,8 @@
         "TEN SPORTS HD",
         "SandBrix - HD",
         "FOX CRICKET FHD",
-        "SD STREAM"
+        "SD STREAM",
+        "FANCODE [IND]"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_940e8c76eb3c/streams",
@@ -57,6 +59,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e",
+            "kid": "97b3570819c0fd915d77c7cb556d7643",
+            "key": "52e960bc4f4b4fcd441aee1d08b9d57e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "FANCODE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -81,7 +106,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SKY CRICKET - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -101,16 +126,16 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ymh6wh6kzn/out/v1/266382c28bdd467f9f7c03b2402c0ebc/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb",
-            "kid": "0a1b5aebb086d5765b8b970dde0b154d",
-            "key": "41942588e7a50f0bc20c4da6957edddb",
+            "raw": "97b3570819c0fd915d77c7cb556d7643:52e960bc4f4b4fcd441aee1d08b9d57e",
+            "kid": "97b3570819c0fd915d77c7cb556d7643",
+            "key": "52e960bc4f4b4fcd441aee1d08b9d57e",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -124,7 +149,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -142,7 +167,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -160,7 +185,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -178,7 +203,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -196,7 +221,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "SandBrix - HD",
           "type": "direct",
           "resolverType": "direct",
@@ -214,7 +239,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "FOX CRICKET FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -233,7 +258,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/247-fox-cricket in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -242,6 +267,27 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 12,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251276_english_hls_b7bb1a075c56134_7ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
           },
           "drm": null,
           "resolverUrl": null,

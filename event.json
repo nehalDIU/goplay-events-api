@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T13:25:26.582Z",
+  "updatedAt": "2026-12-23T13:30:39.830Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 155,
   "counts": {
     "total": 98,
     "live": 7,
@@ -552,9 +552,11 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS FHD",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
         "SKY SPORTS DARTS FHD",
+        "PLAYZTV Live [FHD]",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -567,6 +569,31 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/out/v1/1af5d9096c754fa389489aa2d3e21efa/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "239e8d7248d79eaecb78af5ce7b563a5:f93f2058ba7ed8a76cbdf07e57fadc59",
+            "kid": "239e8d7248d79eaecb78af5ce7b563a5",
+            "key": "f93f2058ba7ed8a76cbdf07e57fadc59",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -589,7 +616,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -612,7 +639,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SKY SPORTS DARTS FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -631,11 +658,31 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
+          "name": "PLAYZTV Live [FHD]",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/sky-sports-darts-33944",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "tag": "----no---",
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 6,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/ycccaaa.m3u8",
+          "url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -650,7 +697,8 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

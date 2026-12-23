@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T16:30:40.573Z",
+  "updatedAt": "2026-12-23T16:35:28.369Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 152,
+  "playlistEntries": 153,
   "counts": {
     "total": 93,
     "live": 4,
@@ -230,6 +230,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PRIME VIDEO - AQ",
         "HD SERVER",
         "SD STREAM"
       ],
@@ -243,6 +244,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "PRIME VIDEO - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
+            "kid": "d6b2a631aa11e559d6afff25aceb1a92",
+            "key": "46850a955085e407041827e8fa127f20",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -263,7 +287,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

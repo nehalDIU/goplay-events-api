@@ -1,76 +1,17 @@
 {
-  "updatedAt": "2026-12-23T14:05:29.505Z",
+  "updatedAt": "2026-12-23T14:10:33.530Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 155,
+  "playlistEntries": 154,
   "counts": {
     "total": 98,
-    "live": 7,
+    "live": 6,
     "upcoming": 79,
-    "ended": 12,
+    "ended": 13,
     "unknown": 0
   },
-  "total": 86,
+  "total": 85,
   "events": [
-    {
-      "id": "evt_c93e4e089f18",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "East Asia Super League",
-      "teamA": "Khasin Khuleguud",
-      "teamB": "Alvark Tokyo",
-      "match": "Khasin Khuleguud vs Alvark Tokyo",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
-      "startTime": "2026-12-23T11:10:00.000Z",
-      "endTime": "2026-12-23T14:10:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-23T14:10:00.000Z",
-      "date": "23/12/2026",
-      "time": "11:10:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "BEIN SPORTS AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c93e4e089f18/streams",
-      "startLocal": "2026-12-23 17:10",
-      "startLocalIso": "2026-12-23T17:10:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "17:10:00",
-      "endLocal": "2026-12-23 20:10",
-      "streams": [
-        {
-          "index": 1,
-          "name": "BEIN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-            "kid": "0b42be2664d7e811d04f3e504e0924c5",
-            "key": "ae24090123b8c72ac5404dc152847cb8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_dde4fe18b541",
       "category": "Football",

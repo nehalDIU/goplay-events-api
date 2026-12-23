@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T07:20:40.220Z
+#EXT-X-UPDATED: 2026-12-23T07:25:26.635Z
 
 #EXTINF:-1 tvg-id="evt_8302d2ff2e8f" tvg-name="[LIVE] Azad Jammu & Kashmir Region vs Lahore Eagles - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/41201/image/dark" group-title="Live Events - Cricket", [LIVE] Azad Jammu & Kashmir Region vs Lahore Eagles - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -528,6 +528,14 @@ http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.license_key=5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_c8c21d1f655d" tvg-name="[UPCOMING 2027-01-08 17:00] Team Balkh vs Nangarhar Cosmic - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-08 17:00] Team Balkh vs Nangarhar Cosmic - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_0637eb3f0d59" tvg-name="[UPCOMING 2027-01-16 20:00] Delhi Capitals vs Royal Challengers Bengaluru - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-16 20:00] Delhi Capitals vs Royal Challengers Bengaluru - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_5aeae99cdbcb" tvg-name="[UPCOMING 2027-01-16 23:00] Smaili vs Afakir - GLORY" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Live Events - Boxing", [UPCOMING 2027-01-16 23:00] Smaili vs Afakir - GLORY
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -548,6 +556,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/y3mtc7phj2/out/v1
 http://193.47.62.44/hls/JXXX.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_939e5e06d1f4" tvg-name="[UPCOMING 2027-01-17 06:00] Yair Rodriguez vs Steve Garcia - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2027-01-17 06:00] Yair Rodriguez vs Steve Garcia - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_b5561b4422fe" tvg-name="[UPCOMING 2027-01-17 19:30] Sunrisers Eastern Cape vs Pretoria Capitals - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-17 19:30] Sunrisers Eastern Cape vs Pretoria Capitals - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T14:20:31.316Z
+#EXT-X-UPDATED: 2026-12-23T14:40:31.051Z
 
 #EXTINF:-1 tvg-id="evt_12869c2ef051" tvg-name="[LIVE] Hong Kong Eastern Long Lions vs Ryukyu Golden Kings - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Hong Kong Eastern Long Lions vs Ryukyu Golden Kings - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -111,6 +111,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[UPCOMING 2026-12-23 22:00] Al-Ahli vs Al-Nassr - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 22:00] Al-Ahli vs Al-Nassr - SETANTA SPORTS RU AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8
 
 #EXTINF:-1 tvg-id="evt_983611d68b8f" tvg-name="[UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

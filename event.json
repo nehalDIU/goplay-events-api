@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T14:20:31.316Z",
+  "updatedAt": "2026-12-23T14:40:31.051Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 153,
+  "playlistEntries": 154,
   "counts": {
     "total": 98,
     "live": 5,
@@ -715,7 +715,8 @@
         "FOX SPORTS FHD",
         "FOX DEPORTES",
         "SportDigital Fussball",
-        "FANCODE - AQ"
+        "FANCODE - AQ",
+        "SETANTA SPORTS RU AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_411cb0cc1101/streams",
@@ -819,6 +820,24 @@
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "SETANTA SPORTS RU AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta2.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": true,
+            "hasVpnDetection": true,
             "customUa": false
           },
           "playable": true

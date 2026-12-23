@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T10:25:26.909Z",
+  "updatedAt": "2026-12-23T10:50:34.032Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 155,
+  "playlistEntries": 159,
   "counts": {
-    "total": 96,
-    "live": 3,
-    "upcoming": 81,
+    "total": 99,
+    "live": 4,
+    "upcoming": 83,
     "ended": 12,
     "unknown": 0
   },
-  "total": 84,
+  "total": 87,
   "events": [
     {
       "id": "evt_940e8c76eb3c",
@@ -462,6 +462,147 @@
       ]
     },
     {
+      "id": "evt_8cba6b09dd80",
+      "category": "Basketball",
+      "categoryLogo": "https://cat-logo.pages.dev/net.png",
+      "eventName": "East Asia Super League",
+      "teamA": "Nagasaki Velca",
+      "teamB": "Fubon Braves",
+      "match": "Nagasaki Velca vs Fubon Braves",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/405014/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/266680/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+      "startTime": "2026-12-23T10:10:00.000Z",
+      "endTime": "2026-12-23T13:10:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-23T13:10:00.000Z",
+      "date": "23/12/2026",
+      "time": "10:10:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "BEIN SPORTS AQ",
+        "HD SERVER"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8cba6b09dd80/streams",
+      "startLocal": "2026-12-23 16:10",
+      "startLocalIso": "2026-12-23T16:10:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "16:10:00",
+      "endLocal": "2026-12-23 19:10",
+      "streams": [
+        {
+          "index": 1,
+          "name": "BEIN SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+            "kid": "335dad778109954503dcbb21dc92015f",
+            "key": "24bfd75d436cbf73168a2a2dccd40281",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=96768bcc462b1914a62fead24c7478b1&wsABSTime=1798056477",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
+        }
+      ]
+    },
+    {
+      "id": "evt_c93e4e089f18",
+      "category": "Basketball",
+      "categoryLogo": "https://cat-logo.pages.dev/net.png",
+      "eventName": "East Asia Super League",
+      "teamA": "Khasin Khuleguud",
+      "teamB": "Alvark Tokyo",
+      "match": "Khasin Khuleguud vs Alvark Tokyo",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/1077216/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/123560/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+      "startTime": "2026-12-23T11:10:00.000Z",
+      "endTime": "2026-12-23T14:10:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-23T14:10:00.000Z",
+      "date": "23/12/2026",
+      "time": "11:10:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "BEIN SPORTS AQ"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c93e4e089f18/streams",
+      "startLocal": "2026-12-23 17:10",
+      "startLocalIso": "2026-12-23T17:10:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "17:10:00",
+      "endLocal": "2026-12-23 20:10",
+      "streams": [
+        {
+          "index": 1,
+          "name": "BEIN SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+            "kid": "0b42be2664d7e811d04f3e504e0924c5",
+            "key": "ae24090123b8c72ac5404dc152847cb8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
       "id": "evt_dde4fe18b541",
       "category": "Football",
       "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
@@ -509,6 +650,58 @@
             "type": "clearkey"
           },
           "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_12869c2ef051",
+      "category": "Basketball",
+      "categoryLogo": "https://cat-logo.pages.dev/net.png",
+      "eventName": "East Asia Super League",
+      "teamA": "Hong Kong Eastern Long Lions",
+      "teamB": "Ryukyu Golden Kings",
+      "match": "Hong Kong Eastern Long Lions vs Ryukyu Golden Kings",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/124608/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+      "startTime": "2026-12-23T12:10:00.000Z",
+      "endTime": "2026-12-23T15:10:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-23T15:10:00.000Z",
+      "date": "23/12/2026",
+      "time": "12:10:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_12869c2ef051/streams",
+      "startLocal": "2026-12-23 18:10",
+      "startLocalIso": "2026-12-23T18:10:00",
+      "startLocalDate": "2026-12-23",
+      "startLocalTime": "18:10:00",
+      "endLocal": "2026-12-23 21:10",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SG9uZyUyMEtvbmclMjBFYXN0ZXJuJTIwTG9uZyUyMExpb25zJTIwdnMlMjBSeXVreXUlMjBHb2xkZW4lMjBLaW5ncw==",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

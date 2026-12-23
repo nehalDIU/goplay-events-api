@@ -1,14 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T07:35:25.779Z
-
-#EXTINF:-1 tvg-id="evt_8302d2ff2e8f" tvg-name="[LIVE] Azad Jammu & Kashmir Region vs Lahore Eagles - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/41201/image/dark" group-title="Live Events - Cricket", [LIVE] Azad Jammu & Kashmir Region vs Lahore Eagles - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_9fc6a9090984" tvg-name="[LIVE] Thailand vs Uzbekistan - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] Thailand vs Uzbekistan - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+#EXT-X-UPDATED: 2026-12-23T07:40:41.963Z
 
 #EXTINF:-1 tvg-id="evt_940e8c76eb3c" tvg-name="[UPCOMING 2026-12-23 14:15] Adelaide Strikers vs Sydney Thunder - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-23 14:15] Adelaide Strikers vs Sydney Thunder - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -527,6 +519,10 @@ http://193.47.62.41/hls/LMLMLM.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5df5adf50da0ba3a3b74a3897b7fef5b:56932386794d03e1ba97a188b7efb796
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1/4d165f326fa043c4a001ba1bf7ad013a/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_cac362104e5c" tvg-name="[UPCOMING 2027-01-07 21:30] Akcel United Kabul vs Kandahar Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-07 21:30] Akcel United Kabul vs Kandahar Warriors - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_8943b361e11d" tvg-name="[UPCOMING 2027-01-14 20:00] Royal Challengers Bengaluru vs Mumbai Indians - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-14 20:00] Royal Challengers Bengaluru vs Mumbai Indians - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

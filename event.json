@@ -1,76 +1,17 @@
 {
-  "updatedAt": "2026-12-23T14:10:33.530Z",
+  "updatedAt": "2026-12-23T14:20:31.316Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 153,
   "counts": {
     "total": 98,
-    "live": 6,
+    "live": 5,
     "upcoming": 79,
-    "ended": 13,
+    "ended": 14,
     "unknown": 0
   },
-  "total": 85,
+  "total": 84,
   "events": [
-    {
-      "id": "evt_dde4fe18b541",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Türkiye Kupası",
-      "teamA": "Sivasspor",
-      "teamB": "Samsunspor",
-      "match": "Sivasspor vs Samsunspor",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3076/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3053/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-      "startTime": "2026-12-23T12:00:00.000Z",
-      "endTime": "2026-12-23T14:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-23T14:20:00.000Z",
-      "date": "23/12/2026",
-      "time": "12:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SPORTDIGITAL FUSSBALL AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_dde4fe18b541/streams",
-      "startLocal": "2026-12-23 18:00",
-      "startLocalIso": "2026-12-23T18:00:00",
-      "startLocalDate": "2026-12-23",
-      "startLocalTime": "18:00:00",
-      "endLocal": "2026-12-23 20:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SPORTDIGITAL FUSSBALL AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_12869c2ef051",
       "category": "Basketball",

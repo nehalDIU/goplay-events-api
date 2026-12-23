@@ -1,29 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T01:10:27.414Z
-
-#EXTINF:-1 tvg-id="evt_e7711641acab" tvg-name="[LIVE] Georgia Southern Eagles vs Toledo Rockets - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Georgia Southern Eagles vs Toledo Rockets - TSN SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_e7711641acab" tvg-name="[LIVE] Georgia Southern Eagles vs Toledo Rockets - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Georgia Southern Eagles vs Toledo Rockets - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63271/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_e7711641acab" tvg-name="[LIVE] Georgia Southern Eagles vs Toledo Rockets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Georgia Southern Eagles vs Toledo Rockets - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_e7711641acab" tvg-name="[LIVE] Georgia Southern Eagles vs Toledo Rockets - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Georgia Southern Eagles vs Toledo Rockets - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/sssssa.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXT-X-UPDATED: 2026-12-23T01:30:35.231Z
 
 #EXTINF:-1 tvg-id="evt_a8079a4de305" tvg-name="[LIVE] New Zealand Women vs Bangladesh Women - SONYLIV PPV - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] New Zealand Women vs Bangladesh Women - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -192,7 +169,7 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://admin2.formaturamaxi.com.br/wwe.m3u8|Referer=https://roxiestreams.info/|origin=https://roxiestreams.info|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36|Sec-CH-UA="Chromium";v="143", "Not?A_Brand";v="8"|Sec-CH-UA-Mobile=?0|Sec-CH-UA-Platform="Android"|Sec-Fetch-Dest=empty|Sec-Fetch-Mode=cors|Sec-Fetch-Site=cross-site
 
-#EXTINF:-1 tvg-id="evt_dd29513dce16" tvg-name="[UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-23 07:30] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_dd29513dce16" tvg-name="[LIVE] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Washington Huskies vs Arizona State Sun Devils - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

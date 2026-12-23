@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T10:50:34.032Z",
+  "updatedAt": "2026-12-23T11:05:28.514Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 159,
+  "playlistEntries": 160,
   "counts": {
     "total": 99,
     "live": 4,
@@ -737,7 +737,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "PlayZ TV LIVE"
+        "T SPORTS HD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9f6b54576a99/streams",
@@ -749,10 +749,28 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV LIVE",
+          "name": "T SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "T SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
           "headers": {},
           "drm": null,
           "resolverUrl": null,

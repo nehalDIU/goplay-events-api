@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T19:00:42.791Z",
+  "updatedAt": "2026-12-23T19:10:33.633Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 140,
+  "playlistEntries": 144,
   "counts": {
     "total": 92,
     "live": 3,
@@ -37,6 +37,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "SPORTDIGITAL FUSSBALL AQ",
+        "PlayZ TV Live",
         "HD SERVER",
         "SD STREAM"
       ],
@@ -73,6 +74,26 @@
         },
         {
           "index": 2,
+          "name": "PlayZ TV Live",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.vivo155.com/live/sd-1-4676849.m3u8?txSecret=80c2a12dd092323cee023c39d40433f8&txTime=6B2C1339",
+          "headers": {
+            "Referer": "https://player.on7z.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -93,7 +114,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -138,8 +159,11 @@
       "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live",
+        "LOW QUALITY"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_eb27f0f58c3f/streams",
       "startLocal": "2026-12-24 01:00",
@@ -151,12 +175,36 @@
         {
           "index": 1,
           "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.vivo155.com/live/sd-2-3926786.m3u8?txSecret=be588e134d0d3099e915430ccb02d6fe&txTime=6B2C2C83",
+          "headers": {
+            "Referer": "https://player.on7z.com/"
+          },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=S0slMjBDcnZlbmElMjBadmV6ZGElMjBNZXJpZGlhbmJldCUyMHZzJTIwS29zbmVyJTIwQmFza29uaWE=",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/LFFFA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -190,8 +238,12 @@
       "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS FHD",
+        "SERVER 1 HD",
+        "LOW QUALITY"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_2f93949b6ac8/streams",
       "startLocal": "2026-12-24 01:00",
@@ -202,13 +254,62 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "name": "TSN SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+            "kid": "d3250252765347a0c2603c6cb4869f8c",
+            "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SmFja3NvbnZpbGxlJTIwU3RhdGUlMjBHYW1lY29ja3MlMjB2cyUyMExvdWlzaWFuYSUyMFJhZ2luJTIwQ2FqdW5z",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/LFFF.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -242,8 +343,10 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "YAHOO SPORTS FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_eac75cd1ae5d/streams",
       "startLocal": "2026-12-24 01:30",
@@ -254,13 +357,18 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "YAHOO SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RUE3JTIwRW1wb3JpbyUyMEFybWFuaSUyME1pbGFubyUyMHZzJTIwUGFyaXMlMjBCYXNrZXRiYWxs",
+          "drm": {
+            "raw": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
+            "kid": "d6b2a631aa11e559d6afff25aceb1a92",
+            "key": "46850a955085e407041827e8fa127f20",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

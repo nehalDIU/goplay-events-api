@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T21:20:30.672Z
+#EXT-X-UPDATED: 2026-12-23T21:30:35.887Z
 
 #EXTINF:-1 tvg-id="evt_eb27f0f58c3f" tvg-name="[LIVE] KK Crvena Zvezda Meridianbet vs Kosner Baskonia - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] KK Crvena Zvezda Meridianbet vs Kosner Baskonia - PlayZ TV Live
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -612,10 +612,6 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_7e842499b30a" tvg-name="[UPCOMING 2026-12-27 05:30] Auckland Hearts vs Northern Brave Women - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 05:30] Auckland Hearts vs Northern Brave Women - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_6d549b125d9b" tvg-name="[UPCOMING 2026-12-27 05:30] Otago Sparks vs Canterbury Magicians - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 05:30] Otago Sparks vs Canterbury Magicians - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

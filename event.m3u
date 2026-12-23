@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T12:25:30.374Z
+#EXT-X-UPDATED: 2026-12-23T12:30:55.636Z
 
 #EXTINF:-1 tvg-id="evt_c93e4e089f18" tvg-name="[LIVE] Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -20,11 +20,11 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[UPCOMING 2026-12-23 18:30] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-23 18:30] D3 Trophy T20 - T SPORTS HD
+#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[UPCOMING 2026-12-23 18:30] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-23 18:30] D3 Trophy T20 - T SPORTS FHD
+#EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://103.209.196.22:84/feed1001/index.m3u8
 
@@ -518,6 +518,10 @@ http://193.47.62.59/hls/JBBBAa.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_b7bb50ce6767" tvg-name="[UPCOMING 2026-12-27 09:15] Auckland Aces vs Northern Districts - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 09:15] Auckland Aces vs Northern Districts - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_3a76ddee4d04" tvg-name="[UPCOMING 2026-12-27 09:20] Otago Volts vs Canterbury - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 09:20] Otago Volts vs Canterbury - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

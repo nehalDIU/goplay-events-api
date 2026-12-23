@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T09:40:30.853Z
+#EXT-X-UPDATED: 2026-12-23T09:55:27.098Z
 
 #EXTINF:-1 tvg-id="evt_940e8c76eb3c" tvg-name="[LIVE] Adelaide Strikers vs Sydney Thunder - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Sydney Thunder - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -72,12 +72,11 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/FFFFA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3a56105dce0f" tvg-name="[UPCOMING 2026-12-23 16:00] Bandırmaspor vs Gençlerbirliği - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 16:00] Bandırmaspor vs Gençlerbirliği - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.55/hls/JRRRAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="evt_3a56105dce0f" tvg-name="[UPCOMING 2026-12-23 16:00] Bandırmaspor vs Gençlerbirliği - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 16:00] Bandırmaspor vs Gençlerbirliği - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_dde4fe18b541" tvg-name="[UPCOMING 2026-12-23 18:00] Sivasspor vs Samsunspor - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 18:00] Sivasspor vs Samsunspor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

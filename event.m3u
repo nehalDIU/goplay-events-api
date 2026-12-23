@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T14:40:31.051Z
+#EXT-X-UPDATED: 2026-12-23T14:45:33.620Z
 
 #EXTINF:-1 tvg-id="evt_12869c2ef051" tvg-name="[LIVE] Hong Kong Eastern Long Lions vs Ryukyu Golden Kings - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Hong Kong Eastern Long Lions vs Ryukyu Golden Kings - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -78,8 +78,11 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 http://193.47.62.41/hls/EEEEAAAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_dc68d2a63313" tvg-name="[UPCOMING 2026-12-23 21:35] Ajman vs Al Wasl - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 21:35] Ajman vs Al Wasl - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.55/hls/CCCCAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_b75507c8f0e2" tvg-name="[UPCOMING 2026-12-23 22:00] BC Dubai vs Panathinaikos BC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-23 22:00] BC Dubai vs Panathinaikos BC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

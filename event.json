@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:05:28.890Z",
+  "updatedAt": "2026-12-23T08:10:32.807Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 145,
@@ -4956,8 +4956,8 @@
       "teamA": "Akcel United Kabul",
       "teamB": "Kandahar Warriors",
       "match": "Akcel United Kabul vs Kandahar Warriors",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1321877/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1321878/image",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v9DzWnt_4eLa0hvd_okx9dUt-JUw333fuLLptfhvtw&s=10",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark",
       "startTime": "2027-01-07T15:30:00.000Z",
       "endTime": null,
@@ -4970,8 +4970,10 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cac362104e5c/streams",
       "startLocal": "2027-01-07 21:30",

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T16:00:47.206Z
+#EXT-X-UPDATED: 2026-12-23T16:05:39.530Z
 
 #EXTINF:-1 tvg-id="evt_9f6b54576a99" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -93,15 +93,31 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[LIVE] Al-Ahli vs Al-Nassr - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Ahli vs Al-Nassr - FANCODE - AQ
+#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[LIVE] Al-Ahli vs Al-Nassr - DAZN DE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Ahli vs Al-Nassr - DAZN DE - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c42b5b27e94b9251b89b75dc00d68c7c:db0379735f8f8725ad589f6ed373635d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tvlds7cvri/out/v1/0d0b6c558e0043d3b3e33f4bd67e76c2/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[LIVE] Al-Ahli vs Al-Nassr - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Ahli vs Al-Nassr - SETANTA SPORTS RU AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setantaprem.m3u8
+
+#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[LIVE] Al-Ahli vs Al-Nassr - Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Ahli vs Al-Nassr - Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[LIVE] Al-Ahli vs Al-Nassr - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Ahli vs Al-Nassr - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63337/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_411cb0cc1101" tvg-name="[LIVE] Al-Ahli vs Al-Nassr - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark" group-title="Live Events - Football", [LIVE] Al-Ahli vs Al-Nassr - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.59/hls/kzzzA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_983611d68b8f" tvg-name="[UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - SPORTDIGITAL FUSSBALL AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

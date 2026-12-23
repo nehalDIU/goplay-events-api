@@ -1,18 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T21:35:26.044Z
-
-#EXTINF:-1 tvg-id="evt_eb27f0f58c3f" tvg-name="[LIVE] KK Crvena Zvezda Meridianbet vs Kosner Baskonia - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] KK Crvena Zvezda Meridianbet vs Kosner Baskonia - PlayZ TV Live
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3926786.m3u8?txSecret=be588e134d0d3099e915430ccb02d6fe&txTime=6B2C2C83|Referer=https://player.on7z.com/
-
-#EXTINF:-1 tvg-id="evt_eb27f0f58c3f" tvg-name="[LIVE] KK Crvena Zvezda Meridianbet vs Kosner Baskonia - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] KK Crvena Zvezda Meridianbet vs Kosner Baskonia - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/LFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXT-X-UPDATED: 2026-12-23T22:00:47.638Z
 
 #EXTINF:-1 tvg-id="evt_2f93949b6ac8" tvg-name="[LIVE] Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

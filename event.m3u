@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T12:35:27.332Z
+#EXT-X-UPDATED: 2026-12-23T12:50:32.136Z
 
 #EXTINF:-1 tvg-id="evt_c93e4e089f18" tvg-name="[LIVE] Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -34,11 +34,11 @@ http://103.209.196.22:84/feed1001/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="evt_51c4b031ad60" tvg-name="[UPCOMING 2026-12-23 18:50] Al-Ittihad Kalba vs Baniyas - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 18:50] Al-Ittihad Kalba vs Baniyas - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_51c4b031ad60" tvg-name="[LIVE] Al-Ittihad Kalba vs Baniyas - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad Kalba vs Baniyas - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_b8396502d6b2" tvg-name="[UPCOMING 2026-12-23 18:50] Hatta vs United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 18:50] Hatta vs United - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_b8396502d6b2" tvg-name="[LIVE] Hatta vs United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Hatta vs United - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:35:33.350Z",
+  "updatedAt": "2026-12-23T11:40:31.664Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 160,
@@ -744,7 +744,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "T SPORTS HD"
+        "T SPORTS HD",
+        "T SPORTS FHD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9f6b54576a99/streams",

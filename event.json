@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T16:05:39.530Z",
+  "updatedAt": "2026-12-23T16:10:27.654Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 155,
   "counts": {
     "total": 93,
     "live": 5,
@@ -485,11 +485,12 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FOX SPORTS FHD",
-        "FOX DEPORTES",
         "SportDigital Fussball",
         "DAZN DE - AQ",
+        "FOX DEPORTES",
         "SETANTA SPORTS RU AQ",
         "PlayZTV Live",
+        "ARABIC HD",
         "Arabic HD",
         "HD SERVER",
         "SD STREAM"
@@ -529,31 +530,6 @@
         },
         {
           "index": 2,
-          "name": "FOX DEPORTES",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "kid": "d1a163914db8ffad2c3e94f979896a0d",
-            "key": "9728800a3959aafdd5b0bcfbf3768811",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
           "name": "SportDigital Fussball",
           "type": "direct",
           "resolverType": "direct",
@@ -578,7 +554,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 3,
           "name": "DAZN DE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -588,6 +564,31 @@
             "raw": "c42b5b27e94b9251b89b75dc00d68c7c:db0379735f8f8725ad589f6ed373635d",
             "kid": "c42b5b27e94b9251b89b75dc00d68c7c",
             "key": "db0379735f8f8725ad589f6ed373635d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "FOX DEPORTES",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+            "kid": "d1a163914db8ffad2c3e94f979896a0d",
+            "key": "9728800a3959aafdd5b0bcfbf3768811",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -639,6 +640,24 @@
         },
         {
           "index": 7,
+          "name": "ARABIC HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://20iptv.s3.us-east-1.amazonaws.com/ssc1/720p/manifest.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
           "name": "Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -656,7 +675,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -676,7 +695,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

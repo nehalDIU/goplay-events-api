@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:45:33.560Z",
+  "updatedAt": "2026-12-23T08:50:32.195Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 147,
@@ -246,7 +246,7 @@
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/247-fox-cricket",
+          "resolverUrl": "https://prodigyliquise.ddns.net/imifneoj-1097",
           "resolverKey": "playback_url",
           "resolverMethod": "GET",
           "flags": {
@@ -255,7 +255,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/247-fox-cricket in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
         },
         {
           "index": 11,

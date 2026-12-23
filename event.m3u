@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T13:00:44.375Z
+#EXT-X-UPDATED: 2026-12-23T13:05:41.077Z
 
 #EXTINF:-1 tvg-id="evt_c93e4e089f18" tvg-name="[LIVE] Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -34,11 +34,25 @@ http://103.209.196.22:84/feed1001/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="evt_51c4b031ad60" tvg-name="[LIVE] Al-Ittihad Kalba vs Baniyas - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad Kalba vs Baniyas - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_51c4b031ad60" tvg-name="[LIVE] Al-Ittihad Kalba vs Baniyas - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad Kalba vs Baniyas - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_b8396502d6b2" tvg-name="[LIVE] Hatta vs United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Hatta vs United - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_51c4b031ad60" tvg-name="[LIVE] Al-Ittihad Kalba vs Baniyas - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad Kalba vs Baniyas - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.zktsva.app/live/795819.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 tvg-id="evt_b8396502d6b2" tvg-name="[LIVE] Hatta vs United - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Hatta vs United - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4d26e58d497738234700d552534abfe4&wsABSTime=1798072466|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel13/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_b8396502d6b2" tvg-name="[LIVE] Hatta vs United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Hatta vs United - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

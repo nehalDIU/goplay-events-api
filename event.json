@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T16:10:27.654Z",
+  "updatedAt": "2026-12-23T16:20:31.404Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 155,
+  "playlistEntries": 156,
   "counts": {
     "total": 93,
     "live": 5,
@@ -488,6 +488,7 @@
         "SportDigital Fussball",
         "DAZN DE - AQ",
         "FOX DEPORTES",
+        "THMANYAH - HQ",
         "SETANTA SPORTS RU AQ",
         "PlayZTV Live",
         "ARABIC HD",
@@ -603,6 +604,26 @@
         },
         {
           "index": 5,
+          "name": "THMANYAH - HQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://high-plasma4k-extraali4k.b-cdn.net/order/sh3_stream.m3u8",
+          "headers": {
+            "Referer": "https://web.stctv.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
           "name": "SETANTA SPORTS RU AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -620,7 +641,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -639,7 +660,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "ARABIC HD",
           "type": "direct",
           "resolverType": "direct",
@@ -657,7 +678,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -675,7 +696,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -695,7 +716,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

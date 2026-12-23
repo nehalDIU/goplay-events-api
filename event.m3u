@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T06:20:29.919Z
+#EXT-X-UPDATED: 2026-12-23T06:25:26.742Z
 
 #EXTINF:-1 tvg-id="evt_6c84c0d9a798" tvg-name="[LIVE] Golden State Warriors vs Dallas Mavericks - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Golden State Warriors vs Dallas Mavericks - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -53,10 +53,6 @@ https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=abb35383688
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_a7e4ebb43eae" tvg-name="[UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-23 23:30] Galatasaray vs Muş Spor Kulübü - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_9c44f6bafcc6" tvg-name="[UPCOMING 2026-12-24 07:00] DYNAMITE - TSN SPORTS AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2026-12-24 07:00] DYNAMITE - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -242,63 +238,83 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
-#EXTINF:-1 tvg-id="evt_e269aa81e1ed" tvg-name="[UPCOMING 2026-12-26 18:30] Bolton Wanderers vs Burnley - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 18:30] Bolton Wanderers vs Burnley - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_bdbc2461ab73" tvg-name="[UPCOMING 2026-12-26 18:30] Bolton Wanderers vs Burnley - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 18:30] Bolton Wanderers vs Burnley - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_e275d14fd458" tvg-name="[UPCOMING 2026-12-26 18:30] Sheffield United vs Middlesbrough - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 18:30] Sheffield United vs Middlesbrough - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_053ef50aface" tvg-name="[UPCOMING 2026-12-26 18:30] Sheffield United vs Middlesbrough - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 18:30] Sheffield United vs Middlesbrough - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_1d94b4e4aece" tvg-name="[UPCOMING 2026-12-26 21:00] Cardiff City vs Millwall - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Cardiff City vs Millwall - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_6d468c33a7db" tvg-name="[UPCOMING 2026-12-26 18:30] Aston Villa vs Leeds United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 18:30] Aston Villa vs Leeds United - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_a7c48db17481" tvg-name="[UPCOMING 2026-12-26 21:00] Lincoln City vs West Bromwich Albion - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Lincoln City vs West Bromwich Albion - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_49673b8ca336" tvg-name="[UPCOMING 2026-12-26 21:00] Cardiff City vs Millwall - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Cardiff City vs Millwall - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_3e5af6b1c0f2" tvg-name="[UPCOMING 2026-12-26 21:00] Cardiff City vs Millwall - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Cardiff City vs Millwall - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_ce8aa0f5f360" tvg-name="[UPCOMING 2026-12-26 21:00] Queens Park Rangers vs Bristol City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Queens Park Rangers vs Bristol City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_a804200d30ec" tvg-name="[UPCOMING 2026-12-26 21:00] West Ham United vs Norwich City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] West Ham United vs Norwich City - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_810cbba960ad" tvg-name="[UPCOMING 2026-12-26 21:00] West Ham United vs Norwich City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] West Ham United vs Norwich City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_29473a383d7a" tvg-name="[UPCOMING 2026-12-26 21:00] Queens Park Rangers vs Bristol City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Queens Park Rangers vs Bristol City - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_352a7628746b" tvg-name="[UPCOMING 2026-12-26 21:00] Lincoln City vs West Bromwich Albion - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Lincoln City vs West Bromwich Albion - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_154c8bfa4107" tvg-name="[UPCOMING 2026-12-26 21:00] Lincoln City vs West Bromwich Albion - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Lincoln City vs West Bromwich Albion - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_668aefdd0197" tvg-name="[UPCOMING 2026-12-26 21:00] Charlton Athletic vs Southampton - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Charlton Athletic vs Southampton - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_c72cfec024b8" tvg-name="[UPCOMING 2026-12-26 21:00] Charlton Athletic vs Southampton - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Charlton Athletic vs Southampton - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_2311cebb4dec" tvg-name="[UPCOMING 2026-12-26 21:00] Preston North End vs Derby County - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Preston North End vs Derby County - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_fc7e7ae1a166" tvg-name="[UPCOMING 2026-12-26 21:00] Preston North End vs Derby County - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Preston North End vs Derby County - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_1f5f1315150d" tvg-name="[UPCOMING 2026-12-26 21:00] Wolverhampton vs Swansea City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Wolverhampton vs Swansea City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_1a349ae1ec9b" tvg-name="[UPCOMING 2026-12-26 21:00] Wolverhampton vs Swansea City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Wolverhampton vs Swansea City - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_064bb1bed6ca" tvg-name="[UPCOMING 2026-12-26 21:00] Blackburn Rovers vs Birmingham City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Blackburn Rovers vs Birmingham City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_c06bfa4317f5" tvg-name="[UPCOMING 2026-12-26 21:00] Blackburn Rovers vs Birmingham City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Blackburn Rovers vs Birmingham City - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_2f5ffb13dc08" tvg-name="[UPCOMING 2026-12-26 21:00] Portsmouth vs Watford - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Portsmouth vs Watford - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_5dfdbe946a46" tvg-name="[UPCOMING 2026-12-26 21:00] Portsmouth vs Watford - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Portsmouth vs Watford - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_c4b9ae12c439" tvg-name="[UPCOMING 2026-12-26 21:00] Stoke City vs Wrexham - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Stoke City vs Wrexham - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_20a3297c4eb6" tvg-name="[UPCOMING 2026-12-26 21:00] Stoke City vs Wrexham - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Stoke City vs Wrexham - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_461c8a3e0cc4" tvg-name="[UPCOMING 2026-12-26 21:00] Everton vs Sunderland - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Everton vs Sunderland - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_249b641eef30" tvg-name="[UPCOMING 2026-12-26 21:00] Everton vs Sunderland - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Everton vs Sunderland - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[UPCOMING 2026-12-26 21:00] Tottenham Hotspur vs Bournemouth - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Tottenham Hotspur vs Bournemouth - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_dbac8ce907c7" tvg-name="[UPCOMING 2026-12-26 21:00] Ipswich Town vs Brentford - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Ipswich Town vs Brentford - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_76d896957c90" tvg-name="[UPCOMING 2026-12-26 21:00] Fulham vs Brighton & Hove Albion - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Fulham vs Brighton & Hove Albion - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_0b0c1bce2715" tvg-name="[UPCOMING 2026-12-26 22:00] South Africa Women vs India Women - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 22:00] South Africa Women vs India Women - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[UPCOMING 2026-12-26 23:30] Hull City vs Liverpool FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 23:30] Hull City vs Liverpool FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[UPCOMING 2026-12-27 02:00] Newcastle United vs Manchester City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 02:00] Newcastle United vs Manchester City - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -340,6 +356,24 @@ https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi|Referer=https
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/JBBBAa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d12668376e23" tvg-name="[UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba12
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba12/index.m3u8?token=e598fa821ccc7894f59012cdf583c1899cfe8319-e9-1798029018-1797975018|Referer=https://stream04.xyz/libre/live1.php?stream=nba12&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5b4ff239173f" tvg-name="[UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[UPCOMING 2026-12-27 22:30] Manchester United vs Nottingham Forest - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:30] Manchester United vs Nottingham Forest - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_6b5a02d598fe" tvg-name="[UPCOMING 2026-12-29 07:00] WWE RAW - PLAYZ TV" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-29 07:00] WWE RAW - PLAYZ TV
 #KODIPROP:inputstream.adaptive.manifest_type=hls

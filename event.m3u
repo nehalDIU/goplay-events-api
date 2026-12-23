@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-23T18:30:41.472Z
+#EXT-X-UPDATED: 2026-12-23T18:35:27.651Z
 
 #EXTINF:-1 tvg-id="evt_b75507c8f0e2" tvg-name="[LIVE] BC Dubai vs Panathinaikos BC - PRIME VIDEO - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] BC Dubai vs Panathinaikos BC - PRIME VIDEO - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -161,8 +161,10 @@ https://khala.futvivosk.com/global/nba9/index.m3u8?token=84dc817cfa7390694673b0b
 https://khala.futvivosk.com/global/nba12/index.m3u8?token=c4fd442feef16a8d676eabe6bf72f88926c467d0-d8-1798079425-1798025425|Referer=https://stream04.xyz/libre/live1.php?stream=nba12&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_d064638af96a" tvg-name="[UPCOMING 2026-12-24 08:00] New Mexico Lobos vs Liberty Flames - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-24 08:00] New Mexico Lobos vs Liberty Flames - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://11.ftlly.com:443/disney1/mono.m3u8?token=22c43fefb35bce03533e26622b005a5aed176e99-34-1798067707-1798049707|Referer=https://tvf90.com/1.php?stream=disney1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_4d16a3545349" tvg-name="[UPCOMING 2026-12-24 09:00] Los Angeles Lakers vs Denver Nuggets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-24 09:00] Los Angeles Lakers vs Denver Nuggets - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

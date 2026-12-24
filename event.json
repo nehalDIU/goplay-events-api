@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T05:30:38.041Z",
+  "updatedAt": "2026-12-24T05:40:32.057Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 133,
   "counts": {
     "total": 94,
-    "live": 4,
-    "upcoming": 59,
+    "live": 3,
+    "upcoming": 60,
     "ended": 31,
     "unknown": 0
   },
@@ -319,7 +319,7 @@
       ]
     },
     {
-      "id": "evt_2c48079aa91b",
+      "id": "evt_d9d58f5bb7b4",
       "category": "Cricket",
       "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
       "eventName": "D3 Trophy T20 2026",
@@ -329,15 +329,15 @@
       "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
       "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
       "eventLogo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-      "startTime": "2026-12-24T05:00:00.000Z",
+      "startTime": "2026-12-24T06:30:00.000Z",
       "endTime": null,
       "openEnded": true,
       "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-25T05:00:00.000Z",
+      "estimatedEndTime": "2026-12-25T06:30:00.000Z",
       "date": "24/12/2026",
-      "time": "05:00:00",
-      "status": "live",
-      "isLive": true,
+      "time": "06:30:00",
+      "status": "upcoming",
+      "isLive": false,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -348,12 +348,12 @@
         "FANCODE [IND]"
       ],
       "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_2c48079aa91b/streams",
-      "startLocal": "2026-12-24 11:00",
-      "startLocalIso": "2026-12-24T11:00:00",
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d9d58f5bb7b4/streams",
+      "startLocal": "2026-12-24 12:30",
+      "startLocalIso": "2026-12-24T12:30:00",
       "startLocalDate": "2026-12-24",
-      "startLocalTime": "11:00:00",
-      "endLocal": "2026-12-25 11:00",
+      "startLocalTime": "12:30:00",
+      "endLocal": "2026-12-25 12:30",
       "streams": [
         {
           "index": 1,

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T13:25:26.719Z",
+  "updatedAt": "2026-12-24T13:30:39.924Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 134,
+  "playlistEntries": 135,
   "counts": {
     "total": 96,
-    "live": 2,
-    "upcoming": 59,
+    "live": 3,
+    "upcoming": 58,
     "ended": 35,
     "unknown": 0
   },
@@ -265,8 +265,8 @@
       "estimatedEndTime": "2026-12-25T13:30:00.000Z",
       "date": "24/12/2026",
       "time": "13:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": true,
       "priority": 1,
       "strokeColor": "#33FFFFFF",
@@ -274,6 +274,7 @@
         "WILLOW - AQ",
         "TNT SPORTS - AQ",
         "TAPMAD - AQ",
+        "WILLOW SPORTS",
         "WILLOW S2 - AQ",
         "HOTSTAR EN - [IND]",
         "HOTSTAR HINDI - [IND]",
@@ -283,9 +284,9 @@
         "SS SPORTS HINDI - [IND]",
         "SS SPORTS EN - [IND]",
         "HOTSTAR EN FHD [IND]",
+        "WILLOW SP - [IND]",
         "FOX CRICKET FHD",
-        "STAR SPORTS FHD",
-        "WILLOW SPORTS"
+        "STAR SPORTS FHD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_2e05982c7979/streams",
@@ -363,6 +364,29 @@
         },
         {
           "index": 4,
+          "name": "WILLOW SPORTS",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "kid": "290e09c837da78d5cd961978d390515c",
+            "key": "b748836c71e6a4ca68ef5b5652db6247",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -385,7 +409,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HOTSTAR EN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -412,7 +436,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "HOTSTAR HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -439,7 +463,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "HOTSTAR KAN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -466,7 +490,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "HOTSTAR TAM - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -493,7 +517,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "HOTSTAR TEL - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -520,7 +544,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "SS SPORTS HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -545,7 +569,7 @@
           "playable": true
         },
         {
-          "index": 11,
+          "index": 12,
           "name": "SS SPORTS EN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -570,7 +594,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 13,
           "name": "HOTSTAR EN FHD [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -590,7 +614,25 @@
           "playable": true
         },
         {
-          "index": 13,
+          "index": 14,
+          "name": "WILLOW SP - [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 15,
           "name": "FOX CRICKET FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -609,29 +651,11 @@
           "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
         },
         {
-          "index": 14,
+          "index": 16,
           "name": "STAR SPORTS FHD",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 15,
-          "name": "WILLOW SPORTS",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8",
           "headers": {},
           "drm": null,
           "resolverUrl": null,

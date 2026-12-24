@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T13:15:28.014Z",
+  "updatedAt": "2026-12-24T13:20:30.480Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 131,
+  "playlistEntries": 132,
   "counts": {
     "total": 96,
     "live": 2,
@@ -271,18 +271,19 @@
       "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "WILLOW - AQ",
         "TNT SPORTS - AQ",
-        "WILLOW S2 - AQ",
         "TAPMAD - AQ",
+        "WILLOW S2 - AQ",
         "HOTSTAR EN - [IND]",
         "HOTSTAR HINDI - [IND]",
         "HOTSTAR KAN - [IND]",
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
-        "FOX CRICKET FHD",
-        "STAR SPORTS FHD",
         "SS SPORTS HINDI - [IND]",
-        "HOTSTAR EN FHD [IND]"
+        "HOTSTAR EN FHD [IND]",
+        "FOX CRICKET FHD",
+        "STAR SPORTS FHD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_2e05982c7979/streams",
@@ -294,15 +295,15 @@
       "streams": [
         {
           "index": 1,
-          "name": "TNT SPORTS - AQ",
+          "name": "WILLOW - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
+            "raw": "dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5",
+            "kid": "dce366b0b7bffab14be4297bda4e8d07",
+            "key": "8fbce3270553e25a95bf281de4b5ece5",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -317,15 +318,15 @@
         },
         {
           "index": 2,
-          "name": "WILLOW S2 - AQ",
+          "name": "TNT SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24",
-            "kid": "9462863cec81e52e085be6f0f34e9a74",
-            "key": "becb52bf23db292ea249e5417d396f24",
+            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "kid": "69a5aa835a061ce64a630d1046727e40",
+            "key": "d02feac8a999bd06bf4059bf33411749",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -360,6 +361,29 @@
         },
         {
           "index": 4,
+          "name": "WILLOW S2 - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
+            "kid": "0715129714edf048e953ce89d53f53db",
+            "key": "ebbd9f709f4748b8e21a947098f54e5f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "HOTSTAR EN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -386,7 +410,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HOTSTAR HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -413,7 +437,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "HOTSTAR KAN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -440,7 +464,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "HOTSTAR TAM - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -467,7 +491,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "HOTSTAR TEL - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -494,44 +518,7 @@
           "playable": true
         },
         {
-          "index": 9,
-          "name": "FOX CRICKET FHD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://prodigyliquise.ddns.net/imifneoj-1097",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
-        },
-        {
           "index": 10,
-          "name": "STAR SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 11,
           "name": "SS SPORTS HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -556,7 +543,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 11,
           "name": "HOTSTAR EN FHD [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -564,6 +551,43 @@
           "headers": {
             "Cookie": "hdntl=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7"
           },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 12,
+          "name": "FOX CRICKET FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://prodigyliquise.ddns.net/imifneoj-1097",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
+        },
+        {
+          "index": 13,
+          "name": "STAR SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

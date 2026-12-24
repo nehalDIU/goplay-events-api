@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T08:05:26.222Z",
+  "updatedAt": "2026-12-24T08:10:39.206Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 124,
+  "playlistEntries": 125,
   "counts": {
     "total": 93,
     "live": 1,
@@ -39,7 +39,8 @@
         "T SPORTS HD",
         "T SPORTS - AQ",
         "T SPORTS FHD",
-        "FANCODE [IND]"
+        "FANCODE [IND]",
+        "T SPORTS BDIX"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d9d58f5bb7b4/streams",
@@ -108,7 +109,7 @@
           "name": "FANCODE [IND]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251686_english_hls_e31599890766587_1ta-di_h264/index.m3u8",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
           "headers": {
             "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
             "Referer": "https://fancode.com/"
@@ -122,8 +123,25 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "T SPORTS BDIX",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://103.16.24.4:8083/19.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

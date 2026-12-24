@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T17:30:35.632Z
+#EXT-X-UPDATED: 2026-12-24T17:45:30.248Z
 
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[LIVE] India vs Sri Lanka - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -534,11 +534,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_d12668376e23" tvg-name="[UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/BBBBAx.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+http://193.47.62.41/hls/BBBBA.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5b4ff239173f" tvg-name="[UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

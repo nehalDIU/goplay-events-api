@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T16:55:24.600Z
+#EXT-X-UPDATED: 2026-12-24T17:00:57.738Z
 
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[LIVE] India vs Sri Lanka - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -212,6 +212,18 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220|Referer=https://streamxhd1.com/live1.php?stream=espn5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_a905d7b47cc6" tvg-name="[UPCOMING 2026-12-25 14:30] Mohammedan SC vs Chattogram City FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 14:30] Mohammedan SC vs Chattogram City FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_aadf2dfa6efe" tvg-name="[UPCOMING 2026-12-25 14:30] PWD SC vs Bashundhara Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 14:30] PWD SC vs Bashundhara Kings - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_61c3940c8060" tvg-name="[UPCOMING 2026-12-25 14:30] Dhaka Wanderers Club vs Bangladesh Police FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 14:30] Dhaka Wanderers Club vs Bangladesh Police FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_e55f943121f0" tvg-name="[UPCOMING 2026-12-25 18:00] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-25 18:00] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls

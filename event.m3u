@@ -1,59 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T03:20:29.887Z
-
-#EXTINF:-1 tvg-id="evt_1b5950e1f11a" tvg-name="[LIVE] Miami Heat vs Chicago Bulls - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Miami Heat vs Chicago Bulls - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/840393787108216640_1_5572055735514686144/playlist.m3u8?sign=63231331bb62c498b89d2dad89212947&t=1798072494|http-referer=https://sportslivenow.top/
-
-#EXTINF:-1 tvg-id="evt_1b5950e1f11a" tvg-name="[LIVE] Miami Heat vs Chicago Bulls - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Miami Heat vs Chicago Bulls - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel31.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_643192a3be94" tvg-name="[LIVE] Philadelphia 76ers vs Houston Rockets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Philadelphia 76ers vs Houston Rockets - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/8910844319356145472_1_246039002753687576/playlist.m3u8?sign=7b2c733b02b6bd43345982225f19f27d&t=1798072494|http-referer=https://sportslivenow.top/
-
-#EXTINF:-1 tvg-id="evt_643192a3be94" tvg-name="[LIVE] Philadelphia 76ers vs Houston Rockets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Philadelphia 76ers vs Houston Rockets - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=9e2f12b6f074960e782b23823b686d86&wsABSTime=1798097449|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_e4f233b9ea2b" tvg-name="[LIVE] New York Knicks vs Utah Jazz - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs Utah Jazz - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/7757922814749298496_1_8249727188963156672/playlist.m3u8?sign=4d99fdfaf6d5423e726bf4e0f032d042&t=1798072494|http-referer=https://sportslivenow.top/
-
-#EXTINF:-1 tvg-id="evt_e4f233b9ea2b" tvg-name="[LIVE] New York Knicks vs Utah Jazz - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs Utah Jazz - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel48/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=3c81d71a4acfc822ae902d9874fe8f1e&wsABSTime=1798097389|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel48/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_c33c6ca2f936" tvg-name="[LIVE] Brooklyn Nets vs San Antonio Spurs - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Brooklyn Nets vs San Antonio Spurs - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/7181462062445875008_1_3572457500962086936/playlist.m3u8?sign=dfbe7bd0fb4b87d1f5b9beff5c1fc501&t=1798072494|http-referer=https://sportslivenow.top/
-
-#EXTINF:-1 tvg-id="evt_c33c6ca2f936" tvg-name="[LIVE] Brooklyn Nets vs San Antonio Spurs - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Brooklyn Nets vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=7e45872012c79478907644ce45c481c0&wsABSTime=1798097224|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_8fed3a38788e" tvg-name="[LIVE] Boston Celtics vs Portland Trail Blazers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Boston Celtics vs Portland Trail Blazers - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/POPOPO.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_8fed3a38788e" tvg-name="[LIVE] Boston Celtics vs Portland Trail Blazers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Boston Celtics vs Portland Trail Blazers - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel27.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-24T03:30:36.030Z
 
 #EXTINF:-1 tvg-id="evt_4d1a34e29ffa" tvg-name="[LIVE] Oregon State Beavers vs Stanford Cardinal - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Oregon State Beavers vs Stanford Cardinal - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -156,14 +103,14 @@ http://193.47.62.50/hls/POPOPOAA.m3u8|Referer=http://www.fawanews.sc/&Origin=htt
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel25.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_ab0e721a3a22" tvg-name="[UPCOMING 2026-12-24 09:30] Los Angeles Clippers vs Golden State Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-24 09:30] Los Angeles Clippers vs Golden State Warriors - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_ab0e721a3a22" tvg-name="[LIVE] Los Angeles Clippers vs Golden State Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Clippers vs Golden State Warriors - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/RRRR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_ab0e721a3a22" tvg-name="[UPCOMING 2026-12-24 09:30] Los Angeles Clippers vs Golden State Warriors - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-24 09:30] Los Angeles Clippers vs Golden State Warriors - HD SERVER
+#EXTINF:-1 tvg-id="evt_ab0e721a3a22" tvg-name="[LIVE] Los Angeles Clippers vs Golden State Warriors - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Los Angeles Clippers vs Golden State Warriors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls

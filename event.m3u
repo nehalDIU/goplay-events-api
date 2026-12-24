@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T17:45:30.248Z
+#EXT-X-UPDATED: 2026-12-24T17:55:26.674Z
 
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[LIVE] India vs Sri Lanka - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -102,19 +102,6 @@ https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[LIVE] India vs Sri Lanka - STAR SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - STAR SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8
-
-#EXTINF:-1 tvg-id="evt_11fe576f3464" tvg-name="[LIVE] Al-Sharjah vs Al-Ain - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Sharjah vs Al-Ain - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel13.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_11fe576f3464" tvg-name="[LIVE] Al-Sharjah vs Al-Ain - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Sharjah vs Al-Ain - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/YYYYAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f8c2bf44e989" tvg-name="[LIVE] Trabzonspor vs Sebat Spor Kulübü - Sportdigital FUSSBALL" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark" group-title="Live Events - Football", [LIVE] Trabzonspor vs Sebat Spor Kulübü - Sportdigital FUSSBALL
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

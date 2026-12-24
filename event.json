@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-24T17:55:26.674Z",
+  "updatedAt": "2026-12-24T18:20:30.798Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 144,
+  "playlistEntries": 142,
   "counts": {
     "total": 99,
-    "live": 3,
+    "live": 2,
     "upcoming": 58,
-    "ended": 38,
+    "ended": 39,
     "unknown": 0
   },
-  "total": 61,
+  "total": 60,
   "events": [
     {
       "id": "evt_2e05982c7979",
@@ -422,88 +422,6 @@
           "resolverType": "direct",
           "url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
           "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_f8c2bf44e989",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Türkiye Kupası",
-      "teamA": "Trabzonspor",
-      "teamB": "Sebat Spor Kulübü",
-      "match": "Trabzonspor vs Sebat Spor Kulübü",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3051/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/485453/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",
-      "startTime": "2026-12-24T16:00:00.000Z",
-      "endTime": "2026-12-24T18:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-24T18:20:00.000Z",
-      "date": "24/12/2026",
-      "time": "16:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "Sportdigital FUSSBALL",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_f8c2bf44e989/streams",
-      "startLocal": "2026-12-24 22:00",
-      "startLocalIso": "2026-12-24T22:00:00",
-      "startLocalDate": "2026-12-24",
-      "startLocalTime": "22:00:00",
-      "endLocal": "2026-12-25 00:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "Sportdigital FUSSBALL",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/JRRRAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

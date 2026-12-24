@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T13:00:55.979Z
+#EXT-X-UPDATED: 2026-12-24T13:05:28.924Z
 
 #EXTINF:-1 tvg-id="evt_794b4373435f" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -55,13 +55,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[UPCOMING 2026-12-24 19:30] India vs Sri Lanka - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 19:30] India vs Sri Lanka - TAPMAD - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-
-#EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[UPCOMING 2026-12-24 19:30] India vs Sri Lanka - TAPMAD S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 19:30] India vs Sri Lanka - TAPMAD S2 - AQ
 #EXTVLCOPT:http-referrer=https://tapmad.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8|Referer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/
 
 #EXTINF:-1 tvg-id="evt_2e05982c7979" tvg-name="[UPCOMING 2026-12-24 19:30] India vs Sri Lanka - HOTSTAR EN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-24 19:30] India vs Sri Lanka - HOTSTAR EN - [IND]
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
@@ -145,8 +141,10 @@ https://skygo-playz-links.vercel.app/skynz7.mpd
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_72d25eb33576" tvg-name="[UPCOMING 2026-12-25 07:15] Philadelphia Eagles vs Houston Texans - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-25 07:15] Philadelphia Eagles vs Houston Texans - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220|Referer=https://streamxhd1.com/live1.php?stream=espn5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_717f56e1fe78" tvg-name="[UPCOMING 2026-12-25 19:30] ONE - ONE PPV - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2026-12-25 19:30] ONE - ONE PPV - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
@@ -434,9 +432,9 @@ https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_d12668376e23" tvg-name="[UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba12
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215|Referer=https://stream04.xyz/libre/live1.php?stream=nba12&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5b4ff239173f" tvg-name="[UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

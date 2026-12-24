@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T13:00:55.979Z",
+  "updatedAt": "2026-12-24T13:05:28.924Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 130,
+  "playlistEntries": 129,
   "counts": {
     "total": 96,
     "live": 2,
@@ -274,7 +274,6 @@
         "TNT SPORTS - AQ",
         "WILLOW S2 - AQ",
         "TAPMAD - AQ",
-        "TAPMAD S2 - AQ",
         "HOTSTAR EN - [IND]",
         "HOTSTAR HINDI - [IND]",
         "HOTSTAR KAN - [IND]",
@@ -342,25 +341,7 @@
           "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "TAPMAD S2 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "headers": {
             "Referer": "https://tapmad.com/"
           },
@@ -376,7 +357,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 4,
           "name": "HOTSTAR EN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -403,7 +384,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 5,
           "name": "HOTSTAR HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -430,7 +411,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 6,
           "name": "HOTSTAR KAN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -457,7 +438,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 7,
           "name": "HOTSTAR TAM - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -484,7 +465,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 8,
           "name": "HOTSTAR TEL - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -511,7 +492,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 9,
           "name": "FOX CRICKET FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -530,7 +511,7 @@
           "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
         },
         {
-          "index": 11,
+          "index": 10,
           "name": "STAR SPORTS FHD",
           "type": "direct",
           "resolverType": "direct",
@@ -933,8 +914,11 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220",
+          "headers": {
+            "Referer": "https://streamxhd1.com/live1.php?stream=espn5",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGhpbGFkZWxwaGlhJTIwRWFnbGVzJTIwdnMlMjBIb3VzdG9uJTIwVGV4YW5z",
           "resolverKey": null,
@@ -3372,9 +3356,9 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1",
+          "url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215",
           "headers": {
-            "Referer": "https://sportsbite.org",
+            "Referer": "https://stream04.xyz/libre/live1.php?stream=nba12",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,

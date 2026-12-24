@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T15:35:28.567Z
+#EXT-X-UPDATED: 2026-12-24T15:55:26.915Z
 
 #EXTINF:-1 tvg-id="evt_794b4373435f" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -170,11 +170,34 @@ http://193.47.62.55/hls/JRRRAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=htt
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_ba89b5253d75" tvg-name="[UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SKY SPORTS NZ - AQ" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SKY SPORTS NZ - AQ
+#EXTINF:-1 tvg-id="evt_ba89b5253d75" tvg-name="[UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - DAZN AQ" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - DAZN AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90
-https://skygo-playz-links.vercel.app/skynz7.mpd
+#KODIPROP:inputstream.adaptive.license_key=134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_ba89b5253d75" tvg-name="[UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - DAZN PPV HD" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - DAZN PPV HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_ba89b5253d75" tvg-name="[UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SERVER 1 HD" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_ba89b5253d75" tvg-name="[UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SERVER 2 HD" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_ba89b5253d75" tvg-name="[UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SD STREAM" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png" group-title="Live Events - Boxing", [UPCOMING 2026-12-25 01:00] Jack Paul vs Cedric Doumbe - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/LLLL.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f5a8372771a7" tvg-name="[UPCOMING 2026-12-25 01:30] Tulane Green Wave vs Wyoming Cowboys - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-25 01:30] Tulane Green Wave vs Wyoming Cowboys - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

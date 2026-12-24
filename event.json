@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T15:35:28.567Z",
+  "updatedAt": "2026-12-24T15:55:26.915Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 135,
+  "playlistEntries": 139,
   "counts": {
     "total": 96,
     "live": 4,
@@ -888,8 +888,12 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "PLAYZTV",
-        "SKY SPORTS NZ - AQ"
+        "DAZN AQ",
+        "DAZN PPV HD",
+        "SERVER 1 HD",
+        "SERVER 2 HD",
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ba89b5253d75/streams",
@@ -901,42 +905,126 @@
       "streams": [
         {
           "index": 1,
-          "name": "PLAYZTV",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://embed.st/embed/golf/727/1",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://embed.st/embed/golf/727/1 in a WebView (fetch failed)"
-        },
-        {
-          "index": 2,
-          "name": "SKY SPORTS NZ - AQ",
+          "name": "DAZN AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://skygo-playz-links.vercel.app/skynz7.mpd",
-          "headers": {},
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+          },
           "drm": {
-            "raw": "df2d9b6fca9b4f3697bda9614398b991:d10a74b6649741bf8e2687c03f955c90",
-            "kid": "df2d9b6fca9b4f3697bda9614398b991",
-            "key": "d10a74b6649741bf8e2687c03f955c90",
+            "raw": "134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7",
+            "kid": "134ffafa95c01e892acb9f3375add7b0",
+            "key": "b3376385597b8b5e1b194aed8c8899d7",
             "type": "clearkey"
           },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
-            "hasHeader": true,
-            "hasVpnDetection": true,
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "DAZN PPV HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "SERVER 2 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "PLAYZTV Live [FHD]",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/jake-paul-vs-doumbe-34180",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/jake-paul-vs-doumbe-34180 in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 6,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/LLLL.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
             "customUa": false
           },
           "playable": true

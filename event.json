@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:25:22.982Z",
+  "updatedAt": "2026-12-24T15:30:39.419Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 134,
@@ -162,7 +162,7 @@
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
         "SS SPORTS HINDI - [IND]",
-        "SS SPORTS EN - [IND]",
+        "SS SPORTS HIN - [IND]",
         "HOTSTAR EN FHD [IND]",
         "WILLOW SP - [IND]",
         "FOX CRICKET FHD",
@@ -295,7 +295,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798174686~acl=%2f*~id=96af9e139a9a3491e7ad92db9999f669~data=hdntl~hmac=84e5749f4c82819df8bb46e83e64c818d4061111acc90069810f18b00c1c9f4f",
+            "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -322,7 +322,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798174686~acl=%2f*~id=96af9e139a9a3491e7ad92db9999f669~data=hdntl~hmac=84e5749f4c82819df8bb46e83e64c818d4061111acc90069810f18b00c1c9f4f",
+            "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -349,7 +349,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798174686~acl=%2f*~id=96af9e139a9a3491e7ad92db9999f669~data=hdntl~hmac=84e5749f4c82819df8bb46e83e64c818d4061111acc90069810f18b00c1c9f4f",
+            "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -376,7 +376,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798174686~acl=%2f*~id=96af9e139a9a3491e7ad92db9999f669~data=hdntl~hmac=84e5749f4c82819df8bb46e83e64c818d4061111acc90069810f18b00c1c9f4f",
+            "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -403,7 +403,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798174686~acl=%2f*~id=96af9e139a9a3491e7ad92db9999f669~data=hdntl~hmac=84e5749f4c82819df8bb46e83e64c818d4061111acc90069810f18b00c1c9f4f",
+            "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -450,7 +450,7 @@
         },
         {
           "index": 12,
-          "name": "SS SPORTS EN - [IND]",
+          "name": "SS SPORTS HIN - [IND]",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?",

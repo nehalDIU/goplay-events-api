@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T13:05:28.924Z",
+  "updatedAt": "2026-12-24T13:15:28.014Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 129,
+  "playlistEntries": 131,
   "counts": {
     "total": 96,
     "live": 2,
@@ -280,7 +280,9 @@
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
         "FOX CRICKET FHD",
-        "STAR SPORTS FHD"
+        "STAR SPORTS FHD",
+        "SS SPORTS HINDI - [IND]",
+        "HOTSTAR EN FHD [IND]"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_2e05982c7979/streams",
@@ -517,6 +519,51 @@
           "resolverType": "direct",
           "url": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8",
           "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 11,
+          "name": "SS SPORTS HINDI - [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?",
+          "headers": {
+            "Cookie": "%5F%5Fhdnea%5F%5F=st=1798117589~exp=1798139189~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=4faae96c6a8b50fb8c55a364970f15b4cd6bbf3350e61abfa0e9223596f6c444"
+          },
+          "drm": {
+            "raw": "11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f,a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9",
+            "kid": "11073b8f426e5092a2effada3bfaf721",
+            "key": "5d1c59a8052956bd056810f260161e5f,a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 12,
+          "name": "HOTSTAR EN FHD [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7",
+          "headers": {
+            "Cookie": "hdntl=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

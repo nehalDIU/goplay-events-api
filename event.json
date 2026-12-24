@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:45:38.717Z",
+  "updatedAt": "2026-12-24T20:30:37.937Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 140,
@@ -39,7 +39,8 @@
         "DAZN PPV HD",
         "SERVER 1 HD",
         "SERVER 2 HD",
-        "PLAYZTV Live [FHD]",
+        "DAZN FHD",
+        "DAZN SD",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -112,15 +113,15 @@
         },
         {
           "index": 4,
-          "name": "PLAYZTV Live [FHD]",
+          "name": "DAZN FHD",
           "type": "embed",
           "resolverType": "embed",
           "url": null,
           "headers": {},
           "drm": null,
           "resolverUrl": "https://streamer.st/embed/jake-paul-vs-doumbe-34180",
-          "resolverKey": null,
-          "resolverMethod": null,
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,
@@ -131,6 +132,25 @@
         },
         {
           "index": 5,
+          "name": "DAZN SD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/jake-paul-vs-doumbe-34180_540p",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/jake-paul-vs-doumbe-34180_540p in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 6,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

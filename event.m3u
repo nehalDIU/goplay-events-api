@@ -1,10 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-24T01:00:39.010Z
-
-#EXTINF:-1 tvg-id="evt_e3f49a4021b3" tvg-name="[LIVE] Air Force Falcons vs UTSA Roadrunners - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Air Force Falcons vs UTSA Roadrunners - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+#EXT-X-UPDATED: 2026-12-24T02:00:41.650Z
 
 #EXTINF:-1 tvg-id="evt_31e38d6d28d7" tvg-name="[LIVE] Orlando Magic vs Charlotte Hornets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Orlando Magic vs Charlotte Hornets - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -198,20 +194,20 @@ http://193.47.62.41/hls/ATTTAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=8c9ea150b41d3829e2c3dd9afdaa0456&wsABSTime=1798097385|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_14445547f8b5" tvg-name="[UPCOMING 2026-12-24 08:00] Phoenix Suns vs Indiana Pacers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-24 08:00] Phoenix Suns vs Indiana Pacers - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_14445547f8b5" tvg-name="[LIVE] Phoenix Suns vs Indiana Pacers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs Indiana Pacers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/KIKIKIAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_14445547f8b5" tvg-name="[UPCOMING 2026-12-24 08:00] Phoenix Suns vs Indiana Pacers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-24 08:00] Phoenix Suns vs Indiana Pacers - HD SERVER
+#EXTINF:-1 tvg-id="evt_14445547f8b5" tvg-name="[LIVE] Phoenix Suns vs Indiana Pacers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs Indiana Pacers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fb076728353a40b9f00c6a171232872f&wsABSTime=1798097453|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_d064638af96a" tvg-name="[UPCOMING 2026-12-24 08:00] New Mexico Lobos vs Liberty Flames - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-24 08:00] New Mexico Lobos vs Liberty Flames - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_d064638af96a" tvg-name="[LIVE] New Mexico Lobos vs Liberty Flames - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] New Mexico Lobos vs Liberty Flames - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

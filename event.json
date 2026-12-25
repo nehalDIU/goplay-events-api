@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:40:34.428Z",
+  "updatedAt": "2026-12-25T18:45:31.175Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 167,
@@ -357,7 +357,7 @@
         "NETFLIX FHD",
         "NETFLIX HD",
         "NFL LIVE",
-        "NETFLIX - HQ",
+        "NETFLIX TV HD",
         "LOW QUALITY"
       ],
       "hasStreams": true,
@@ -601,7 +601,7 @@
         },
         {
           "index": 12,
-          "name": "NETFLIX - HQ",
+          "name": "NETFLIX TV HD",
           "type": "embed",
           "resolverType": "embed",
           "url": null,

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T17:05:27.999Z",
+  "updatedAt": "2026-12-25T17:20:27.738Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 149,
   "counts": {
     "total": 88,
-    "live": 5,
+    "live": 3,
     "upcoming": 62,
-    "ended": 21,
+    "ended": 23,
     "unknown": 0
   },
-  "total": 67,
+  "total": 65,
   "events": [
     {
       "id": "evt_e55f943121f0",
@@ -124,185 +124,6 @@
           },
           "playable": true,
           "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_d4e66e4d3434",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bahraini Premier League",
-      "teamA": "Al Ittifaq",
-      "teamB": "A'ali",
-      "match": "Al Ittifaq vs A'ali",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213603/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/448068/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-      "startTime": "2026-12-25T15:00:00.000Z",
-      "endTime": "2026-12-25T17:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-25T17:20:00.000Z",
-      "date": "25/12/2026",
-      "time": "15:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "BAHRAIN SPORTS",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d4e66e4d3434/streams",
-      "startLocal": "2026-12-25 21:00",
-      "startLocalIso": "2026-12-25T21:00:00",
-      "startLocalDate": "2026-12-25",
-      "startLocalTime": "21:00:00",
-      "endLocal": "2026-12-25 23:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "BAHRAIN SPORTS",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/NJNJNJ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_9d723dcd6fc9",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bahraini Premier League",
-      "teamA": "Manama",
-      "teamB": "Al Najma",
-      "match": "Manama vs Al Najma",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/45478/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/45475/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",
-      "startTime": "2026-12-25T15:00:00.000Z",
-      "endTime": "2026-12-25T17:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-25T17:20:00.000Z",
-      "date": "25/12/2026",
-      "time": "15:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9d723dcd6fc9/streams",
-      "startLocal": "2026-12-25 21:00",
-      "startLocalIso": "2026-12-25T21:00:00",
-      "startLocalDate": "2026-12-25",
-      "startLocalTime": "21:00:00",
-      "endLocal": "2026-12-25 23:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/NJNJNJA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
         }
       ]
     },

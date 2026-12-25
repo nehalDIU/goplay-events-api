@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-25T15:00:52.693Z",
+  "updatedAt": "2026-12-25T15:10:42.152Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 145,
+  "playlistEntries": 141,
   "counts": {
     "total": 88,
-    "live": 5,
+    "live": 4,
     "upcoming": 64,
-    "ended": 19,
+    "ended": 20,
     "unknown": 0
   },
-  "total": 69,
+  "total": 68,
   "events": [
     {
       "id": "evt_e55f943121f0",
@@ -124,129 +124,6 @@
           },
           "playable": true,
           "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_127bef1c5778",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "UAE Pro League",
-      "teamA": "Al-Jazira",
-      "teamB": "Al-Dhafra",
-      "match": "Al-Jazira vs Al-Dhafra",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/8090/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/81305/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-      "startTime": "2026-12-25T12:50:00.000Z",
-      "endTime": "2026-12-25T15:10:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-25T15:10:00.000Z",
-      "date": "25/12/2026",
-      "time": "12:50:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM",
-        "FHD STREAM",
-        "HD STREAM [BK["
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_127bef1c5778/streams",
-      "startLocal": "2026-12-25 18:50",
-      "startLocalIso": "2026-12-25T18:50:00",
-      "startLocalDate": "2026-12-25",
-      "startLocalTime": "18:50:00",
-      "endLocal": "2026-12-25 21:10",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel14.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/JUJUJUA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "FHD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8",
-          "headers": {
-            "Referer": "https://live.chuoichien.tv/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "HD STREAM [BK[",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live2.zktsva.app/live/289650.m3u8",
-          "headers": {
-            "Referer": "https://gavang33.live",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
         }
       ]
     },

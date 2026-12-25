@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T23:05:27.620Z",
+  "updatedAt": "2026-12-25T23:10:30.203Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 161,
   "counts": {
     "total": 80,
     "live": 2,
@@ -789,8 +789,12 @@
           "name": "PLAYZ TV HD",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/FRFRFR.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",
@@ -848,7 +852,8 @@
           "url": "http://193.47.62.55/hls/CCCC.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWlubmVzb3RhJTIwVGltYmVyd29sdmVzJTIwdnMlMjBPa2xhaG9tYSUyMENpdHklMjBUaHVuZGVy",
@@ -1138,7 +1143,8 @@
           "url": "http://193.47.62.55/hls/CCCC.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=R29sZGVuJTIwU3RhdGUlMjBXYXJyaW9ycyUyMHZzJTIwRGVudmVyJTIwTnVnZ2V0cw==",
@@ -4463,8 +4469,12 @@
           "name": "SD STREAM BK",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/FRFRFR.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=wwe%20vs%20wwe",
           "resolverKey": "playback_url",
@@ -4616,8 +4626,12 @@
           "name": "WWE SD",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/FRFRFR.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",

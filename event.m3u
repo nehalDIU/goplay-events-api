@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-25T05:00:46.491Z
+#EXT-X-UPDATED: 2026-12-25T05:05:28.811Z
 
 #EXTINF:-1 tvg-id="evt_a905d7b47cc6" tvg-name="[UPCOMING 2026-12-25 14:30] Mohammedan SC vs Chattogram City FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 14:30] Mohammedan SC vs Chattogram City FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -32,6 +32,10 @@ http://103.209.196.22:84/feed1001/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
+#EXTINF:-1 tvg-id="evt_127bef1c5778" tvg-name="[UPCOMING 2026-12-25 18:50] Al-Jazira vs Al-Dhafra - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 18:50] Al-Jazira vs Al-Dhafra - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_717f56e1fe78" tvg-name="[UPCOMING 2026-12-25 19:30] ONE - ONE PPV - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2026-12-25 19:30] ONE - ONE PPV - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-origin=https://amazon.com
@@ -50,6 +54,10 @@ https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_79eb10a46f3f" tvg-name="[UPCOMING 2026-12-25 21:35] Shabab Al-Ahli Dubai vs Al-Wahda FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 21:35] Shabab Al-Ahli Dubai vs Al-Wahda FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -214,6 +222,26 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[UPCOMING 2026-12-26 14:00] South Africa vs England - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 14:00] South Africa vs England - TAPMAD - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_5014ed792a1e" tvg-name="[UPCOMING 2026-12-26 14:30] Rahmatganj MFS vs Fortis FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 14:30] Rahmatganj MFS vs Fortis FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_9911b56d4f6c" tvg-name="[UPCOMING 2026-12-26 14:30] Fakirerpool Young Men's Club vs Brothers Union - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 14:30] Fakirerpool Young Men's Club vs Brothers Union - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_a5a445122a14" tvg-name="[UPCOMING 2026-12-26 14:30] City Club Dhaka vs Abahani Limited Dhaka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 14:30] City Club Dhaka vs Abahani Limited Dhaka - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_43a7d7de63ff" tvg-name="[UPCOMING 2026-12-26 14:30] Kirivong Soksen Chey vs ISI Dangkor Senchey FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/10741/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 14:30] Kirivong Soksen Chey vs ISI Dangkor Senchey FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_a039416c130b" tvg-name="[UPCOMING 2026-12-26 14:40] Western Sydney Wanderers vs Newcastle Jets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 14:40] Western Sydney Wanderers vs Newcastle Jets - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_bdbc2461ab73" tvg-name="[UPCOMING 2026-12-26 18:30] Bolton Wanderers vs Burnley - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 18:30] Bolton Wanderers vs Burnley - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

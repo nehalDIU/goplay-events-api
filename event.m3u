@@ -1,37 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-25T17:20:27.738Z
-
-#EXTINF:-1 tvg-id="evt_e55f943121f0" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_e55f943121f0" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
-
-#EXTINF:-1 tvg-id="evt_e55f943121f0" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.209.196.22:84/feed1001/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_e55f943121f0" tvg-name="[LIVE] D3 Trophy T20 - FANCODE [IND]" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_79eb10a46f3f" tvg-name="[LIVE] Shabab Al-Ahli Dubai vs Al-Wahda FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Shabab Al-Ahli Dubai vs Al-Wahda FC - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel20.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_79eb10a46f3f" tvg-name="[LIVE] Shabab Al-Ahli Dubai vs Al-Wahda FC - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Shabab Al-Ahli Dubai vs Al-Wahda FC - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/JUJUJUA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-25T17:35:36.653Z
 
 #EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -261,6 +230,24 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-referrer=https://stream04.xyz/libre/live1.php?stream=nba15
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba15/index.m3u8?token=6b51030a857e6df3ed2de942f8fe88fb4631acbc-41-1798162218-1798108218|Referer=https://stream04.xyz/libre/live1.php?stream=nba15&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_20ee7ae2bd6c" tvg-name="[UPCOMING 2026-12-26 12:30] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 12:30] D3 Trophy T20 - T SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_20ee7ae2bd6c" tvg-name="[UPCOMING 2026-12-26 12:30] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 12:30] D3 Trophy T20 - T SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+#EXTINF:-1 tvg-id="evt_20ee7ae2bd6c" tvg-name="[UPCOMING 2026-12-26 12:30] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 12:30] D3 Trophy T20 - T SPORTS FHD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_20ee7ae2bd6c" tvg-name="[UPCOMING 2026-12-26 12:30] D3 Trophy T20 - FANCODE [IND]" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 12:30] D3 Trophy T20 - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[UPCOMING 2026-12-26 14:00] South Africa vs England - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 14:00] South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

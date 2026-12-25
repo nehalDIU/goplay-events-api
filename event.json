@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:20:26.732Z",
+  "updatedAt": "2026-12-25T12:40:40.510Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 143,
@@ -1281,7 +1281,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=0 in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=0 in a WebView (This operation was aborted)"
         },
         {
           "index": 13,
@@ -1322,7 +1322,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=1 in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://august.ppvtv.icu/embed.html?match=c1auumh5&server=1 in a WebView (fetch failed)"
         }
       ]
     },

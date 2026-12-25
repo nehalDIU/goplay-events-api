@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-25T05:10:26.394Z
+#EXT-X-UPDATED: 2026-12-25T05:55:25.002Z
 
 #EXTINF:-1 tvg-id="evt_a905d7b47cc6" tvg-name="[UPCOMING 2026-12-25 14:30] Mohammedan SC vs Chattogram City FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 14:30] Mohammedan SC vs Chattogram City FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -54,6 +54,14 @@ https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d4e66e4d3434" tvg-name="[UPCOMING 2026-12-25 21:00] Al Ittifaq vs A'ali - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 21:00] Al Ittifaq vs A'ali - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_9d723dcd6fc9" tvg-name="[UPCOMING 2026-12-25 21:00] Manama vs Al Najma - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 21:00] Manama vs Al Najma - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_79eb10a46f3f" tvg-name="[UPCOMING 2026-12-25 21:35] Shabab Al-Ahli Dubai vs Al-Wahda FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-25 21:35] Shabab Al-Ahli Dubai vs Al-Wahda FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

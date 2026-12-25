@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:45:31.175Z",
+  "updatedAt": "2026-12-25T19:05:26.562Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 167,
@@ -358,7 +358,8 @@
         "NETFLIX HD",
         "NFL LIVE",
         "NETFLIX TV HD",
-        "LOW QUALITY"
+        "LOW QUALITY",
+        "BBC"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ca39fb24de2e/streams",
@@ -607,7 +608,7 @@
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://elif.eromaxe.com/zeynep/112ca56fg6hfert1",
+          "resolverUrl": "https://elif.eromaxe.com/",
           "resolverKey": "playback_url",
           "resolverMethod": "GET",
           "flags": {
@@ -616,7 +617,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://elif.eromaxe.com/zeynep/112ca56fg6hfert1 in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://elif.eromaxe.com/ in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
           "index": 13,
@@ -639,6 +640,25 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 14,
+          "name": "BBC",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://bosssports1090.com/player.php?source=https://997.zirvedesin253.lol/zirve/mono.m3u8&lang=en",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://bosssports1090.com/player.php?source=https://997.zirvedesin253.lol/zirve/mono.m3u8&lang=en in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },

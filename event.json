@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T19:05:26.562Z",
+  "updatedAt": "2026-12-25T19:20:30.905Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 167,
+  "playlistEntries": 168,
   "counts": {
     "total": 83,
     "live": 2,
@@ -346,7 +346,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "NETFLIX - AQ [Multi-Audio]",
+        "NETFLIX EN/DE/FR/POR - AQ",
+        "NETFLIX ES AQ",
         "TSN SPORTS AQ",
         "TSN SPORTS 3 AQ",
         "HD SERVER",
@@ -371,7 +372,7 @@
       "streams": [
         {
           "index": 1,
-          "name": "NETFLIX - AQ [Multi-Audio]",
+          "name": "NETFLIX EN/DE/FR/POR - AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd",
@@ -396,6 +397,31 @@
         },
         {
           "index": 2,
+          "name": "NETFLIX ES AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xlbird9clo/out/v1/9a2f3185534c484b8db3582d777b2efb/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "74c4cb6d4298eff6b20e9826097537d9:58f17e1af3bedbf08c1b9d5b21fa960a",
+            "kid": "74c4cb6d4298eff6b20e9826097537d9",
+            "key": "58f17e1af3bedbf08c1b9d5b21fa960a",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "TSN SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -420,7 +446,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "TSN SPORTS 3 AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -445,7 +471,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -465,7 +491,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "SERVER 2 HD",
           "type": "direct",
           "resolverType": "direct",
@@ -485,7 +511,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SERVER 3 HD",
           "type": "direct",
           "resolverType": "direct",
@@ -505,7 +531,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "SERVER 4 HD",
           "type": "direct",
           "resolverType": "direct",
@@ -525,7 +551,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -544,7 +570,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "NETFLIX FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -563,7 +589,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-25/gb-chi in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "NETFLIX HD",
           "type": "embed",
           "resolverType": "embed",
@@ -582,7 +608,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-25/gb-chi_540p in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 11,
+          "index": 12,
           "name": "NFL LIVE",
           "type": "embed",
           "resolverType": "embed",
@@ -601,7 +627,7 @@
           "error": "Embed page could not be extracted server-side; open https://embedcenter.st/embed/ch30.php in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 12,
+          "index": 13,
           "name": "NETFLIX TV HD",
           "type": "embed",
           "resolverType": "embed",
@@ -620,7 +646,7 @@
           "error": "Embed page could not be extracted server-side; open https://elif.eromaxe.com/ in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 13,
+          "index": 14,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -642,7 +668,7 @@
           "playable": true
         },
         {
-          "index": 14,
+          "index": 15,
           "name": "BBC",
           "type": "embed",
           "resolverType": "embed",

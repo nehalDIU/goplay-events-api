@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T15:40:36.935Z",
+  "updatedAt": "2026-12-25T15:55:23.322Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 143,
+  "playlistEntries": 144,
   "counts": {
     "total": 88,
     "live": 5,
@@ -515,8 +515,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live",
+        "SETANTA SPORTS RU AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_1699e0a36735/streams",
       "startLocal": "2026-12-25 23:00",
@@ -543,6 +546,24 @@
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SETANTA SPORTS RU AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": true,
+            "hasVpnDetection": true,
             "customUa": false
           },
           "playable": true

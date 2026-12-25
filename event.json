@@ -1,343 +1,17 @@
 {
-  "updatedAt": "2026-12-25T21:00:40.052Z",
+  "updatedAt": "2026-12-25T21:30:35.297Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 167,
+  "playlistEntries": 163,
   "counts": {
-    "total": 81,
+    "total": 80,
     "live": 2,
-    "upcoming": 64,
+    "upcoming": 63,
     "ended": 15,
     "unknown": 0
   },
-  "total": 66,
+  "total": 65,
   "events": [
-    {
-      "id": "evt_ca39fb24de2e",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NFL",
-      "teamA": "Chicago Bears",
-      "teamB": "Green Bay Packers",
-      "match": "Chicago Bears vs Green Bay Packers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4391/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4420/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "startTime": "2026-12-25T18:00:00.000Z",
-      "endTime": "2026-12-25T21:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-25T21:30:00.000Z",
-      "date": "25/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "NETFLIX EN/DE/FR/POR - AQ",
-        "NETFLIX ES AQ",
-        "TSN SPORTS AQ",
-        "TSN SPORTS 3 AQ",
-        "HD SERVER",
-        "SERVER 2 HD",
-        "SERVER 3 HD",
-        "SERVER 4 HD",
-        "PlayZTV Live",
-        "NETFLIX FHD",
-        "NETFLIX HD",
-        "NFL LIVE",
-        "LOW QUALITY"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ca39fb24de2e/streams",
-      "startLocal": "2026-12-26 00:00",
-      "startLocalIso": "2026-12-26T00:00:00",
-      "startLocalDate": "2026-12-26",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-26 03:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "NETFLIX EN/DE/FR/POR - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "46660163452187025df2db9c03034c22:4c7f3b53524c3822792ff50cf0a5f926",
-            "kid": "46660163452187025df2db9c03034c22",
-            "key": "4c7f3b53524c3822792ff50cf0a5f926",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "NETFLIX ES AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xlbird9clo/out/v1/9a2f3185534c484b8db3582d777b2efb/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "74c4cb6d4298eff6b20e9826097537d9:58f17e1af3bedbf08c1b9d5b21fa960a",
-            "kid": "74c4cb6d4298eff6b20e9826097537d9",
-            "key": "58f17e1af3bedbf08c1b9d5b21fa960a",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-            "kid": "14eeabf30c14b7fbf3008c03099ce011",
-            "key": "17d2ac8dbc5429bd70af3433aa12158d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "TSN SPORTS 3 AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-            "kid": "d3250252765347a0c2603c6cb4869f8c",
-            "key": "0c19319460da7e9ed816db46ce839b37",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63394/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "SERVER 2 HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63393/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "SERVER 3 HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63395/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "SERVER 4 HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
-        },
-        {
-          "index": 10,
-          "name": "NETFLIX FHD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-25/gb-chi",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-25/gb-chi in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 11,
-          "name": "NETFLIX HD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-25/gb-chi_540p",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-25/gb-chi_540p in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 12,
-          "name": "NFL LIVE",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://embedcenter.st/embed/ch30.php",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://embedcenter.st/embed/ch30.php in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 13,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/L000.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_1651b4d220ac",
       "category": "Basketball",
@@ -624,16 +298,20 @@
       "estimatedEndTime": "2026-12-26T01:00:00.000Z",
       "date": "25/12/2026",
       "time": "21:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "TSN SPORTS AQ",
         "TSN SPORTS 3 AQ",
-        "PLAYZTV Live [FHD]",
-        "SD STREAM"
+        "SPORTCAST - AQ",
+        "SERVER 1 HD",
+        "SERVER 2 HD",
+        "SERVER 3 HD",
+        "SERVER 4 HD",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6dc0d3b80cd6/streams",
@@ -695,26 +373,7 @@
         },
         {
           "index": 3,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-25/buf-den",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-25/buf-den in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
+          "name": "SPORTCAST - AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8",
@@ -722,6 +381,108 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "SERVER 2 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "SERVER 3 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "SERVER 4 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/L000.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,

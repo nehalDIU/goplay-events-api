@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:55:27.671Z",
+  "updatedAt": "2026-12-25T09:00:37.829Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 146,
@@ -36,8 +36,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "HD SERVER",
-        "TAPMAD - AQ"
+        "TAPMAD - AQ",
+        "HD SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a905d7b47cc6/streams",
@@ -49,14 +49,11 @@
       "streams": [
         {
           "index": 1,
-          "name": "HD SERVER",
+          "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -70,11 +67,14 @@
         },
         {
           "index": 2,
-          "name": "TAPMAD - AQ",
+          "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8",
-          "headers": {},
+          "url": "https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=7d7a6cd048245b413e2fd0e7240e42ba&wsABSTime=1798229157",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel3/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -112,8 +112,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "HD SERVER",
-        "TAPMAD - AQ"
+        "TAPMAD - AQ",
+        "HD SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_aadf2dfa6efe/streams",
@@ -125,14 +125,11 @@
       "streams": [
         {
           "index": 1,
-          "name": "HD SERVER",
+          "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -146,11 +143,14 @@
         },
         {
           "index": 2,
-          "name": "TAPMAD - AQ",
+          "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8",
-          "headers": {},
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel10.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -188,8 +188,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "HD SERVER",
-        "TAPMAD - AQ"
+        "TAPMAD - AQ",
+        "HD SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_61c3940c8060/streams",
@@ -201,14 +201,11 @@
       "streams": [
         {
           "index": 1,
-          "name": "HD SERVER",
+          "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
+          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -222,11 +219,14 @@
         },
         {
           "index": 2,
-          "name": "TAPMAD - AQ",
+          "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8",
-          "headers": {},
+          "url": "https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=fd63949be818c4477209be43412744b1&wsABSTime=1798229046",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel10/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

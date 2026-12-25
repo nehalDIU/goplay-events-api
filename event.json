@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T23:00:57.192Z",
+  "updatedAt": "2026-12-25T01:15:31.729Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 133,
+  "playlistEntries": 140,
   "counts": {
     "total": 99,
-    "live": 0,
-    "upcoming": 57,
+    "live": 1,
+    "upcoming": 56,
     "ended": 42,
     "unknown": 0
   },
@@ -30,19 +30,26 @@
       "estimatedEndTime": "2026-12-25T04:45:00.000Z",
       "date": "25/12/2026",
       "time": "01:15:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "TSN SPORTS - AQ",
-        "TSN 3 SPORTS FHD",
-        "TSN 4 SPORTS FHD",
-        "TSN 5 SPORTS FHD",
+        "TSN SPORTS 3 AQ",
+        "TSN SPORTS 4 AQ",
+        "TSN SPORTS 5 AQ",
         "SKY TOP EVENT",
+        "SporTV BR FHD",
+        "NFL PRIME HD",
         "PLAYZTV Live [FHD]",
-        "PlayZ TV Live"
+        "SERVER 1 HD",
+        "SERVER 2 HD",
+        "SERVER 3 HD",
+        "HD QUALITY",
+        "PlayZ TV Live",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_72d25eb33576/streams",
@@ -77,7 +84,7 @@
         },
         {
           "index": 2,
-          "name": "TSN 3 SPORTS FHD",
+          "name": "TSN SPORTS 3 AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
@@ -102,7 +109,7 @@
         },
         {
           "index": 3,
-          "name": "TSN 4 SPORTS FHD",
+          "name": "TSN SPORTS 4 AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
@@ -127,7 +134,7 @@
         },
         {
           "index": 4,
-          "name": "TSN 5 SPORTS FHD",
+          "name": "TSN SPORTS 5 AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
@@ -177,6 +184,51 @@
         },
         {
           "index": 6,
+          "name": "SporTV BR FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
+            "kid": "51c0ef23b17297e5c01cd7f36dd0a6ce",
+            "key": "8823f713ba6fdb9bbe0a2ad82d309a4b",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "NFL PRIME HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63390/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -195,7 +247,89 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-24/hou-phi in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 7,
+          "index": 9,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63386/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
+          "name": "SERVER 2 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63387/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 11,
+          "name": "SERVER 3 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63388/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 12,
+          "name": "HD QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/SZZZZX.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 13,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -206,6 +340,28 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGhpbGFkZWxwaGlhJTIwRWFnbGVzJTIwdnMlMjBIb3VzdG9uJTIwVGV4YW5z",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 14,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/SZZZZ.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

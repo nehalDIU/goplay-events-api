@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:10:30.950Z",
+  "updatedAt": "2026-12-25T18:25:26.760Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 165,
@@ -355,7 +355,8 @@
         "PlayZTV Live",
         "NETFLIX FHD",
         "NETFLIX HD",
-        "NFL LIVE"
+        "NFL LIVE",
+        "NETFLIX - HQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ca39fb24de2e/streams",
@@ -570,6 +571,25 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://embedcenter.st/embed/ch30.php in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 11,
+          "name": "NETFLIX - HQ",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://elif.eromaxe.com/zeynep/112ca56fg6hfert1",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://elif.eromaxe.com/zeynep/112ca56fg6hfert1 in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-25T16:45:32.639Z
+#EXT-X-UPDATED: 2026-12-25T17:00:39.469Z
 
 #EXTINF:-1 tvg-id="evt_e55f943121f0" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -19,25 +19,6 @@ http://103.209.196.22:84/feed1001/index.m3u8
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251688_english_hls_7c707bb04c63129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_717f56e1fe78" tvg-name="[LIVE] ONE - ONE PPV - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" group-title="Live Events - Mixed Martial Arts", [LIVE] ONE - ONE PPV - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTVLCOPT:http-origin=https://amazon.com
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|Origin=https://amazon.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-
-#EXTINF:-1 tvg-id="evt_717f56e1fe78" tvg-name="[LIVE] ONE - ONE FIGHT - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" group-title="Live Events - Mixed Martial Arts", [LIVE] ONE - ONE FIGHT - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="evt_717f56e1fe78" tvg-name="[LIVE] ONE - BEIN SPORTS AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" group-title="Live Events - Mixed Martial Arts", [LIVE] ONE - BEIN SPORTS AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_d4e66e4d3434" tvg-name="[LIVE] Al Ittifaq vs A'ali - BAHRAIN SPORTS" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [LIVE] Al Ittifaq vs A'ali - BAHRAIN SPORTS
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -82,41 +63,41 @@ https://live1080.nyxelledgepipeline.com/live/channel20.flv|Referer=https://xlz.d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/JUJUJUA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - TSN SPORTS AQ
+#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - TSN SPORTS 5 AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - TSN SPORTS 5 AQ
+#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - TSN SPORTS 5 AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - TSN SPORTS 5 AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - SKY SPORTS MIX DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - SKY SPORTS MIX DE AQ
+#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - SKY SPORTS MIX DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - SKY SPORTS MIX DE AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - SKY TOP EVENT DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - SKY TOP EVENT DE AQ
+#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - SKY TOP EVENT DE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - SKY TOP EVENT DE AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - NOVA SPORT CZ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - NOVA SPORT CZ AQ
+#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - NOVA SPORT CZ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - NOVA SPORT CZ AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-25 23:00] New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ
+#EXTINF:-1 tvg-id="evt_1699e0a36735" tvg-name="[LIVE] New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://hoast-plm.shop/playztv/links.php?id=setanta1.m3u8
 

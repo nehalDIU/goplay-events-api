@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T11:00:43.109Z
+#EXT-X-UPDATED: 2026-12-26T11:30:35.785Z
 
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -279,6 +279,10 @@ https://khala.futvivosk.com/global/disney7/index.m3u8?token=96b2497cde32baf8be1e
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_c4b9ae12c439" tvg-name="[UPCOMING 2026-12-26 21:00] Stoke City vs Wrexham - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Stoke City vs Wrexham - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_e928a623ae9d" tvg-name="[UPCOMING 2026-12-26 21:00] Peterborough United vs Wycombe Wanderers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 21:00] Peterborough United vs Wycombe Wanderers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

@@ -1,119 +1,17 @@
 {
-  "updatedAt": "2026-12-26T19:35:28.023Z",
+  "updatedAt": "2026-12-26T19:40:30.946Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 162,
+  "playlistEntries": 160,
   "counts": {
-    "total": 93,
-    "live": 8,
+    "total": 92,
+    "live": 7,
     "upcoming": 61,
     "ended": 24,
     "unknown": 0
   },
-  "total": 69,
+  "total": 68,
   "events": [
-    {
-      "id": "evt_83a96b121dd4",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "Twenty20 International Women",
-      "teamA": "South Africa Women",
-      "teamB": "India Women",
-      "match": "South Africa Women vs India Women",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/213118/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/213119/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
-      "startTime": "2026-12-26T16:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-27T16:00:00.000Z",
-      "date": "26/12/2026",
-      "time": "16:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "WILLOW - AQ",
-        "WILLOW S2 - AQ",
-        "A SPORTS - AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_83a96b121dd4/streams",
-      "startLocal": "2026-12-26 22:00",
-      "startLocalIso": "2026-12-26T22:00:00",
-      "startLocalDate": "2026-12-26",
-      "startLocalTime": "22:00:00",
-      "endLocal": "2026-12-27 22:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "WILLOW - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630",
-            "kid": "6aae9035faf4700825502bfc62710e91",
-            "key": "6a4bc098e43a930dee0dd1cd71fcb630",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "WILLOW S2 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630",
-            "kid": "6aae9035faf4700825502bfc62710e91",
-            "key": "6a4bc098e43a930dee0dd1cd71fcb630",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "A SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_c159793ae60a",
       "category": "American football",
@@ -1197,7 +1095,9 @@
       "streamNames": [
         "NBC SPORTS FHD",
         "Sky EPL DE - AQ",
-        "SKY TOP EVENT"
+        "SKY TOP EVENT",
+        "PlayZTV Live",
+        "HD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_68aa82f91270/streams",
@@ -1272,6 +1172,47 @@
             "key": "69d27c2c2b7de927d67aacc973259901",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 5,
+          "name": "HD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558720_gqzm.m3u8?auth_key=1798316289-0-0-8d54bfb872b2e21cbf3aae89ce6ad16b&token=118a8572edabb1b3&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

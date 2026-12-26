@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T20:00:38.092Z
+#EXT-X-UPDATED: 2026-12-26T20:05:31.015Z
 
 #EXTINF:-1 tvg-id="evt_c159793ae60a" tvg-name="[LIVE] Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -105,6 +105,13 @@ https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8|Referer=
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/CZZZAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
+#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - FUBO SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - FUBO SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - NBC SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - NBC SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -126,6 +133,23 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - FUBO SPORTS ALT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - FUBO SPORTS ALT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - MYCO - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - MYCO - AQ
+#EXTVLCOPT:http-referrer=https://myco.io/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8|Referer=https://myco.io/
+
+#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - NBC SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - NBC SPORTS HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63433/load-playlist-multi?|Referer=https://gooz.aapmains.net
+
 #EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - HD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -133,10 +157,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558720_gqzm.m3u8?auth_key=1798316289-0-0-8d54bfb872b2e21cbf3aae89ce6ad16b&token=118a8572edabb1b3&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - MYCO - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - MYCO - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
+#EXTINF:-1 tvg-id="evt_68aa82f91270" tvg-name="[LIVE] Newcastle United vs Manchester City - BeIN Arabic" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Manchester City - BeIN Arabic
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8|Referer=https://myco.io/
+https://20iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
 
 #EXTINF:-1 tvg-id="evt_d6b624cdb9a2" tvg-name="[UPCOMING 2026-12-27 02:30] Atlanta Hawks vs Charlotte Hornets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-27 02:30] Atlanta Hawks vs Charlotte Hornets - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -146,8 +169,10 @@ https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8|Referer=https://myco.i
 http://193.47.62.41/hls/CZZZAAQQA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_d9f2b2c4a99e" tvg-name="[UPCOMING 2026-12-27 02:30] North Carolina Tar Heels vs Illinois Fighting Illini - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-27 02:30] North Carolina Tar Heels vs Illinois Fighting Illini - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401874419
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://edge3.candyshop.st/live3/tv401874419/index.m3u8?st=a0skJtFk0YG1wGg4FZX1bQ&e=1798326005|Referer=https://xstream.st/livetv.php?stream=tv401874419&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_bfd43570ca21" tvg-name="[UPCOMING 2026-12-27 03:30] Indianapolis Colts vs Cincinnati Bengals - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-27 03:30] Indianapolis Colts vs Cincinnati Bengals - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

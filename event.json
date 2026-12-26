@@ -1,96 +1,17 @@
 {
-  "updatedAt": "2026-12-26T22:20:28.464Z",
+  "updatedAt": "2026-12-26T22:30:37.569Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 131,
+  "playlistEntries": 129,
   "counts": {
     "total": 84,
-    "live": 6,
+    "live": 5,
     "upcoming": 50,
-    "ended": 28,
+    "ended": 29,
     "unknown": 0
   },
-  "total": 56,
+  "total": 55,
   "events": [
-    {
-      "id": "evt_67402a634868",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "Pittsburgh Panthers",
-      "teamB": "James Madison Dukes",
-      "match": "Pittsburgh Panthers vs James Madison Dukes",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/47362/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/296503/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-26T19:00:00.000Z",
-      "endTime": "2026-12-26T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-26T22:30:00.000Z",
-      "date": "26/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PLAYZ TV",
-        "LOW QUALITY"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_67402a634868/streams",
-      "startLocal": "2026-12-27 01:00",
-      "startLocalIso": "2026-12-27T01:00:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-27 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PLAYZ TV",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/CZZZAA.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_d6b624cdb9a2",
       "category": "Basketball",

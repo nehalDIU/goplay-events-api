@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T16:30:38.085Z
+#EXT-X-UPDATED: 2026-12-26T16:35:25.905Z
 
 #EXTINF:-1 tvg-id="evt_49673b8ca336" tvg-name="[LIVE] Cardiff City vs Millwall - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Cardiff City vs Millwall - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -383,10 +383,6 @@ http://193.47.62.41/hls/KFFFAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - SKY CRICKET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - SKY CRICKET AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
 
 #EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

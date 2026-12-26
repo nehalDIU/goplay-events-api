@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T16:30:38.085Z",
+  "updatedAt": "2026-12-26T16:35:25.905Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 198,
+  "playlistEntries": 197,
   "counts": {
-    "total": 93,
+    "total": 91,
     "live": 17,
     "upcoming": 66,
-    "ended": 10,
+    "ended": 8,
     "unknown": 0
   },
   "total": 83,
@@ -2069,7 +2069,6 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "WILLOW - AQ",
-        "SKY CRICKET AQ",
         "WILLOW S2 - AQ",
         "A SPORTS - AQ"
       ],
@@ -2106,24 +2105,6 @@
         },
         {
           "index": 2,
-          "name": "SKY CRICKET AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2146,7 +2127,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 3,
           "name": "A SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",

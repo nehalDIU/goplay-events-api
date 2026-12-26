@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T01:15:34.396Z",
+  "updatedAt": "2026-12-26T02:45:25.896Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 145,
+  "playlistEntries": 149,
   "counts": {
     "total": 80,
     "live": 4,
@@ -36,12 +36,16 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "WILLOW - AQ",
         "TNT SPORTS - AQ",
         "FANCODE AQ",
+        "AUSTRALIA TV - AQ",
         "TAPMAD - AQ [50 FPS]",
         "WILLOW SPORTS AQ",
         "TEN SPORTS HD",
-        "PTV SPORTS HD"
+        "PTV SPORTS HD",
+        "FANCODE [IND]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_99b4406a6773/streams",
@@ -53,6 +57,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee",
+            "kid": "cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2",
+            "key": "29cbcb4fb22954deeda3b322f61b18ee",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "TNT SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -75,7 +102,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "FANCODE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -98,7 +125,25 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
+          "name": "AUSTRALIA TV - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__YRuqWGD2JLNsyJXB4qFbfNi57AFGAp39ADcjLirwX4hd6mPkbWEo6D7DVHfNvdyL3anVRGRNuXi/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=BC0C454A2E3E",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "TAPMAD - AQ [50 FPS]",
           "type": "direct",
           "resolverType": "direct",
@@ -118,7 +163,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "WILLOW SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -141,7 +186,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -159,11 +204,50 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.41/hls/FRFRFRa.m3u8",
           "headers": {},
           "drm": null,
           "resolverUrl": null,

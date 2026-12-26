@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:35:26.575Z",
+  "updatedAt": "2026-12-26T12:45:30.370Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 162,
@@ -857,8 +857,8 @@
       "time": "12:30:00",
       "status": "live",
       "isLive": true,
-      "isHot": false,
-      "priority": -1,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS AQ",

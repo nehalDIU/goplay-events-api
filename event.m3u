@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T08:00:42.152Z
+#EXT-X-UPDATED: 2026-12-26T08:25:24.252Z
 
 #EXTINF:-1 tvg-id="evt_20ee7ae2bd6c" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -101,6 +101,12 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[LIVE] South Africa vs England - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - TAPMAD - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_11a560cd371c" tvg-name="[LIVE] Hong Kong Eastern Long Lions vs Taoyuan Pilots - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Hong Kong Eastern Long Lions vs Taoyuan Pilots - BEIN SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_5014ed792a1e" tvg-name="[UPCOMING 2026-12-26 14:30] Rahmatganj MFS vs Fortis FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 14:30] Rahmatganj MFS vs Fortis FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -537,23 +543,13 @@ https://pl.playlist6.space/playlist/58315/simplefuturetower92/caxi|Referer=https
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_6b5a02d598fe" tvg-name="[UPCOMING 2026-12-29 07:00] WWE RAW - SD STREAM BK" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-29 07:00] WWE RAW - SD STREAM BK
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/FRFRFR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-id="evt_f48381d1ba46" tvg-name="[UPCOMING 2026-12-30 07:00] WWE NXT - HD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-30 07:00] WWE NXT - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 
 #EXTINF:-1 tvg-id="evt_f48381d1ba46" tvg-name="[UPCOMING 2026-12-30 07:00] WWE NXT - WWE SD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-30 07:00] WWE NXT - WWE SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/FRFRFR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_f48381d1ba46" tvg-name="[UPCOMING 2026-12-30 07:00] WWE NXT - NXT HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-30 07:00] WWE NXT - NXT HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls

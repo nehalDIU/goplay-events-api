@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T08:00:42.152Z",
+  "updatedAt": "2026-12-26T08:25:24.252Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 141,
   "counts": {
-    "total": 85,
-    "live": 3,
+    "total": 86,
+    "live": 4,
     "upcoming": 60,
     "ended": 22,
     "unknown": 0
   },
-  "total": 63,
+  "total": 64,
   "events": [
     {
       "id": "evt_20ee7ae2bd6c",
@@ -550,6 +550,65 @@
           "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "headers": {},
           "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_11a560cd371c",
+      "category": "Basketball",
+      "categoryLogo": "https://cat-logo.pages.dev/net.png",
+      "eventName": "East Asia Super League",
+      "teamA": "Hong Kong Eastern Long Lions",
+      "teamB": "Taoyuan Pilots",
+      "match": "Hong Kong Eastern Long Lions vs Taoyuan Pilots",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/286020/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/411504/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",
+      "startTime": "2026-12-26T08:10:00.000Z",
+      "endTime": "2026-12-26T11:10:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-26T11:10:00.000Z",
+      "date": "26/12/2026",
+      "time": "08:10:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "BEIN SPORTS AQ"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_11a560cd371c/streams",
+      "startLocal": "2026-12-26 14:10",
+      "startLocalIso": "2026-12-26T14:10:00",
+      "startLocalDate": "2026-12-26",
+      "startLocalTime": "14:10:00",
+      "endLocal": "2026-12-26 17:10",
+      "streams": [
+        {
+          "index": 1,
+          "name": "BEIN SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281",
+            "kid": "335dad778109954503dcbb21dc92015f",
+            "key": "24bfd75d436cbf73168a2a2dccd40281",
+            "type": "clearkey"
+          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -3916,12 +3975,8 @@
           "name": "SD STREAM BK",
           "type": "sp",
           "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/FRFRFR.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=wwe%20vs%20wwe",
           "resolverKey": "playback_url",
@@ -4073,12 +4128,8 @@
           "name": "WWE SD",
           "type": "sp",
           "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/FRFRFR.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",

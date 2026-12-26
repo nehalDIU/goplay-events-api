@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T20:15:28.843Z",
+  "updatedAt": "2026-12-26T20:20:31.712Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 152,
+  "playlistEntries": 153,
   "counts": {
-    "total": 90,
+    "total": 91,
     "live": 6,
-    "upcoming": 60,
+    "upcoming": 61,
     "ended": 24,
     "unknown": 0
   },
-  "total": 66,
+  "total": 67,
   "events": [
     {
       "id": "evt_c159793ae60a",
@@ -647,7 +647,8 @@
         "BeIN Arabic HD",
         "BeIN Arabic S3",
         "BeIN Arabic SD",
-        "LOW QUALITY"
+        "LOW QUALITY",
+        "PLAYZTV Live - HQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_68aa82f91270/streams",
@@ -962,6 +963,25 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 15,
+          "name": "PLAYZTV Live - HQ",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/pl/2026-12-26/new-mci",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-26/new-mci in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -1065,6 +1085,67 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Tm9ydGglMjBDYXJvbGluYSUyMFRhciUyMEhlZWxzJTIwdnMlMjBJbGxpbm9pcyUyMEZpZ2h0aW5nJTIwSWxsaW5p",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_377b5eec8261",
+      "category": "Hockey",
+      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
+      "eventName": "World Junior Ice Hockey Championships",
+      "teamA": "Sweden U20",
+      "teamB": "Finland U20",
+      "match": "Sweden U20 vs Finland U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+      "startTime": "2026-12-26T20:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-27T20:30:00.000Z",
+      "date": "26/12/2026",
+      "time": "20:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "FOCK SPORTSU"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_377b5eec8261/streams",
+      "startLocal": "2026-12-27 02:30",
+      "startLocalIso": "2026-12-27T02:30:00",
+      "startLocalDate": "2026-12-27",
+      "startLocalTime": "02:30:00",
+      "endLocal": "2026-12-28 02:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "FOCK SPORTSU",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+            "kid": "abc5b2883121012850ebda05b528c5ec",
+            "key": "e5250924f4b738905f7163a0134587a7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

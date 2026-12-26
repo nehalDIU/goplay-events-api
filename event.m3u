@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T10:20:32.359Z
+#EXT-X-UPDATED: 2026-12-26T10:40:31.331Z
 
 #EXTINF:-1 tvg-id="evt_20ee7ae2bd6c" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -96,12 +96,6 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc3172189_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="evt_11a560cd371c" tvg-name="[LIVE] Hong Kong Eastern Long Lions vs Taoyuan Pilots - BEIN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark" group-title="Live Events - Basketball", [LIVE] Hong Kong Eastern Long Lions vs Taoyuan Pilots - BEIN SPORTS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
 #EXTINF:-1 tvg-id="evt_5014ed792a1e" tvg-name="[LIVE] Rahmatganj MFS vs Fortis FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/13331/image/dark" group-title="Live Events - Football", [LIVE] Rahmatganj MFS vs Fortis FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false
@@ -147,8 +141,8 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 #EXTINF:-1 tvg-id="evt_c2f627850772" tvg-name="[LIVE] Perth Scorchers vs Melbourne Stars - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Perth Scorchers vs Melbourne Stars - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_c2f627850772" tvg-name="[LIVE] Perth Scorchers vs Melbourne Stars - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Perth Scorchers vs Melbourne Stars - FANCODE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -169,8 +163,8 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #EXTINF:-1 tvg-id="evt_c2f627850772" tvg-name="[LIVE] Perth Scorchers vs Melbourne Stars - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Perth Scorchers vs Melbourne Stars - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c183b682e506fb8d1b22cda9ea3f41b4:02588125b3b7f51492a4fc1592659305
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/gweo0mnz4r/out/v1/118fa41981c74ccd8ea82bf5df7ffd43/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_c2f627850772" tvg-name="[LIVE] Perth Scorchers vs Melbourne Stars - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Perth Scorchers vs Melbourne Stars - TAPMAD - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls

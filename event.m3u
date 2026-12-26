@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T16:55:28.540Z
+#EXT-X-UPDATED: 2026-12-26T17:00:50.436Z
 
 #EXTINF:-1 tvg-id="evt_49673b8ca336" tvg-name="[LIVE] Cardiff City vs Millwall - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Cardiff City vs Millwall - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -394,7 +394,13 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/a-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="evt_c159793ae60a" tvg-name="[UPCOMING 2026-12-26 23:00] Northwestern Wildcats vs Virginia Cavaliers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-26 23:00] Northwestern Wildcats vs Virginia Cavaliers - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_c159793ae60a" tvg-name="[LIVE] Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_c159793ae60a" tvg-name="[LIVE] Northwestern Wildcats vs Virginia Cavaliers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Northwestern Wildcats vs Virginia Cavaliers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -447,12 +453,11 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
-#EXTINF:-1 tvg-id="evt_7a88b45c053e" tvg-name="[UPCOMING 2026-12-26 23:30] Ospreys vs Scarlets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-26 23:30] Ospreys vs Scarlets - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/C666AAAAQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="evt_7a88b45c053e" tvg-name="[UPCOMING 2026-12-26 23:30] Ospreys vs Scarlets - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-26 23:30] Ospreys vs Scarlets - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_25ee8de2899e" tvg-name="[UPCOMING 2026-12-26 23:45] Kilmarnock vs Rangers - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-26 23:45] Kilmarnock vs Rangers - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

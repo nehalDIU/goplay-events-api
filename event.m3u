@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T15:25:30.321Z
+#EXT-X-UPDATED: 2026-12-26T16:00:43.616Z
 
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -413,9 +413,34 @@ http://193.47.62.55/hls/HUUUAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 #KODIPROP:inputstream.adaptive.license_key=61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7
 https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1320a1061a6b13199907503b2b7ee7a0144fa19b44128bf451a8e1190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353830422f43454e4378414c4c3a0001117000582034d640977774b8bea724d695ab6fc039de0c9f05daea8edd0300c1eefa03845f
 
-#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[UPCOMING 2026-12-26 22:00] South Africa Women vs India Women - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 22:00] South Africa Women vs India Women - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - SKY CRICKET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - SKY CRICKET AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+
+#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - A SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - A SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - HOTSTAR -IN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - HOTSTAR -IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-cookie=hdntl=exp=1798359545~acl=%2f*~id=b6f2603a78a2ac0e116d39bdce6978aa~data=hdntl~hmac=7e12e667914beda32f4568deb118ee4339f98d843e67a0b3c49693b6b11e0700
+#EXTVLCOPT:http-origin=https://www.hotstar.com
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie=hdntl=exp=1798359545~acl=%2f*~id=b6f2603a78a2ac0e116d39bdce6978aa~data=hdntl~hmac=7e12e667914beda32f4568deb118ee4339f98d843e67a0b3c49693b6b11e0700&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
 
 #EXTINF:-1 tvg-id="evt_47e9024f306e" tvg-name="[UPCOMING 2026-12-26 23:30] Sale Sharks vs Gloucester Rugby - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-26 23:30] Sale Sharks vs Gloucester Rugby - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -566,10 +591,11 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=71da734ec6840882af5b8ad6243fc4260820aa1b-e6-1798338608-1798284608|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/KFFFAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_60260755ed04" tvg-name="[UPCOMING 2026-12-27 19:30] Benetton Treviso vs Zebre Rugby - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 19:30] Benetton Treviso vs Zebre Rugby - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

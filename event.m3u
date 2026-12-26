@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T03:00:43.113Z
+#EXT-X-UPDATED: 2026-12-26T03:15:27.954Z
 
 #EXTINF:-1 tvg-id="evt_99b4406a6773" tvg-name="[LIVE] Australia vs New Zealand - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -52,37 +52,6 @@ https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_
 #EXTINF:-1 tvg-id="evt_99b4406a6773" tvg-name="[LIVE] Australia vs New Zealand - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - SD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/FRFRFRa.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - WWE LIVE FHD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - WWE LIVE FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - NETFLIX FHD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - NETFLIX FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - SMACKDOWN HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - SMACKDOWN HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - NETFLIX HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - NETFLIX HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - SMACKDOWN SD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - SMACKDOWN SD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - NETFLIX SD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - NETFLIX SD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
-
-#EXTINF:-1 tvg-id="evt_3cf168c58a97" tvg-name="[LIVE] SmackDown - PLAYZ TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [LIVE] SmackDown - PLAYZ TV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/FRFRFR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_1c8c5a29e5cf" tvg-name="[LIVE] Minnesota Timberwolves vs Oklahoma City Thunder - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Minnesota Timberwolves vs Oklahoma City Thunder - PlayZ TV Live
 #EXTVLCOPT:http-referrer=https://sportslivenow.top/

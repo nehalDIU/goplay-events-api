@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T07:05:31.392Z",
+  "updatedAt": "2026-12-26T07:50:26.928Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 140,
+  "playlistEntries": 141,
   "counts": {
     "total": 85,
     "live": 3,
@@ -410,7 +410,8 @@
         "PTV SPORTS HD",
         "TEN SPORTS HD",
         "SandBrix - HD",
-        "FOX CRICKET FHD"
+        "FOX CRICKET FHD",
+        "FANCODE [IND]"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6b306b35190c/streams",
@@ -619,6 +620,27 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
+        },
+        {
+          "index": 11,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

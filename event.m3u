@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T07:05:31.392Z
+#EXT-X-UPDATED: 2026-12-26T07:50:26.928Z
 
 #EXTINF:-1 tvg-id="evt_99b4406a6773" tvg-name="[LIVE] Australia vs New Zealand - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -114,6 +114,12 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="evt_6b306b35190c" tvg-name="[LIVE] Sydney Sixers vs Brisbane Heat - SandBrix - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Brisbane Heat - SandBrix - HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 tvg-id="evt_6b306b35190c" tvg-name="[LIVE] Sydney Sixers vs Brisbane Heat - FANCODE [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Sixers vs Brisbane Heat - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://in-mc-vod.fancode.com/mumbai/4251278_english_hls_681266424990356_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[UPCOMING 2026-12-26 14:00] South Africa vs England - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-26 14:00] South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

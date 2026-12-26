@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T15:00:42.390Z",
+  "updatedAt": "2026-12-26T15:05:27.402Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 169,
   "counts": {
     "total": 81,
-    "live": 18,
-    "upcoming": 39,
+    "live": 19,
+    "upcoming": 38,
     "ended": 24,
     "unknown": 0
   },
@@ -791,6 +791,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
         "HD SERVER",
         "SD STREAM"
       ],
@@ -804,6 +805,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0kuzxm1ota/out/v1/dce7c73b6e74427181bf7ca3580a8045/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "695142c933df9955483e85ffc8793c02:296ce53977fe3bc8e81d0bf08d299f0a",
+            "kid": "695142c933df9955483e85ffc8793c02",
+            "key": "296ce53977fe3bc8e81d0bf08d299f0a",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -825,7 +849,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -975,6 +999,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
         "HD SERVER",
         "HD SERVER",
         "SD STREAM"
@@ -989,6 +1014,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8pp9irotet/out/v1/cb2daedb3b0545afa81b7b27643d3758/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "2effd0f2277f5c7df0c163851a9a08a0:924c9ede09c42f89f7be983537c0baf3",
+            "kid": "2effd0f2277f5c7df0c163851a9a08a0",
+            "key": "924c9ede09c42f89f7be983537c0baf3",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1010,7 +1058,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1031,7 +1079,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1181,7 +1229,10 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "HD SERVER"
+        "PARAMOUNT+ - AQ",
+        "PlayZ TV LIVE",
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_1f5f1315150d/streams",
@@ -1193,6 +1244,47 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66apoltmxx/out/v1/49b57b578ede4a30bf60dde4029d341f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d690d63f40b834085d1fb43b3473bc5a:491a1d81299c05bede528fb4e27f4d41",
+            "kid": "d690d63f40b834085d1fb43b3473bc5a",
+            "key": "491a1d81299c05bede528fb4e27f4d41",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "PlayZ TV LIVE",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563779_gqzm.m3u8?auth_key=1798297866-0-0-50918cc615a00a3b910f408158acae83&token=a2206124247d9619&device=4&platform=rrty",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1200,6 +1292,28 @@
           "headers": {
             "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false",
             "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/ORRRAA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,
@@ -1238,6 +1352,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS - AQ",
+        "PARAMOUNT+ - AQ",
         "BeIN sports",
         "HD STREAM",
         "HD SERVER",
@@ -1253,6 +1369,52 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ybshfot6my/out/v1/52c57ce3836e424586019399509bcc14/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "9f02dd497f6e9000b8b3071ac67a4569:7f17f32cce1c034c543894fe57f3e0cf",
+            "kid": "9f02dd497f6e9000b8b3071ac67a4569",
+            "key": "7f17f32cce1c034c543894fe57f3e0cf",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0yj34fcf1z/out/v1/9ce3b61d85554af1b728b379a7c380b8/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "2d3233004eae0b1f37014361c91e3fab:913d93a33feea22e91a67f2561540cf1",
+            "kid": "2d3233004eae0b1f37014361c91e3fab",
+            "key": "913d93a33feea22e91a67f2561540cf1",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "BeIN sports",
           "type": "direct",
           "resolverType": "direct",
@@ -1275,7 +1437,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "HD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1297,7 +1459,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1318,7 +1480,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1468,6 +1630,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
         "HD STREAM",
         "HD SERVER",
         "SD STREAM"
@@ -1482,6 +1645,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dyexo9ib30/out/v1/df95e8d911614b95a2ef6d0d9295c43c/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "18f0f873aee3e0816f0eb6f89ab568c8:65174435c327b22e4bf05f96a0a854b4",
+            "kid": "18f0f873aee3e0816f0eb6f89ab568c8",
+            "key": "65174435c327b22e4bf05f96a0a854b4",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1503,7 +1689,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1524,7 +1710,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1840,6 +2026,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS - AQ",
+        "SKY SPORT PL - AQ",
         "PlayZTV Live",
         "HD SERVER",
         "LOW SERVER"
@@ -1877,6 +2064,29 @@
         },
         {
           "index": 2,
+          "name": "SKY SPORT PL - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757",
+            "kid": "8cd50695fb14e27dfd8908637f1da467",
+            "key": "2bbe80619ec5e303ef1b79781bf3b757",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1895,7 +2105,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1913,7 +2123,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2160,8 +2370,8 @@
       "estimatedEndTime": "2026-12-26T18:05:00.000Z",
       "date": "26/12/2026",
       "time": "15:05:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

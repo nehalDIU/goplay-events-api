@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T12:30:35.890Z",
+  "updatedAt": "2026-12-26T12:35:26.575Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 161,
+  "playlistEntries": 162,
   "counts": {
     "total": 86,
     "live": 6,
@@ -629,6 +629,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
         "HD QUALITY",
         "LOW QUALITY"
       ],
@@ -642,6 +643,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bzagxy80be/out/v1/eb6c7ad097144b529152576ff7077457/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "957c5dc5a71853cefbebc36c066c4acb:37ba19f7329c1f8a870b62f582eb1148",
+            "kid": "957c5dc5a71853cefbebc36c066c4acb",
+            "key": "37ba19f7329c1f8a870b62f582eb1148",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -663,7 +687,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -837,11 +861,11 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "FUBO SPORTS FHD",
+        "FUBO SPORTS AQ",
         "TNT SPORTS - AQ",
         "Sky PL DE - AQ",
-        "SKY SPORTS FHD",
-        "PlayZ TV TV+ HD",
+        "SKY SPORTS AQ",
+        "PlayZ TV HD",
         "HD QUALITY",
         "LOW QUALITY"
       ],
@@ -855,7 +879,7 @@
       "streams": [
         {
           "index": 1,
-          "name": "FUBO SPORTS FHD",
+          "name": "FUBO SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
@@ -928,7 +952,7 @@
         },
         {
           "index": 4,
-          "name": "SKY SPORTS FHD",
+          "name": "SKY SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=",
@@ -948,7 +972,7 @@
         },
         {
           "index": 5,
-          "name": "PlayZ TV TV+ HD",
+          "name": "PlayZ TV HD",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://chatgpt.hereisman.net/playlist/63419/load-playlist-multi?",

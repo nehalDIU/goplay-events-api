@@ -1,356 +1,17 @@
 {
-  "updatedAt": "2026-12-26T20:20:31.712Z",
+  "updatedAt": "2026-12-26T20:30:38.075Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 153,
+  "playlistEntries": 143,
   "counts": {
     "total": 91,
     "live": 6,
-    "upcoming": 61,
-    "ended": 24,
+    "upcoming": 58,
+    "ended": 27,
     "unknown": 0
   },
-  "total": 67,
+  "total": 64,
   "events": [
-    {
-      "id": "evt_c159793ae60a",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "Northwestern Wildcats",
-      "teamB": "Virginia Cavaliers",
-      "match": "Northwestern Wildcats vs Virginia Cavaliers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4366/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/61356/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-26T17:00:00.000Z",
-      "endTime": "2026-12-26T20:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-26T20:30:00.000Z",
-      "date": "26/12/2026",
-      "time": "17:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS AQ",
-        "SERVER 1 HD",
-        "SERVER 2 HD",
-        "LOW QUALITY"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c159793ae60a/streams",
-      "startLocal": "2026-12-26 23:00",
-      "startLocalIso": "2026-12-26T23:00:00",
-      "startLocalDate": "2026-12-26",
-      "startLocalTime": "23:00:00",
-      "endLocal": "2026-12-27 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62",
-            "kid": "66e14add60c30be992503fa9a0ae5e20",
-            "key": "8c736ae52ce3cab1e918d5f9e8ed6c62",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SERVER 1 HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SERVER 2 HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/C666A.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_47e9024f306e",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "Prem Rugby",
-      "teamA": "Sale Sharks",
-      "teamB": "Gloucester Rugby",
-      "match": "Sale Sharks vs Gloucester Rugby",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4195/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4202/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-      "startTime": "2026-12-26T17:30:00.000Z",
-      "endTime": "2026-12-26T20:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-26T20:30:00.000Z",
-      "date": "26/12/2026",
-      "time": "17:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS AQ",
-        "FLO SPORTS AQ",
-        "NOVA SPORT CZ AQ",
-        "STAN SPORTS AQ (AUS)",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_47e9024f306e/streams",
-      "startLocal": "2026-12-26 23:30",
-      "startLocalIso": "2026-12-26T23:30:00",
-      "startLocalDate": "2026-12-26",
-      "startLocalTime": "23:30:00",
-      "endLocal": "2026-12-27 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FLO SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc",
-            "kid": "7b87c59bba50e62ca4fef8ba2f79b99a",
-            "key": "417b7577df2477d1842a4bb9eee852bc",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "NOVA SPORT CZ AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "STAN SPORTS AQ (AUS)",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://akalive.stan.video/out/v1/live/live-7472594B/CENCxALL/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b3000e0061a6b2ff9d80750aabfe53446694b72a42804539fa6f345190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353934422f43454e4378414c4c3a0001117000582075868f8beb012e5d4e6e2401752a4e78b9e74dd53e6806ffee0b237b2e51dc4e"
-          },
-          "drm": {
-            "raw": "5566375f7cb73f81b3163664b8e97309:c9d4e37ca8e47797203ba0ed94fc1bb2",
-            "kid": "5566375f7cb73f81b3163664b8e97309",
-            "key": "c9d4e37ca8e47797203ba0ed94fc1bb2",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/KFFFAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_7a88b45c053e",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "United Rugby Championship",
-      "teamA": "Ospreys",
-      "teamB": "Scarlets",
-      "match": "Ospreys vs Scarlets",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/8082/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4205/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-      "startTime": "2026-12-26T17:30:00.000Z",
-      "endTime": "2026-12-26T20:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-26T20:30:00.000Z",
-      "date": "26/12/2026",
-      "time": "17:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PREMIER SPORTS AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7a88b45c053e/streams",
-      "startLocal": "2026-12-26 23:30",
-      "startLocalIso": "2026-12-26T23:30:00",
-      "startLocalDate": "2026-12-26",
-      "startLocalTime": "23:30:00",
-      "endLocal": "2026-12-27 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PREMIER SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-            "kid": "1a5df53609ebc9857898c490f4724918",
-            "key": "77f62980d582ec541280796acf8b2d19",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_5c99a86b626b",
       "category": "Basketball",
@@ -1003,8 +664,8 @@
       "estimatedEndTime": "2026-12-26T23:30:00.000Z",
       "date": "26/12/2026",
       "time": "20:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -1059,8 +720,8 @@
       "estimatedEndTime": "2026-12-27T00:00:00.000Z",
       "date": "26/12/2026",
       "time": "20:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -1114,8 +775,8 @@
       "estimatedEndTime": "2026-12-27T20:30:00.000Z",
       "date": "26/12/2026",
       "time": "20:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

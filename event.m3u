@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T16:35:25.905Z
+#EXT-X-UPDATED: 2026-12-26T16:45:30.789Z
 
 #EXTINF:-1 tvg-id="evt_49673b8ca336" tvg-name="[LIVE] Cardiff City vs Millwall - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Cardiff City vs Millwall - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -753,6 +753,14 @@ http://193.47.62.41/hls/KFFFAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=htt
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_5b4ff239173f" tvg-name="[UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Coventry City vs Chelsea - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_9f82db052095" tvg-name="[UPCOMING 2026-12-27 21:30] Santa Clara vs CF Estrela Amadora - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:30] Santa Clara vs CF Estrela Amadora - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T09:30:48.155Z",
+  "updatedAt": "2026-12-26T09:35:27.510Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 152,
   "counts": {
     "total": 86,
     "live": 8,
@@ -152,8 +152,6 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "WILLOW - AQ",
-        "FANCODE - AQ",
-        "SKY CRICKET - AQ",
         "WILLOW S2 - AQ",
         "TAPMAD - AQ",
         "EUROSPORT EN AQ",
@@ -176,12 +174,12 @@
           "name": "WILLOW - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c",
-            "kid": "bf4289be24564a98c56b96a3df4a9a3b",
-            "key": "6483198812cc20841dfcf6381f97da3c",
+            "raw": "be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39",
+            "kid": "be9191d8038f8ef950d321b2e66b8ff4",
+            "key": "50b3249bc78bf3e3e12cad256dd32a39",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -196,17 +194,15 @@
         },
         {
           "index": 2,
-          "name": "FANCODE - AQ",
+          "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd",
+          "headers": {},
           "drm": {
-            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-            "kid": "59410808ba6e9198106152d447b84b3b",
-            "key": "06cdafdbc983147a5e19f6f3fac21e47",
+            "raw": "be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39",
+            "kid": "be9191d8038f8ef950d321b2e66b8ff4",
+            "key": "50b3249bc78bf3e3e12cad256dd32a39",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -221,49 +217,6 @@
         },
         {
           "index": 3,
-          "name": "SKY CRICKET - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "headers": {
-            "User-Agent": "Mozilla"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "WILLOW S2 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c",
-            "kid": "bf4289be24564a98c56b96a3df4a9a3b",
-            "key": "6483198812cc20841dfcf6381f97da3c",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -281,7 +234,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 4,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -299,7 +252,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 5,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -317,7 +270,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 6,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -335,7 +288,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 7,
           "name": "SandBrix - HD",
           "type": "direct",
           "resolverType": "direct",
@@ -353,7 +306,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 8,
           "name": "FOX CRICKET FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -372,7 +325,7 @@
           "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
         },
         {
-          "index": 11,
+          "index": 9,
           "name": "FANCODE [IND]",
           "type": "direct",
           "resolverType": "direct",

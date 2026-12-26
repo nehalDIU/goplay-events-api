@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T19:05:26.953Z",
+  "updatedAt": "2026-12-26T19:10:31.113Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 162,
   "counts": {
     "total": 93,
     "live": 8,
@@ -1114,8 +1114,11 @@
       "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PLAYZ TV",
+        "LOW QUALITY"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_67402a634868/streams",
       "startLocal": "2026-12-27 01:00",
@@ -1126,16 +1129,37 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://candyshop.st/live3/tv401874418/index.m3u8?st=dokJbDXPEkrxJE363hZIzA&e=1798321119",
+          "name": "PLAYZ TV",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8",
           "headers": {
-            "Referer": "https://xstream.st/livetv.php?stream=tv401874418",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "https://gooz.aapmains.net"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGl0dHNidXJnaCUyMFBhbnRoZXJzJTIwdnMlMjBKYW1lcyUyME1hZGlzb24lMjBEdWtlcw==",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.41/hls/CZZZAA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1171,8 +1195,9 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "Sky PL DE - AQ",
-        "SKY SPORTS PL - AQ"
+        "NBC SPORTS FHD",
+        "Sky EPL DE - AQ",
+        "SKY TOP EVENT"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_68aa82f91270/streams",
@@ -1184,7 +1209,32 @@
       "streams": [
         {
           "index": 1,
-          "name": "Sky PL DE - AQ",
+          "name": "NBC SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
+            "kid": "36a385124dcdfb2f0969935065e03afa",
+            "key": "ccecd65514dff22eae493b975ccf9a9e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "Sky EPL DE - AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
@@ -1208,13 +1258,20 @@
           "playable": true
         },
         {
-          "index": 2,
-          "name": "SKY SPORTS PL - AQ",
+          "index": 3,
+          "name": "SKY TOP EVENT",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-          "headers": {},
-          "drm": null,
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+            "kid": "368bd4ebe301406897324bc777650411",
+            "key": "69d27c2c2b7de927d67aacc973259901",
+            "type": "clearkey"
+          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

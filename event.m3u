@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T17:55:25.898Z
+#EXT-X-UPDATED: 2026-12-26T18:00:39.991Z
 
 #EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -72,14 +72,21 @@ https://akalive.stan.video/out/v1/live/live-7472594B/CENCxALL/timeline.mpd|commo
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/KFFFAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - FUBO SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - FUBO SPORTS FHD
+#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - PEACOCK TV AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - PEACOCK TV AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=74e5cb24fb96d98fb6b4fc5e1de72625:a5002fa8b21e919af088e5dd7ef46673
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ifehrc2frr/out/v1/eef733db54a04501bfb1553242bb4fb1/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - FUBO SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - FUBO SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - NBC SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - NBC SPORTS FHD
+#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - NBC SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - NBC SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -108,6 +115,11 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eX
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63424/load-playlist-multi?|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - SKY SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - SKY SPORTS HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63427/load-playlist-multi?|Referer=https://gooz.aapmains.net
 
 #EXTINF:-1 tvg-id="evt_f839837db4a7" tvg-name="[LIVE] Hull City vs Liverpool FC - HD QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Liverpool FC - HD QUALITY
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -165,15 +177,30 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4557672_gqzm.m3u8?auth_key=1798309123-0-
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/C666AAAAQQQA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[UPCOMING 2026-12-27 00:00] Washington Wizards vs Portland Trail Blazers - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-27 00:00] Washington Wizards vs Portland Trail Blazers - SERVER 1 HD
+#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[LIVE] Washington Wizards vs Portland Trail Blazers - NBA BLAZER AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Washington Wizards vs Portland Trail Blazers - NBA BLAZER AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://digitalstream.nba.com/s/q/iq__zYVpweFQ48ZXrVSNHRypmaoLHPX/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[LIVE] Washington Wizards vs Portland Trail Blazers - NBA WIZERDS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Washington Wizards vs Portland Trail Blazers - NBA WIZERDS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://digitalstream.nba.com/s/q/iq__2RrMEQwWWjkMpH2iA3Uew4sYMTAm/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[LIVE] Washington Wizards vs Portland Trail Blazers - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Washington Wizards vs Portland Trail Blazers - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63425/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
 
-#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[UPCOMING 2026-12-27 00:00] Washington Wizards vs Portland Trail Blazers - SERVER 2 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-27 00:00] Washington Wizards vs Portland Trail Blazers - SERVER 2 HD
+#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[LIVE] Washington Wizards vs Portland Trail Blazers - SERVER 2 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Washington Wizards vs Portland Trail Blazers - SERVER 2 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63426/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_5c99a86b626b" tvg-name="[LIVE] Washington Wizards vs Portland Trail Blazers - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Washington Wizards vs Portland Trail Blazers - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.41/hls/CZZZ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_67402a634868" tvg-name="[UPCOMING 2026-12-27 01:00] Pittsburgh Panthers vs James Madison Dukes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-27 01:00] Pittsburgh Panthers vs James Madison Dukes - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

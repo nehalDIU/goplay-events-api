@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T16:15:31.756Z
+#EXT-X-UPDATED: 2026-12-26T16:20:29.234Z
 
 #EXTINF:-1 tvg-id="evt_cf2a7b33db53" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -268,6 +268,13 @@ http://live-tv-albasha.site:2082/live/00000/00000/94.ts
 #KODIPROP:inputstream.adaptive.license_key=3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[LIVE] Tottenham Hotspur vs Bournemouth - PEACOCK TV FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Bournemouth - PEACOCK TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3f60c7d16722477ea30e2c06e2a6dbb4:3ce4b95b20bddf489fa3132865569c80
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t7ddarghv8/out/v1/74c3d94f99d5471bab0dd3017b28b9bf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[LIVE] Tottenham Hotspur vs Bournemouth - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Bournemouth - HD SERVER
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558722_gqzm.m3u8?auth_key=1798297487-0-0-6ffa9132cc0b2e3520beab25bf6716a4&token=3f55d82f954ff476&device=4&platform=rrty
@@ -288,6 +295,13 @@ http://live-tv-albasha.site:2082/live/00000/00000/88.ts
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59wbkak6fy/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_dbac8ce907c7" tvg-name="[LIVE] Ipswich Town vs Brentford - PEACOCK TV FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Brentford - PEACOCK TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=775ccd983d9c9836c098f487dea72059:e20cae91a855a9ecf63cde1428d76d34
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yyfh2mu9c1/out/v1/1825c3132a584ed993356719bf603022/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_dbac8ce907c7" tvg-name="[LIVE] Ipswich Town vs Brentford - SKY SPORT PL - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Brentford - SKY SPORT PL - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -315,6 +329,13 @@ http://live-tv-albasha.site:2082/live/00000/00000/97.ts
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_76d896957c90" tvg-name="[LIVE] Fulham vs Brighton & Hove Albion - PEACOCK TV FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Brighton & Hove Albion - PEACOCK TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9c3bc2e311f400ae8b6810080765bc26:09d3d16d53951a942a898194e921b507
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5rs6kaxieu/out/v1/5939bddb7f5e485e900dd400ef29169d/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_76d896957c90" tvg-name="[LIVE] Fulham vs Brighton & Hove Albion - SKY SPORT DE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Brighton & Hove Albion - SKY SPORT DE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -394,23 +415,6 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - A SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - A SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/a-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - HOTSTAR -IN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - HOTSTAR -IN
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-cookie=hdntl=exp=1798359545~acl=%2f*~id=b6f2603a78a2ac0e116d39bdce6978aa~data=hdntl~hmac=7e12e667914beda32f4568deb118ee4339f98d843e67a0b3c49693b6b11e0700
-#EXTVLCOPT:http-origin=https://www.hotstar.com
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
-https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd|Cookie=hdntl=exp=1798359545~acl=%2f*~id=b6f2603a78a2ac0e116d39bdce6978aa~data=hdntl~hmac=7e12e667914beda32f4568deb118ee4339f98d843e67a0b3c49693b6b11e0700&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
-#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - HOTSTAR HIN - IN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - HOTSTAR HIN - IN
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384961~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=SatED4h4fCm5yikVzUz7Ih-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=d94d2de84ea6886e72833fbdd34cbcd66e3aeb68fcb71cb2910051a106cc9050
-
-#EXTINF:-1 tvg-id="evt_83a96b121dd4" tvg-name="[LIVE] South Africa Women vs India Women - HOTSTAR ENG - IN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - HOTSTAR ENG - IN
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384893~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=7kRmOrhnKFI3xMJ7ld28zH-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=11cfeb0722398df1491e4b5a771c8705f46194722beafabe10212a14a1aacb49
 
 #EXTINF:-1 tvg-id="evt_c159793ae60a" tvg-name="[UPCOMING 2026-12-26 23:00] Northwestern Wildcats vs Virginia Cavaliers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-26 23:00] Northwestern Wildcats vs Virginia Cavaliers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -675,6 +679,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba8/index.m3u8?token=6b95ba20549e7e0521235c3b5c3ac8ad23f0e45f-71-1798338612-1798284612|Referer=https://streamxhd1.com/live1.php?stream=nba8&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_0f7cc2ddc92d" tvg-name="[UPCOMING 2026-12-27 13:00] Melbourne City vs Auckland FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 13:00] Melbourne City vs Auckland FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[UPCOMING 2026-12-27 14:00] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 14:00] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-26T16:15:31.756Z",
+  "updatedAt": "2026-12-26T16:20:29.234Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 193,
+  "playlistEntries": 194,
   "counts": {
-    "total": 95,
+    "total": 96,
     "live": 18,
-    "upcoming": 64,
+    "upcoming": 65,
     "ended": 13,
     "unknown": 0
   },
-  "total": 82,
+  "total": 83,
   "events": [
     {
       "id": "evt_cf2a7b33db53",
@@ -1420,6 +1420,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS - AQ",
+        "PEACOCK TV FHD",
         "PlayZTV Live",
         "HD SERVER",
         "LOW SERVER",
@@ -1458,6 +1459,31 @@
         },
         {
           "index": 2,
+          "name": "PEACOCK TV FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t7ddarghv8/out/v1/74c3d94f99d5471bab0dd3017b28b9bf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "3f60c7d16722477ea30e2c06e2a6dbb4:3ce4b95b20bddf489fa3132865569c80",
+            "kid": "3f60c7d16722477ea30e2c06e2a6dbb4",
+            "key": "3ce4b95b20bddf489fa3132865569c80",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1476,7 +1502,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1494,7 +1520,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1516,7 +1542,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1560,6 +1586,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS - AQ",
+        "PEACOCK TV FHD",
         "SKY SPORT PL - AQ",
         "PlayZTV Live",
         "HD SERVER",
@@ -1599,6 +1626,31 @@
         },
         {
           "index": 2,
+          "name": "PEACOCK TV FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yyfh2mu9c1/out/v1/1825c3132a584ed993356719bf603022/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "775ccd983d9c9836c098f487dea72059:e20cae91a855a9ecf63cde1428d76d34",
+            "kid": "775ccd983d9c9836c098f487dea72059",
+            "key": "e20cae91a855a9ecf63cde1428d76d34",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SKY SPORT PL - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1621,7 +1673,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1640,7 +1692,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1658,7 +1710,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1680,7 +1732,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "ARABIA",
           "type": "direct",
           "resolverType": "direct",
@@ -1724,6 +1776,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS - AQ",
+        "PEACOCK TV FHD",
         "SKY SPORT DE - AQ",
         "PlayZTV Live",
         "HD SERVER",
@@ -1763,6 +1816,31 @@
         },
         {
           "index": 2,
+          "name": "PEACOCK TV FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5rs6kaxieu/out/v1/5939bddb7f5e485e900dd400ef29169d/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "9c3bc2e311f400ae8b6810080765bc26:09d3d16d53951a942a898194e921b507",
+            "kid": "9c3bc2e311f400ae8b6810080765bc26",
+            "key": "09d3d16d53951a942a898194e921b507",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SKY SPORT DE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1787,7 +1865,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1806,7 +1884,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1824,7 +1902,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "LOW SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1846,7 +1924,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "ARABIA",
           "type": "direct",
           "resolverType": "direct",
@@ -2107,10 +2185,7 @@
         "WILLOW - AQ",
         "SKY CRICKET AQ",
         "WILLOW S2 - AQ",
-        "A SPORTS - AQ",
-        "HOTSTAR -IN",
-        "HOTSTAR HIN - IN",
-        "HOTSTAR ENG - IN"
+        "A SPORTS - AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_83a96b121dd4/streams",
@@ -2190,69 +2265,6 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HOTSTAR -IN",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd",
-          "headers": {
-            "Cookie": "hdntl=exp=1798359545~acl=%2f*~id=b6f2603a78a2ac0e116d39bdce6978aa~data=hdntl~hmac=7e12e667914beda32f4568deb118ee4339f98d843e67a0b3c49693b6b11e0700",
-            "Referer": "https://www.hotstar.com/",
-            "Origin": "https://www.hotstar.com"
-          },
-          "drm": {
-            "raw": "f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb",
-            "kid": "f718ac1c70414b7ead6ebffa05fa0000",
-            "key": "7b3a3cb3eda946de88aa44bbaaa179bb",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "HOTSTAR HIN - IN",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384961~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=SatED4h4fCm5yikVzUz7Ih-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=d94d2de84ea6886e72833fbdd34cbcd66e3aeb68fcb71cb2910051a106cc9050",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "HOTSTAR ENG - IN",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026/master_ap.m3u8?hdnea=exp=1798384893~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089929/15mindvrm0152d9cd3fef9347f0bd7dd06193c8c6b126december2026~ttl=86400~type=free~data=ip=7kRmOrhnKFI3xMJ7ld28zH-userid=4UdYZZLiD9CgDmkUFosHNCZwhSmX79vV7iTKiIr8pFQP-did=vYVmpTyKevW-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=11cfeb0722398df1491e4b5a771c8705f46194722beafabe10212a14a1aacb49",
           "headers": {},
           "drm": null,
           "resolverUrl": null,
@@ -4643,6 +4655,58 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TG9zJTIwQW5nZWxlcyUyMENsaXBwZXJzJTIwdnMlMjBNZW1waGlzJTIwR3JpenpsaWVz",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_0f7cc2ddc92d",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "A-League Men",
+      "teamA": "Melbourne City",
+      "teamB": "Auckland FC",
+      "match": "Melbourne City vs Auckland FC",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/42210/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/800224/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+      "startTime": "2026-12-27T07:00:00.000Z",
+      "endTime": "2026-12-27T09:20:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T09:20:00.000Z",
+      "date": "27/12/2026",
+      "time": "07:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_0f7cc2ddc92d/streams",
+      "startLocal": "2026-12-27 13:00",
+      "startLocalIso": "2026-12-27T13:00:00",
+      "startLocalDate": "2026-12-27",
+      "startLocalTime": "13:00:00",
+      "endLocal": "2026-12-27 15:20",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWVsYm91cm5lJTIwQ2l0eSUyMHZzJTIwQXVja2xhbmQlMjBGQw==",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

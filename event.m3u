@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T15:20:27.431Z
+#EXT-X-UPDATED: 2026-12-26T15:25:30.321Z
 
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -305,13 +305,6 @@ http://live-tv-albasha.site:2082/live/00000/00000/94.ts
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[LIVE] Tottenham Hotspur vs Bournemouth - SKY SPORT DE" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Bournemouth - SKY SPORT DE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[LIVE] Tottenham Hotspur vs Bournemouth - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Bournemouth - HD SERVER
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,132 +1,17 @@
 {
-  "updatedAt": "2026-12-26T16:25:23.495Z",
+  "updatedAt": "2026-12-26T16:30:38.085Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 198,
   "counts": {
-    "total": 96,
-    "live": 18,
-    "upcoming": 65,
-    "ended": 13,
+    "total": 93,
+    "live": 17,
+    "upcoming": 66,
+    "ended": 10,
     "unknown": 0
   },
   "total": 83,
   "events": [
-    {
-      "id": "evt_cf2a7b33db53",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "D3 Trophy T20 2026",
-      "teamA": "D3 Trophy T20",
-      "teamB": "D3 Trophy T20",
-      "match": "D3 Trophy T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "eventLogo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-      "startTime": "2026-12-26T12:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-27T12:00:00.000Z",
-      "date": "26/12/2026",
-      "time": "12:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "T SPORTS HD",
-        "T SPORTS - AQ",
-        "T SPORTS FHD",
-        "FANCODE [IND]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cf2a7b33db53/streams",
-      "startLocal": "2026-12-26 18:00",
-      "startLocalIso": "2026-12-26T18:00:00",
-      "startLocalDate": "2026-12-26",
-      "startLocalTime": "18:00:00",
-      "endLocal": "2026-12-27 18:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "T SPORTS HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "T SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "T SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "FANCODE [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-          "headers": {
-            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-            "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
     {
       "id": "evt_49673b8ca336",
       "category": "Football",
@@ -1420,7 +1305,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS - AQ",
-        "PEACOCK TV FHD",
+        "PEACOCK TV AQ",
         "PlayZTV Live",
         "HD SERVER",
         "LOW SERVER",
@@ -1459,7 +1344,7 @@
         },
         {
           "index": 2,
-          "name": "PEACOCK TV FHD",
+          "name": "PEACOCK TV AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t7ddarghv8/out/v1/74c3d94f99d5471bab0dd3017b28b9bf/cenc.mpd",
@@ -2605,8 +2490,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/C666AAAAQQ.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=T3NwcmV5cyUyMHZzJTIwU2NhcmxldHM=",
           "resolverKey": null,
@@ -2657,8 +2546,12 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/C666AAAAQQQA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=S2lsbWFybm9jayUyMHZzJTIwUmFuZ2Vycw==",
           "resolverKey": null,
@@ -5378,6 +5271,121 @@
             "customUa": false
           },
           "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_c01accf2dfd2",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "D3 Trophy T20 2026",
+      "teamA": "D3 Trophy T20",
+      "teamB": "D3 Trophy T20",
+      "match": "D3 Trophy T20",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "eventLogo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+      "startTime": "2026-12-28T06:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-29T06:30:00.000Z",
+      "date": "28/12/2026",
+      "time": "06:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "T SPORTS HD",
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "FANCODE [IND]"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c01accf2dfd2/streams",
+      "startLocal": "2026-12-28 12:30",
+      "startLocalIso": "2026-12-28T12:30:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "12:30:00",
+      "endLocal": "2026-12-29 12:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "T SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "T SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "T SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

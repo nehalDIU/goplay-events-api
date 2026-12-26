@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-26T15:05:27.402Z
+#EXT-X-UPDATED: 2026-12-26T15:15:31.487Z
 
 #EXTINF:-1 tvg-id="evt_b57bd160f7ff" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -351,6 +351,10 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558704_gqzm.m3u8?auth_key=1798297365
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/N333A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
+#EXTINF:-1 tvg-id="evt_461c8a3e0cc4" tvg-name="[LIVE] Everton vs Sunderland - HD STREAM AR" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Sunderland - HD STREAM AR
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://live-tv-albasha.site:2082/live/00000/00000/94.ts
+
 #EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[LIVE] Tottenham Hotspur vs Bournemouth - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Bournemouth - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -375,6 +379,10 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558722_gqzm.m3u8?auth_key=1798297487
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/N333AAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
+#EXTINF:-1 tvg-id="evt_f4edde280ec2" tvg-name="[LIVE] Tottenham Hotspur vs Bournemouth - Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Bournemouth - Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://live-tv-albasha.site:2082/live/00000/00000/88.ts
+
 #EXTINF:-1 tvg-id="evt_dbac8ce907c7" tvg-name="[LIVE] Ipswich Town vs Brentford - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Brentford - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -397,6 +405,10 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558714_gqzm.m3u8?auth_key=1798297487
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/N333AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="evt_dbac8ce907c7" tvg-name="[LIVE] Ipswich Town vs Brentford - ARABIA" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Brentford - ARABIA
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://live-tv-albasha.site:2082/live/00000/00000/97.ts
 
 #EXTINF:-1 tvg-id="evt_76d896957c90" tvg-name="[LIVE] Fulham vs Brighton & Hove Albion - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Brighton & Hove Albion - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -421,6 +433,10 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558826_gqzm.m3u8?auth_key=1798297487
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/N333AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="evt_76d896957c90" tvg-name="[LIVE] Fulham vs Brighton & Hove Albion - ARABIA" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Brighton & Hove Albion - ARABIA
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://live-tv-albasha.site:2082/live/00000/00000/91.ts
 
 #EXTINF:-1 tvg-id="evt_842db38cc2c1" tvg-name="[LIVE] Dragons vs Cardiff Rugby - Premier sports" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [LIVE] Dragons vs Cardiff Rugby - Premier sports
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

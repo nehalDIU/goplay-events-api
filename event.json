@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T15:05:27.402Z",
+  "updatedAt": "2026-12-26T15:15:31.487Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 169,
+  "playlistEntries": 173,
   "counts": {
     "total": 81,
     "live": 19,
@@ -1760,7 +1760,8 @@
         "FUBO SPORTS - AQ",
         "PlayZTV Live",
         "HD SERVER",
-        "LOW SERVER"
+        "LOW SERVER",
+        "HD STREAM AR"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_461c8a3e0cc4/streams",
@@ -1851,6 +1852,24 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 5,
+          "name": "HD STREAM AR",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://live-tv-albasha.site:2082/live/00000/00000/94.ts",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -1882,7 +1901,8 @@
         "SKY SPORT DE",
         "PlayZTV Live",
         "HD SERVER",
-        "LOW SERVER"
+        "LOW SERVER",
+        "Arabic HD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_f4edde280ec2/streams",
@@ -1998,6 +2018,24 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 6,
+          "name": "Arabic HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://live-tv-albasha.site:2082/live/00000/00000/88.ts",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -2029,7 +2067,8 @@
         "SKY SPORT PL - AQ",
         "PlayZTV Live",
         "HD SERVER",
-        "LOW SERVER"
+        "LOW SERVER",
+        "ARABIA"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_dbac8ce907c7/streams",
@@ -2143,6 +2182,24 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 6,
+          "name": "ARABIA",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://live-tv-albasha.site:2082/live/00000/00000/97.ts",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -2174,7 +2231,8 @@
         "SKY SPORT DE - AQ",
         "PlayZTV Live",
         "HD SERVER",
-        "LOW SERVER"
+        "LOW SERVER",
+        "ARABIA"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_76d896957c90/streams",
@@ -2280,6 +2338,24 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc"
           },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "ARABIA",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://live-tv-albasha.site:2082/live/00000/00000/91.ts",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

@@ -1,20 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T18:20:30.496Z
-
-#EXTINF:-1 tvg-id="evt_aeffc649716a" tvg-name="[LIVE] Cesena vs Pisa - LAB IT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Cesena vs Pisa - LAB IT AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=23f83b085d7818b8c694d0d6d2e03012:24007fe63eda8b13c7aa55b5a2868184
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_aeffc649716a" tvg-name="[LIVE] Cesena vs Pisa - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Cesena vs Pisa - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/JNNNNAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXT-X-UPDATED: 2026-12-27T18:30:48.919Z
 
 #EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[LIVE] Manchester United vs Nottingham Forest - FUBO SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Nottingham Forest - FUBO SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -428,31 +414,74 @@ https://chatgpt.hereisman.net/playlist/63480/load-playlist-multi?&.m3u8|Referer=
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/LILILIAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_c26212d0f3d5" tvg-name="[LIVE] Latvia U20 vs Czechia U20 - TSN+" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Czechia U20 - TSN+
+#EXTINF:-1 tvg-id="evt_c26212d0f3d5" tvg-name="[LIVE] Latvia U20 vs Czechia U20 - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Czechia U20 - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - HD SERVER
+#EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[LIVE] Sampdoria vs Hellas Verona - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Sampdoria vs Hellas Verona - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel4.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - SD STREAM
+#EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[LIVE] Sampdoria vs Hellas Verona - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Sampdoria vs Hellas Verona - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/SIIIIA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney4
+#EXTINF:-1 tvg-id="evt_73fc17d986a7" tvg-name="[UPCOMING 2026-12-28 01:00] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-28 01:00] Darts - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_73fc17d986a7" tvg-name="[UPCOMING 2026-12-28 01:00] Darts - DAZN DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-28 01:00] Darts - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_73fc17d986a7" tvg-name="[UPCOMING 2026-12-28 01:00] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-28 01:00] Darts - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 tvg-id="evt_73fc17d986a7" tvg-name="[UPCOMING 2026-12-28 01:00] Darts - NOVA SPORT CZ AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-28 01:00] Darts - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_73fc17d986a7" tvg-name="[UPCOMING 2026-12-28 01:00] Darts - SD STREAM" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [UPCOMING 2026-12-28 01:00] Darts - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/disney4/index.m3u8?token=f7636be9f4add0474802658ed3663893734e0c15-e7-1798425055-1798371055|Referer=https://streamxhd1.com/live1.php?stream=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+http://193.47.62.41/hls/EEEEAAAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - Sky PL DE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - Sky PL DE - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - Sky Top Event- AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - Sky Top Event- AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - SKY SPORTS PL - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - SKY SPORTS PL - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
 #EXTINF:-1 tvg-id="evt_1bc67e04fe7c" tvg-name="[UPCOMING 2026-12-28 01:45] Munster vs Leinster Rugby - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-28 01:45] Munster vs Leinster Rugby - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

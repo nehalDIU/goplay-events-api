@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T14:20:29.892Z
+#EXT-X-UPDATED: 2026-12-27T14:25:27.172Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -344,10 +344,6 @@ https://chatgpt.hereisman.net/playlist/62551/load-playlist|Referer=https://gooz.
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_fdc97c53d0a0" tvg-name="[UPCOMING 2026-12-28 00:15] KV Mechelen vs SV Zulte Waregem - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:15] KV Mechelen vs SV Zulte Waregem - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

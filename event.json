@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T12:55:35.099Z",
+  "updatedAt": "2026-12-27T13:00:41.908Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 151,
+  "playlistEntries": 154,
   "counts": {
     "total": 89,
     "live": 5,
@@ -357,6 +357,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ AQ",
         "BEIN SPORTS AQ",
         "SPORTDIGITAL FUSSBALL AQ",
         "PlayZ TV Live",
@@ -375,6 +376,31 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yfhdxo5ocm/out/v1/bced38cde96f4fc19aed3a26d1136155/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "56e7286442ecb2278c152c1ecbbaf8e8:61bb7a953b8a8616dcd0d516a5bb01eb",
+            "kid": "56e7286442ecb2278c152c1ecbbaf8e8",
+            "key": "61bb7a953b8a8616dcd0d516a5bb01eb",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "BEIN SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -397,7 +423,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SPORTDIGITAL FUSSBALL AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -420,7 +446,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -442,7 +468,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -460,11 +486,10 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HD SERVER",
           "type": "embed",
           "resolverType": "embed",
@@ -480,11 +505,10 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://sportsonliinne.click/channels/hd/hd1.php in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -503,11 +527,10 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -526,8 +549,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         }
       ]
     },
@@ -636,10 +658,12 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN EN AQ",
+        "DAZN DE AQ",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
         "SKY SPORTS DARTS FHD",
-        "PLAYZTV Live [FHD]",
+        "PDC.TV [FHD]",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -652,6 +676,52 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN EN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37",
+            "kid": "e2b684004aad1a78fa548357704f3616",
+            "key": "e220cc0c7db52cc753f42e768a94ff37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "DAZN DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa",
+            "kid": "bc7d02c34c4c1869c32d3e1820fa3096",
+            "key": "534789196847089a1fedb927b22d01fa",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -674,7 +744,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -697,7 +767,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "SKY SPORTS DARTS FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -716,8 +786,8 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
-          "name": "PLAYZTV Live [FHD]",
+          "index": 6,
+          "name": "PDC.TV [FHD]",
           "type": "embed",
           "resolverType": "embed",
           "url": null,
@@ -735,7 +805,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-27/world-championships-day-14-morning-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -836,8 +906,10 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PREMIER SPORTS FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_bdd44275b088/streams",
       "startLocal": "2026-12-27 19:30",
@@ -848,13 +920,20 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmVuZXR0b24lMjBUcmV2aXNvJTIwdnMlMjBaZWJyZSUyMFJ1Z2J5",
+          "name": "PREMIER SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+            "kid": "1a5df53609ebc9857898c490f4724918",
+            "key": "77f62980d582ec541280796acf8b2d19",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

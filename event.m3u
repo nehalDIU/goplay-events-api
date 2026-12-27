@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T15:40:33.878Z
+#EXT-X-UPDATED: 2026-12-27T15:45:32.731Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -320,7 +320,21 @@ http://193.47.62.44/hls/JRRRAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - SPORTDIGITAL+ 1 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - SPORTDIGITAL+ 1 - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - TAPMAD - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=296771534fa45cff233bb1b95d04cfa5&wsABSTime=1798428780|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel11/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Nassr vs Al Wasl - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

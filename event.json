@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T09:20:29.696Z",
+  "updatedAt": "2026-12-27T09:25:31.678Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 153,
+  "playlistEntries": 152,
   "counts": {
-    "total": 89,
+    "total": 88,
     "live": 3,
-    "upcoming": 78,
+    "upcoming": 77,
     "ended": 8,
     "unknown": 0
   },
-  "total": 81,
+  "total": 80,
   "events": [
     {
       "id": "evt_e5f7d2dec944",
@@ -752,58 +752,6 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SW5kaWElMjB2cyUyMFNyaSUyMExhbmth",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_60260755ed04",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "United Rugby Championship",
-      "teamA": "Benetton Treviso",
-      "teamB": "Zebre Rugby",
-      "match": "Benetton Treviso vs Zebre Rugby",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/21798/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/75331/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-      "startTime": "2026-12-27T13:30:00.000Z",
-      "endTime": "2026-12-27T16:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T16:30:00.000Z",
-      "date": "27/12/2026",
-      "time": "13:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_60260755ed04/streams",
-      "startLocal": "2026-12-27 19:30",
-      "startLocalIso": "2026-12-27T19:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "19:30:00",
-      "endLocal": "2026-12-27 22:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmVuZXR0b24lMjBUcmV2aXNvJTIwdnMlMjBaZWJyZSUyMFJ1Z2J5",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

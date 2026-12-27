@@ -1,161 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:25:27.125Z",
+  "updatedAt": "2026-12-27T20:30:35.965Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 214,
+  "playlistEntries": 211,
   "counts": {
     "total": 71,
     "live": 15,
-    "upcoming": 48,
-    "ended": 8,
+    "upcoming": 46,
+    "ended": 10,
     "unknown": 0
   },
-  "total": 63,
+  "total": 61,
   "events": [
-    {
-      "id": "evt_40d5b3572e72",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "Prem Rugby",
-      "teamA": "Bath Rugby",
-      "teamB": "Leicester Tigers",
-      "match": "Bath Rugby vs Leicester Tigers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4196/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4193/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-      "startTime": "2026-12-27T17:30:00.000Z",
-      "endTime": "2026-12-27T20:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T20:30:00.000Z",
-      "date": "27/12/2026",
-      "time": "17:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_40d5b3572e72/streams",
-      "startLocal": "2026-12-27 23:30",
-      "startLocalIso": "2026-12-27T23:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "23:30:00",
-      "endLocal": "2026-12-28 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_e5b7d7af4ab3",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "United Rugby Championship",
-      "teamA": "Ulster Rugby",
-      "teamB": "Connacht Rugby",
-      "match": "Ulster Rugby vs Connacht Rugby",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4211/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/8083/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-      "startTime": "2026-12-27T17:30:00.000Z",
-      "endTime": "2026-12-27T20:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T20:30:00.000Z",
-      "date": "27/12/2026",
-      "time": "17:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PREMIER SPORTS FHD",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_e5b7d7af4ab3/streams",
-      "startLocal": "2026-12-27 23:30",
-      "startLocalIso": "2026-12-27T23:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "23:30:00",
-      "endLocal": "2026-12-28 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PREMIER SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-            "kid": "1a5df53609ebc9857898c490f4724918",
-            "key": "77f62980d582ec541280796acf8b2d19",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/RPPPA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
     {
       "id": "evt_7c7eae344d3e",
       "category": "American football",
@@ -2793,8 +2649,8 @@
       "estimatedEndTime": "2026-12-27T23:30:00.000Z",
       "date": "27/12/2026",
       "time": "20:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2893,8 +2749,8 @@
       "estimatedEndTime": "2026-12-28T20:30:00.000Z",
       "date": "27/12/2026",
       "time": "20:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

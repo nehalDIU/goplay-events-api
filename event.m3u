@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T15:45:32.731Z
+#EXT-X-UPDATED: 2026-12-27T15:55:27.049Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -177,17 +177,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?|Cookie=hdntl=exp=1798440265~acl=%2f*~id=29c750cb2947329f0888e68688a6144c~data=hdntl~hmac=bfea6178e0cdbd5b8c981a540e1838d5e5fd0a11f46748f6cbdc7bdb79da9ea4&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - STAR SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - STAR SPORTS FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/HH888AAAX.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_bdd44275b088" tvg-name="[LIVE] Benetton Treviso vs Zebre Rugby - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [LIVE] Benetton Treviso vs Zebre Rugby - PREMIER SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

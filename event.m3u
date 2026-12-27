@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T14:50:29.612Z
+#EXT-X-UPDATED: 2026-12-27T14:55:27.545Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -101,6 +101,38 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
+#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS HIN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS HIN - [IND]
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397|Cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS EN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS EN - [IND]
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008|Cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS TAM - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS TAM - [IND]
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c|Cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS TEL - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS TEL - [IND]
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f|Cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - HOTSTAR EN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - HOTSTAR EN - [IND]
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218
@@ -109,14 +141,6 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
 https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|Cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS HIN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS HIN - [IND]
-#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397|Cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - HOTSTAR HINDI - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - HOTSTAR HINDI - [IND]
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
@@ -153,30 +177,6 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?|Cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS EN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS EN - [IND]
-#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008|Cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS TAM - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS TAM - [IND]
-#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c|Cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS TEL - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS TEL - [IND]
-#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTVLCOPT:http-cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f|Cookie=__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - STAR SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - STAR SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -267,6 +267,13 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=30000017983
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_5ae76fc8ac5f" tvg-name="[UPCOMING 2026-12-27 21:00] RC Vannes vs Stade Rochelais - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/420/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:00] RC Vannes vs Stade Rochelais - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/NGGGAAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_bd1b2cc4e5af" tvg-name="[UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -293,6 +300,19 @@ http://193.47.62.44/hls/JRRR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_89c7acd2cf08" tvg-name="[UPCOMING 2026-12-27 21:05] Exeter Chiefs vs Saracens - NOVA SPORT CZ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:05] Exeter Chiefs vs Saracens - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_89c7acd2cf08" tvg-name="[UPCOMING 2026-12-27 21:05] Exeter Chiefs vs Saracens - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:05] Exeter Chiefs vs Saracens - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/JRRRAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_9f82db052095" tvg-name="[UPCOMING 2026-12-27 21:30] Santa Clara vs CF Estrela Amadora - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:30] Santa Clara vs CF Estrela Amadora - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

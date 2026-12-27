@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T14:50:29.612Z",
+  "updatedAt": "2026-12-27T14:55:27.545Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 165,
+  "playlistEntries": 168,
   "counts": {
     "total": 85,
     "live": 6,
@@ -449,15 +449,15 @@
         "TNT SPORTS - AQ",
         "WILLOW S2 - AQ",
         "TAPMAD - AQ",
-        "HOTSTAR EN - [IND]",
         "SS HIN - [IND]",
+        "SS EN - [IND]",
+        "SS TAM - [IND]",
+        "SS TEL - [IND]",
+        "HOTSTAR EN - [IND]",
         "HOTSTAR HINDI - [IND]",
         "HOTSTAR KAN - [IND]",
         "HOTSTAR TAM - [IND]",
         "HOTSTAR TEL - [IND]",
-        "SS EN - [IND]",
-        "SS TAM - [IND]",
-        "SS TEL - [IND]",
         "FOX CRICKET FHD",
         "SKY SPORT NZ FHD",
         "STAR SPORTS FHD",
@@ -560,6 +560,110 @@
         },
         {
           "index": 5,
+          "name": "SS HIN - [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397",
+            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
+          },
+          "drm": {
+            "raw": "a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f",
+            "kid": "a1ce6b9514f35174bda80ddd425bfd88",
+            "key": "5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "SS EN - [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008",
+            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
+          },
+          "drm": {
+            "raw": "45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
+            "kid": "45825561f4ef516691a9e16d1d35dd1d",
+            "key": "3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "SS TAM - [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c",
+            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
+          },
+          "drm": {
+            "raw": "1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27",
+            "kid": "1e9099af7f025ad6b3fd363bb2db8faf",
+            "key": "c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "SS TEL - [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f",
+            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
+          },
+          "drm": {
+            "raw": "a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb",
+            "kid": "a56a509011675303900ead16165ba38f",
+            "key": "c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
           "name": "HOTSTAR EN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -586,33 +690,7 @@
           "playable": true
         },
         {
-          "index": 6,
-          "name": "SS HIN - [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397",
-          "headers": {
-            "Cookie": "__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397",
-            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
-          },
-          "drm": {
-            "raw": "a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f",
-            "kid": "a1ce6b9514f35174bda80ddd425bfd88",
-            "key": "5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
+          "index": 10,
           "name": "HOTSTAR HINDI - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -639,7 +717,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 11,
           "name": "HOTSTAR KAN - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -666,7 +744,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 12,
           "name": "HOTSTAR TAM - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -693,7 +771,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 13,
           "name": "HOTSTAR TEL - [IND]",
           "type": "direct",
           "resolverType": "direct",
@@ -707,84 +785,6 @@
             "raw": "4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc",
             "kid": "4634b32328f242e3be51c3e06cde0000",
             "key": "42e90ab215bf4a438b55851b5e0f50dc",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 11,
-          "name": "SS EN - [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008",
-          "headers": {
-            "Cookie": "__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008",
-            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
-          },
-          "drm": {
-            "raw": "45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
-            "kid": "45825561f4ef516691a9e16d1d35dd1d",
-            "key": "3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 12,
-          "name": "SS TAM - [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c",
-          "headers": {
-            "Cookie": "__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c",
-            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
-          },
-          "drm": {
-            "raw": "1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27",
-            "kid": "1e9099af7f025ad6b3fd363bb2db8faf",
-            "key": "c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 13,
-          "name": "SS TEL - [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f",
-          "headers": {
-            "Cookie": "__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f",
-            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
-          },
-          "drm": {
-            "raw": "a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb",
-            "kid": "a56a509011675303900ead16165ba38f",
-            "key": "c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1280,7 +1280,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "PREMIER SPORTS AQ"
+        "PREMIER SPORTS AQ",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5ae76fc8ac5f/streams",
@@ -1312,6 +1313,29 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/NGGGAAAAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },
@@ -1482,7 +1506,9 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "TNT SPORTS"
+        "TNT SPORTS",
+        "NOVA SPORT CZ AQ",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_89c7acd2cf08/streams",
@@ -1514,6 +1540,52 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "NOVA SPORT CZ AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "kid": "11223344556677889900112233445566",
+            "key": "4b80724d0ef86bcb2c21f7999d67739d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/JRRRAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

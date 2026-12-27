@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T18:50:28.581Z",
+  "updatedAt": "2026-12-27T18:55:23.745Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 182,
+  "playlistEntries": 184,
   "counts": {
     "total": 68,
     "live": 11,
@@ -2201,8 +2201,10 @@
       "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FUBO SPORTS - AQ",
         "NBC SPORTS FHD",
         "Sky PL DE - AQ",
+        "FUBO SPORTS FHD",
         "Sky Top Event- AQ",
         "PlayZTV Live",
         "BeIN Arabic - AQ",
@@ -2220,6 +2222,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+            "key": "3e7d40c4b2ca331fe48bd65acae439d7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "NBC SPORTS FHD",
           "type": "direct",
           "resolverType": "direct",
@@ -2244,7 +2269,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "Sky PL DE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2269,7 +2294,32 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
+          "name": "FUBO SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+            "kid": "42f72c025dd53039244adc13b7e31dad",
+            "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "Sky Top Event- AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2294,7 +2344,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2313,7 +2363,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "BeIN Arabic - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2331,7 +2381,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "BeIN Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -2349,7 +2399,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 9,
           "name": "HD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2371,7 +2421,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 10,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",

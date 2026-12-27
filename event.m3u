@@ -1,6 +1,12 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T19:40:30.124Z
+#EXT-X-UPDATED: 2026-12-27T19:45:29.849Z
+
+#EXTINF:-1 tvg-id="evt_40d5b3572e72" tvg-name="[LIVE] Bath Rugby vs Leicester Tigers - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [LIVE] Bath Rugby vs Leicester Tigers - TNT SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_e5b7d7af4ab3" tvg-name="[LIVE] Ulster Rugby vs Connacht Rugby - PREMIER SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [LIVE] Ulster Rugby vs Connacht Rugby - PREMIER SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -461,12 +467,25 @@ http://193.47.62.50/hls/PPPPCA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win
 #KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_dc7a9849617d" tvg-name="[UPCOMING 2026-12-28 02:00] Chicago Blackhawks vs Philadelphia Flyers - SPORTNET FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 02:00] Chicago Blackhawks vs Philadelphia Flyers - SPORTNET FHD
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=451d417e2c3e09bfb36aeb56c99760f2:759d401cca37d7fdbde2916e618c412f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1/0d504a784fd9420b9d78329e1237240e/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_080dc09e53c3" tvg-name="[UPCOMING 2026-12-28 02:30] Houston Rockets vs Oklahoma City Thunder - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-28 02:30] Houston Rockets vs Oklahoma City Thunder - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/LZZZ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_cd5d1f68019b" tvg-name="[UPCOMING 2026-12-28 02:30] Slovakia U20 vs Sweden U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 02:30] Slovakia U20 vs Sweden U20 - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/LZZZA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_c34770a6f32b" tvg-name="[UPCOMING 2026-12-28 03:05] Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-28 03:05] Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -527,6 +546,10 @@ https://khala.futvivosk.com/global/nba3/index.m3u8?token=3a5d8f282daf8c2b10b88ee
 https://khala.futvivosk.com/global/nba2/index.m3u8?token=b4b716ccf846e686c49512df9edbc0f7c389d208-fa-1798444807-1798390807|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5d7336692c12" tvg-name="[UPCOMING 2026-12-28 05:00] Columbus Blue Jackets vs Edmonton Oilers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 05:00] Columbus Blue Jackets vs Edmonton Oilers - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_c7224d675f62" tvg-name="[UPCOMING 2026-12-28 05:00] Switzerland U20 vs Norway U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 05:00] Switzerland U20 vs Norway U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -657,6 +680,10 @@ https://khala.futvivosk.com/global/espn2/index.m3u8?token=c7487ea0f5a92fb17482b4
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba10
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba10/index.m3u8?token=434ea6096e30a7affbdf34ff4e05fd5ad299d9d9-3a-1798444814-1798390814|Referer=https://streamxhd1.com/live1.php?stream=nba10&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_b4184fb188e7" tvg-name="[UPCOMING 2026-12-28 07:30] Germany U20 vs Finland U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 07:30] Germany U20 vs Finland U20 - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_1e91178b8723" tvg-name="[UPCOMING 2026-12-28 08:00] Los Angeles Lakers vs Memphis Grizzlies - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-28 08:00] Los Angeles Lakers vs Memphis Grizzlies - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

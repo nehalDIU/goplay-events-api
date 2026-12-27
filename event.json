@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T19:40:30.124Z",
+  "updatedAt": "2026-12-27T19:45:29.849Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 188,
+  "playlistEntries": 193,
   "counts": {
-    "total": 68,
-    "live": 13,
-    "upcoming": 47,
+    "total": 71,
+    "live": 14,
+    "upcoming": 49,
     "ended": 8,
     "unknown": 0
   },
-  "total": 60,
+  "total": 63,
   "events": [
     {
       "id": "evt_40d5b3572e72",
@@ -45,8 +45,31 @@
       "startLocalDate": "2026-12-27",
       "startLocalTime": "23:30:00",
       "endLocal": "2026-12-28 02:30",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
+      "streams": [
+        {
+          "index": 1,
+          "name": "TNT SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+            "kid": "69a5aa835a061ce64a630d1046727e40",
+            "key": "d02feac8a999bd06bf4059bf33411749",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
     },
     {
       "id": "evt_e5b7d7af4ab3",
@@ -2439,8 +2462,8 @@
       "estimatedEndTime": "2026-12-27T22:45:00.000Z",
       "date": "27/12/2026",
       "time": "19:45:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2518,8 +2541,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "SPORTNET - AQ",
+        "SPORTNET FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_dc7a9849617d/streams",
       "startLocal": "2026-12-28 02:00",
@@ -2539,6 +2565,29 @@
             "raw": "e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74",
             "kid": "e4677fbd9c686c673b7373d64b127686",
             "key": "a1ea2be4b249c53c0b36ccf03f5f8b74",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SPORTNET FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1/0d504a784fd9420b9d78329e1237240e/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "451d417e2c3e09bfb36aeb56c99760f2:759d401cca37d7fdbde2916e618c412f",
+            "kid": "451d417e2c3e09bfb36aeb56c99760f2",
+            "key": "759d401cca37d7fdbde2916e618c412f",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -2598,6 +2647,62 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SG91c3RvbiUyMFJvY2tldHMlMjB2cyUyME9rbGFob21hJTIwQ2l0eSUyMFRodW5kZXI=",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_cd5d1f68019b",
+      "category": "Hockey",
+      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
+      "eventName": "World Junior Ice Hockey Championships",
+      "teamA": "Slovakia U20",
+      "teamB": "Sweden U20",
+      "match": "Slovakia U20 vs Sweden U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/7961/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39512/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+      "startTime": "2026-12-27T20:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-28T20:30:00.000Z",
+      "date": "27/12/2026",
+      "time": "20:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cd5d1f68019b/streams",
+      "startLocal": "2026-12-28 02:30",
+      "startLocalIso": "2026-12-28T02:30:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "02:30:00",
+      "endLocal": "2026-12-29 02:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "http://193.47.62.44/hls/LZZZA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U2xvdmFraWElMjBVMjAlMjB2cyUyMFN3ZWRlbiUyMFUyMA==",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -3182,6 +3287,58 @@
           "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwRWRtb250b24lMjBPaWxlcnM=",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_c7224d675f62",
+      "category": "Hockey",
+      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
+      "eventName": "World Junior Ice Hockey Championships",
+      "teamA": "Switzerland U20",
+      "teamB": "Norway U20",
+      "match": "Switzerland U20 vs Norway U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/7689/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+      "startTime": "2026-12-27T23:00:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-28T23:00:00.000Z",
+      "date": "27/12/2026",
+      "time": "23:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c7224d675f62/streams",
+      "startLocal": "2026-12-28 05:00",
+      "startLocalIso": "2026-12-28T05:00:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "05:00:00",
+      "endLocal": "2026-12-29 05:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U3dpdHplcmxhbmQlMjBVMjAlMjB2cyUyME5vcndheSUyMFUyMA==",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -4046,6 +4203,58 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=R29sZGVuJTIwU3RhdGUlMjBXYXJyaW9ycyUyMHZzJTIwTWlubmVzb3RhJTIwVGltYmVyd29sdmVz",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_b4184fb188e7",
+      "category": "Hockey",
+      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
+      "eventName": "World Junior Ice Hockey Championships",
+      "teamA": "Germany U20",
+      "teamB": "Finland U20",
+      "match": "Germany U20 vs Finland U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/43405/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+      "startTime": "2026-12-28T01:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-29T01:30:00.000Z",
+      "date": "28/12/2026",
+      "time": "01:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b4184fb188e7/streams",
+      "startLocal": "2026-12-28 07:30",
+      "startLocalIso": "2026-12-28T07:30:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "07:30:00",
+      "endLocal": "2026-12-29 07:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=R2VybWFueSUyMFUyMCUyMHZzJTIwRmlubGFuZCUyMFUyMA==",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T18:10:31.070Z",
+  "updatedAt": "2026-12-27T18:15:30.115Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 178,
+  "playlistEntries": 183,
   "counts": {
     "total": 74,
     "live": 12,
@@ -775,6 +775,7 @@
       "streamNames": [
         "NFL GAMEPASS (Multi-Audio)",
         "TSN",
+        "NFL GAMEPASS - AQ",
         "PLAYZ TV LIVE",
         "FOX FHD",
         "PlayZ TV NFL HD",
@@ -840,6 +841,29 @@
         },
         {
           "index": 3,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2",
+            "kid": "f39f326349332c7dac504d7fb43cf9aa",
+            "key": "b11d359b3f1158e3d4037df7acaffca2",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "PLAYZ TV LIVE",
           "type": "direct",
           "resolverType": "direct",
@@ -859,7 +883,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "FOX FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -878,7 +902,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/lac-mia in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "PlayZ TV NFL HD",
           "type": "direct",
           "resolverType": "direct",
@@ -898,7 +922,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SERVER 1 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -918,7 +942,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "SERVER 2 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -938,7 +962,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -987,6 +1011,7 @@
       "streamNames": [
         "NFL GAMEPASS (Multi-Audio)",
         "TSN",
+        "NFL GAMEPASS - AQ",
         "SKY",
         "HD SERVER",
         "FOX FHD",
@@ -1054,6 +1079,29 @@
         },
         {
           "index": 3,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec",
+            "kid": "798700a18af95d60b6666837e9626ac3",
+            "key": "12c95ba927aba800551b078917fbf4ec",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "SKY",
           "type": "direct",
           "resolverType": "direct",
@@ -1078,7 +1126,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1098,7 +1146,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "FOX FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -1117,7 +1165,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/cle-bal in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "PlayZTV Live",
           "type": "unknown",
           "resolverType": "unknown",
@@ -1136,7 +1184,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "PlayZ TV NFL HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1156,7 +1204,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "SERVER 1 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1176,7 +1224,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "SERVER 2 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1196,7 +1244,7 @@
           "playable": true
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -1244,8 +1292,9 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FOX NFL (Multi-Audio)",
-        "NOVA",
+        "NFL GAMEPASS - AQ",
         "FOX STATION FHD",
+        "NOVA",
         "PLAYZ TV",
         "FOX FHD",
         "PlayZ TV NFL HD",
@@ -1288,15 +1337,15 @@
         },
         {
           "index": 2,
-          "name": "NOVA",
+          "name": "NFL GAMEPASS - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
+            "raw": "e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb",
+            "kid": "e5513bbf04f3e60e8a18cc340bd491d4",
+            "key": "d7e057394dcbca1ed48b6727e4c1defb",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1336,6 +1385,29 @@
         },
         {
           "index": 4,
+          "name": "NOVA",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "kid": "11223344556677889900112233445566",
+            "key": "4b80724d0ef86bcb2c21f7999d67739d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "PLAYZ TV",
           "type": "direct",
           "resolverType": "direct",
@@ -1355,7 +1427,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "FOX FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -1374,7 +1446,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/car-pit in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "PlayZ TV NFL HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1394,7 +1466,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "SERVER 1 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1414,7 +1486,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "SERVER 2 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1434,7 +1506,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -1482,6 +1554,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FOX NFL (Multi-Audio)",
+        "NFL GAMEPASS - AQ",
         "PlayZ TV Live",
         "FOX FHD",
         "PlayZ TV NFL HD",
@@ -1524,6 +1597,29 @@
         },
         {
           "index": 2,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b",
+            "kid": "e29df6f6cc012166e2dd66991a85d22d",
+            "key": "846c35aeb8baa55def83cb5da8a16c9b",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PlayZ TV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -1543,7 +1639,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "FOX FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -1562,7 +1658,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/ari-no in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PlayZ TV NFL HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1582,7 +1678,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "SERVER 1 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1602,7 +1698,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SERVER 2 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1622,7 +1718,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
@@ -1712,6 +1808,29 @@
         },
         {
           "index": 2,
+          "name": "NFL GAMEPASS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a",
+            "kid": "14f766d6f48e6b84794833d41823e802",
+            "key": "908488182e6281b7c65b8e4ef855a87a",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PlayZ TV Live",
           "type": "direct",
           "resolverType": "direct",
@@ -1731,7 +1850,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "FOX FHD",
           "type": "embed",
           "resolverType": "embed",
@@ -1750,7 +1869,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/tb-atl in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PlayZ TV NFL HD",
           "type": "direct",
           "resolverType": "direct",
@@ -1770,7 +1889,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "SERVER 1 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1790,7 +1909,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SERVER 2 HD [USA]",
           "type": "direct",
           "resolverType": "direct",
@@ -1810,7 +1929,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",

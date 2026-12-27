@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T07:15:40.595Z
+#EXT-X-UPDATED: 2026-12-27T07:30:36.661Z
 
 #EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -137,6 +137,10 @@ http://193.47.62.41/hls/FRFRFRa.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/QAQAQAAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_b1b7ea623a8b" tvg-name="[UPCOMING 2026-12-27 17:30] Modena vs Palermo - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 17:30] Modena vs Palermo - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_ed19ef57833f" tvg-name="[UPCOMING 2026-12-27 18:00] Heart of Midlothian vs Hibernian - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 18:00] Heart of Midlothian vs Hibernian - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -175,6 +179,22 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/disney1/index.m3u8?token=009f73d5c3d1cdc40d4061e537241a2382a94c55-33-1798389026-1798335026|Referer=https://streamxhd1.com/live1.php?stream=disney1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_29428a1e2cdb" tvg-name="[UPCOMING 2026-12-27 20:00] Arezzo vs L.R. Vicenza - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Arezzo vs L.R. Vicenza - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_a9eda3bc9ccf" tvg-name="[UPCOMING 2026-12-27 20:00] Virtus Entella vs Benevento - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Virtus Entella vs Benevento - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_a7668138be2c" tvg-name="[UPCOMING 2026-12-27 20:00] Cremonese vs Ascoli - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Cremonese vs Ascoli - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_733da53b518c" tvg-name="[UPCOMING 2026-12-27 20:00] Catanzaro vs Empoli - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 20:00] Catanzaro vs Empoli - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_bd1b2cc4e5af" tvg-name="[UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -202,6 +222,10 @@ https://khala.futvivosk.com/global/disney2/index.m3u8?token=28e9e57c985b10b8ed7d
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_ed95a03f3e2c" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Muharraq SC vs Hidd - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Muharraq SC vs Hidd - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_aeffc649716a" tvg-name="[UPCOMING 2026-12-27 22:15] Cesena vs Pisa - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:15] Cesena vs Pisa - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -254,6 +278,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://khala.futvivosk.com/global/espn7/index.m3u8?token=96ce50623e55212a77163b275bcbebabe6d9dac9-ed-1798389019-1798335019|Referer=https://streamxhd1.com/live1.php?stream=espn7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_fdc97c53d0a0" tvg-name="[UPCOMING 2026-12-28 00:15] KV Mechelen vs SV Zulte Waregem - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:15] KV Mechelen vs SV Zulte Waregem - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

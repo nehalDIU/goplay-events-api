@@ -1,13 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T03:00:41.281Z
-
-#EXTINF:-1 tvg-id="evt_e30062067023" tvg-name="[LIVE] Boston Bruins vs New York Islanders - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Boston Bruins vs New York Islanders - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-27T03:10:30.882Z
 
 #EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -55,40 +48,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_2ec1e105f7ce" tvg-name="[LIVE] COLLISION - HBO MAX EN/ES AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [LIVE] COLLISION - HBO MAX EN/ES AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ef3fbae11fbf2f1dec8609f5b80d68bd:6047f758c1eb74d16ef5be5c2cbd9784
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ckszo93wr/out/v1/276915e30a674f279fa23d2d051cac89/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_2ec1e105f7ce" tvg-name="[LIVE] COLLISION - FOX SPORTS ES AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [LIVE] COLLISION - FOX SPORTS ES AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
-
-#EXTINF:-1 tvg-id="evt_2ec1e105f7ce" tvg-name="[LIVE] COLLISION - WWE LIVE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [LIVE] COLLISION - WWE LIVE FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-
-#EXTINF:-1 tvg-id="evt_2ec1e105f7ce" tvg-name="[LIVE] COLLISION - EUROSPORT - AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [LIVE] COLLISION - EUROSPORT - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-
-#EXTINF:-1 tvg-id="evt_2ec1e105f7ce" tvg-name="[LIVE] COLLISION - AEW TV AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [LIVE] COLLISION - AEW TV AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_2ec1e105f7ce" tvg-name="[LIVE] COLLISION - HD SERVER" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [LIVE] COLLISION - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a7c0aaace37e" tvg-name="[LIVE] Chicago Bulls vs Detroit Pistons - NBA BULLS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Chicago Bulls vs Detroit Pistons - NBA BULLS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -176,12 +135,22 @@ https://chatgpt.hereisman.net/playlist/63455/load-playlist|Referer=https://gooz.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_f41022386c68" tvg-name="[LIVE] Washington Capitals vs Columbus Blue Jackets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Washington Capitals vs Columbus Blue Jackets - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63457/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_f41022386c68" tvg-name="[LIVE] Washington Capitals vs Columbus Blue Jackets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Washington Capitals vs Columbus Blue Jackets - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_953e54472cc8" tvg-name="[LIVE] Los Angeles Kings vs Utah Mammoth - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Los Angeles Kings vs Utah Mammoth - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63464/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_953e54472cc8" tvg-name="[LIVE] Los Angeles Kings vs Utah Mammoth - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Los Angeles Kings vs Utah Mammoth - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -190,12 +159,40 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c0
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_a9bd19b53afe" tvg-name="[LIVE] Calgary Flames vs Vancouver Canucks - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Calgary Flames vs Vancouver Canucks - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_a9bd19b53afe" tvg-name="[LIVE] Calgary Flames vs Vancouver Canucks - SPORTSNET AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Calgary Flames vs Vancouver Canucks - SPORTSNET AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_a9bd19b53afe" tvg-name="[LIVE] Calgary Flames vs Vancouver Canucks - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Calgary Flames vs Vancouver Canucks - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63462/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_a9bd19b53afe" tvg-name="[LIVE] Calgary Flames vs Vancouver Canucks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Calgary Flames vs Vancouver Canucks - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_74660dac6aa1" tvg-name="[LIVE] San Jose Sharks vs Vegas Golden Knights - NOVA SPORT CZ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] San Jose Sharks vs Vegas Golden Knights - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_74660dac6aa1" tvg-name="[LIVE] San Jose Sharks vs Vegas Golden Knights - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] San Jose Sharks vs Vegas Golden Knights - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63463/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_74660dac6aa1" tvg-name="[LIVE] San Jose Sharks vs Vegas Golden Knights - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] San Jose Sharks vs Vegas Golden Knights - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -440,6 +437,34 @@ https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
 #EXTINF:-1 tvg-id="evt_46fcf5be5229" tvg-name="[UPCOMING 2027-01-02 07:00] SmackDown - PLAYZ TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2027-01-02 07:00] SmackDown - PLAYZ TV HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_36c631f04736" tvg-name="[UPCOMING 2027-01-03 07:00] COLLISION - FOX SPORTS ES AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2027-01-03 07:00] COLLISION - FOX SPORTS ES AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
+
+#EXTINF:-1 tvg-id="evt_36c631f04736" tvg-name="[UPCOMING 2027-01-03 07:00] COLLISION - WWE LIVE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2027-01-03 07:00] COLLISION - WWE LIVE FHD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+
+#EXTINF:-1 tvg-id="evt_36c631f04736" tvg-name="[UPCOMING 2027-01-03 07:00] COLLISION - EUROSPORT - AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2027-01-03 07:00] COLLISION - EUROSPORT - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+
+#EXTINF:-1 tvg-id="evt_36c631f04736" tvg-name="[UPCOMING 2027-01-03 07:00] COLLISION - AEW TV AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2027-01-03 07:00] COLLISION - AEW TV AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_36c631f04736" tvg-name="[UPCOMING 2027-01-03 07:00] COLLISION - HD SERVER" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2027-01-03 07:00] COLLISION - HD SERVER
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cac362104e5c" tvg-name="[UPCOMING 2027-01-07 21:30] Akcel United Kabul vs Kandahar Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-07 21:30] Akcel United Kabul vs Kandahar Warriors - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

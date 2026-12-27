@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:20:31.410Z",
+  "updatedAt": "2026-12-27T01:25:23.427Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 135,
@@ -1388,6 +1388,7 @@
         "FOX SPORTS ES AQ",
         "WWE LIVE FHD",
         "EUROSPORT - AQ",
+        "TNT FHD",
         "AEW TV AQ",
         "HD SERVER"
       ],
@@ -1490,6 +1491,25 @@
         },
         {
           "index": 5,
+          "name": "TNT FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/aew/2026-12-26",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/aew/2026-12-26 in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 6,
           "name": "AEW TV AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1512,7 +1532,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",

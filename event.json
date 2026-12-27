@@ -1,69 +1,17 @@
 {
-  "updatedAt": "2026-12-27T17:45:27.489Z",
+  "updatedAt": "2026-12-27T17:50:41.017Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 150,
+  "playlistEntries": 147,
   "counts": {
-    "total": 78,
-    "live": 9,
+    "total": 75,
+    "live": 6,
     "upcoming": 57,
     "ended": 12,
     "unknown": 0
   },
-  "total": 66,
+  "total": 63,
   "events": [
-    {
-      "id": "evt_909d7dfbf1cb",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "World Junior Ice Hockey Championships",
-      "teamA": "Czechia U20",
-      "teamB": "Norway U20",
-      "match": "Czechia U20 vs Norway U20",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/39514/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/43406/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-      "startTime": "2026-12-26T18:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-27T18:00:00.000Z",
-      "date": "26/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_909d7dfbf1cb/streams",
-      "startLocal": "2026-12-27 00:00",
-      "startLocalIso": "2026-12-27T00:00:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-28 00:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q3plY2hpYSUyMFUyMCUyMHZzJTIwTm9yd2F5JTIwVTIw",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_5ae76fc8ac5f",
       "category": "Rugby",
@@ -144,88 +92,6 @@
           },
           "playable": true,
           "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_9f82db052095",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Liga Portugal Betclic",
-      "teamA": "Santa Clara",
-      "teamB": "CF Estrela Amadora",
-      "match": "Santa Clara vs CF Estrela Amadora",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3011/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3035/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",
-      "startTime": "2026-12-27T15:30:00.000Z",
-      "endTime": "2026-12-27T17:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T17:50:00.000Z",
-      "date": "27/12/2026",
-      "time": "15:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SPORTDIGITAL FUSSBALL AQ",
-        "LOW QUALITY"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9f82db052095/streams",
-      "startLocal": "2026-12-27 21:30",
-      "startLocalIso": "2026-12-27T21:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "21:30:00",
-      "endLocal": "2026-12-27 23:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SPORTDIGITAL FUSSBALL AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/JRRRAAAAQ.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
         }
       ]
     },
@@ -880,58 +746,6 @@
       ]
     },
     {
-      "id": "evt_06411c3f3568",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Pro League",
-      "teamA": "KAA Gent",
-      "teamB": "Royal Antwerp FC",
-      "match": "KAA Gent vs Royal Antwerp FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2903/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2889/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-      "startTime": "2026-12-27T17:30:00.000Z",
-      "endTime": "2026-12-27T19:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T19:50:00.000Z",
-      "date": "27/12/2026",
-      "time": "17:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_06411c3f3568/streams",
-      "startLocal": "2026-12-27 23:30",
-      "startLocalIso": "2026-12-27T23:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "23:30:00",
-      "endLocal": "2026-12-28 01:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=S0FBJTIwR2VudCUyMHZzJTIwUm95YWwlMjBBbnR3ZXJwJTIwRkM=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
       "id": "evt_e5b7d7af4ab3",
       "category": "Rugby",
       "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
@@ -1233,7 +1047,10 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "TSN",
-        "SKY"
+        "SKY",
+        "HD SERVER",
+        "FOX FHD",
+        "PlayZTV Live"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6fcd8173f800/streams",
@@ -1290,6 +1107,64 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 3,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63486/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "FOX FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/cle-bal",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/cle-bal in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 5,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
         }
       ]
     },

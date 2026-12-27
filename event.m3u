@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T18:15:30.115Z
+#EXT-X-UPDATED: 2026-12-27T18:20:30.496Z
 
 #EXTINF:-1 tvg-id="evt_aeffc649716a" tvg-name="[LIVE] Cesena vs Pisa - LAB IT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Cesena vs Pisa - LAB IT AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -455,8 +455,11 @@ http://193.47.62.44/hls/SIIIIA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 https://khala.futvivosk.com/global/disney4/index.m3u8?token=f7636be9f4add0474802658ed3663893734e0c15-e7-1798425055-1798371055|Referer=https://streamxhd1.com/live1.php?stream=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_1bc67e04fe7c" tvg-name="[UPCOMING 2026-12-28 01:45] Munster vs Leinster Rugby - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-28 01:45] Munster vs Leinster Rugby - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.44/hls/JRRR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_dc7a9849617d" tvg-name="[UPCOMING 2026-12-28 02:00] Chicago Blackhawks vs Philadelphia Flyers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 02:00] Chicago Blackhawks vs Philadelphia Flyers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

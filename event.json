@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T13:55:24.272Z",
+  "updatedAt": "2026-12-27T14:00:45.506Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 162,
   "counts": {
-    "total": 89,
-    "live": 6,
-    "upcoming": 72,
-    "ended": 11,
+    "total": 87,
+    "live": 9,
+    "upcoming": 68,
+    "ended": 10,
     "unknown": 0
   },
-  "total": 78,
+  "total": 77,
   "events": [
     {
       "id": "evt_e5f7d2dec944",
@@ -429,87 +429,6 @@
           "type": "direct",
           "resolverType": "direct",
           "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798375697-0-0-7d202be03f4b7fbd30a1db5d18c2b665&token=94fec84b75be40b8&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_5139d9bd26aa",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Pro League",
-      "teamA": "RSC Anderlecht",
-      "teamB": "Sint-Truidense VV",
-      "match": "RSC Anderlecht vs Sint-Truidense VV",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/2900/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2895/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",
-      "startTime": "2026-12-27T12:30:00.000Z",
-      "endTime": "2026-12-27T14:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T14:50:00.000Z",
-      "date": "27/12/2026",
-      "time": "12:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD STREAM",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5139d9bd26aa/streams",
-      "startLocal": "2026-12-27 18:30",
-      "startLocalIso": "2026-12-27T18:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "18:30:00",
-      "endLocal": "2026-12-27 20:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4558978_gqzm.m3u8?auth_key=1798378078-0-0-47295b8ddfc5705a68249af68f5ca4f4&token=c6630e9e92a6fec9&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/LTTTAAAAAAQQ.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -1126,8 +1045,8 @@
       "estimatedEndTime": "2026-12-27T17:00:00.000Z",
       "date": "27/12/2026",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -1181,8 +1100,8 @@
       "estimatedEndTime": "2026-12-27T17:00:00.000Z",
       "date": "27/12/2026",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -1233,12 +1152,16 @@
       "estimatedEndTime": "2026-12-27T16:20:00.000Z",
       "date": "27/12/2026",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "FUBO SPORTS FHD",
+        "SKY SPORTS EPL",
+        "SKY TOP EVENT"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5b4ff239173f/streams",
       "startLocal": "2026-12-27 20:00",
@@ -1249,17 +1172,70 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798382859-0-0-adab4165b7a1b1e34ad030bef2ef9dcc&token=b13ff679a3ffafe3&device=4&platform=rrty",
+          "name": "FUBO SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd",
           "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q292ZW50cnklMjBDaXR5JTIwdnMlMjBDaGVsc2Vh",
+          "drm": {
+            "raw": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
+            "kid": "e09a0900100e5ac77d4adb45a602a86b",
+            "key": "7da511a38053d3e150d38f47ac7d8298",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SKY SPORTS EPL",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f",
+            "kid": "1106fb025da5b31657618344099c6c14",
+            "key": "788284538616a73b56214e90196a6e0f",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SKY TOP EVENT",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+            "kid": "368bd4ebe301406897324bc777650411",
+            "key": "69d27c2c2b7de927d67aacc973259901",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1289,12 +1265,16 @@
       "estimatedEndTime": "2026-12-27T16:20:00.000Z",
       "date": "27/12/2026",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "HD SERVER",
+        "SD STREAM",
+        "HD SERVER"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a7668138be2c/streams",
       "startLocal": "2026-12-27 20:00",
@@ -1305,9 +1285,30 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel7.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel7/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
           "url": "http://193.47.62.44/hls/KVVVAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -1315,7 +1316,28 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q3JlbW9uZXNlJTIwdnMlMjBBc2NvbGk=",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798374832-0-0-1548c1809028d74f6f99c9072b0f022a",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

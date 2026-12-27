@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T11:30:40.398Z",
+  "updatedAt": "2026-12-27T11:45:32.029Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 151,
+  "playlistEntries": 152,
   "counts": {
     "total": 88,
     "live": 3,
@@ -494,6 +494,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SERIE BKT AQ",
         "HD SERVER",
         "SD STREAM"
       ],
@@ -507,6 +508,31 @@
       "streams": [
         {
           "index": 1,
+          "name": "SERIE BKT AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "b6ee72c9bab0fc30444e615f55a616c9:320ecc1d791469aa3285967494309d62",
+            "kid": "b6ee72c9bab0fc30444e615f55a616c9",
+            "key": "320ecc1d791469aa3285967494309d62",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -527,7 +553,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

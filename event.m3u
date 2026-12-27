@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T14:45:28.936Z
+#EXT-X-UPDATED: 2026-12-27T14:50:29.612Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -261,6 +261,12 @@ http://193.47.62.44/hls/KVVVAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798374832-0-0-1548c1809028d74f6f99c9072b0f022a|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-7/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_5ae76fc8ac5f" tvg-name="[UPCOMING 2026-12-27 21:00] RC Vannes vs Stade Rochelais - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/420/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:00] RC Vannes vs Stade Rochelais - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_bd1b2cc4e5af" tvg-name="[UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -268,7 +274,14 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=30000017983
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/NGGGA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_ce2438d722b9" tvg-name="[UPCOMING 2026-12-27 21:00] Edinburgh Rugby vs Glasgow Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:00] Edinburgh Rugby vs Glasgow Warriors - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_ce2438d722b9" tvg-name="[UPCOMING 2026-12-27 21:00] Edinburgh Rugby vs Glasgow Warriors - PREMIER SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:00] Edinburgh Rugby vs Glasgow Warriors - PREMIER SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_ce2438d722b9" tvg-name="[UPCOMING 2026-12-27 21:00] Edinburgh Rugby vs Glasgow Warriors - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-27 21:00] Edinburgh Rugby vs Glasgow Warriors - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
@@ -292,6 +305,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://99.envivos85x.beer:443/disney2/mono.m3u8?token=2c0eeb845071c4f4d1c9e24ac3111bbd1d5469e2-10-1798393504-1798375504|Referer=https://stream85x.sbs/global1.php?channel=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_7eb46a3ff1c1" tvg-name="[UPCOMING 2026-12-27 22:00] Al Khaldiya vs Sitra - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al Khaldiya vs Sitra - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_ed95a03f3e2c" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Muharraq SC vs Hidd - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Muharraq SC vs Hidd - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

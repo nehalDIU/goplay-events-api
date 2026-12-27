@@ -1,64 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T07:50:28.861Z
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - FANCODE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - FANCODE AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - AUSTRALIA TV AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - AUSTRALIA TV AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__ZX46WUcC7xB3NZThwaBgzcpb6YNQDuuM7jKDpUJghwveyYAAsrbHBbZPWh8vjWtijxkHGEDupA8/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=272BEE726481
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - TAPMAD - AQ [50 FPS]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - TAPMAD - AQ [50 FPS]
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|Referer=https://tapmad.com/
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - WILLOW SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW SPORTS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - FOX CRICKET FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - FOX CRICKET FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Mobile)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Mobile%20Safari/537.36
-#EXTVLCOPT:http-referrer=https://tim-streams.com/
-#EXTVLCOPT:http-origin=https://tim-streams.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://gere5tgtrhhrtygtdf.pages.dev/main/secure/6ffc61f93295b52b3ff43b9dd9d10a246dd4d0f291ce61680956029c3380a3d1/1798354585/fox-sports-501.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Mobile)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Mobile%20Safari/537.36&Referer=https://tim-streams.com/&Origin=https://tim-streams.com
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - TEN SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - PTV SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - FANCODE AQ (IND)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - FANCODE AQ (IND)
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_4a79d8344de1" tvg-name="[LIVE] Central Stags vs Wellington Firebirds - SONYLIV AQ (Asia)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark" group-title="Live Events - Cricket", [LIVE] Central Stags vs Wellington Firebirds - SONYLIV AQ (Asia)
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78
+#EXT-X-UPDATED: 2026-12-27T07:55:27.485Z
 
 #EXTINF:-1 tvg-id="evt_0f7cc2ddc92d" tvg-name="[LIVE] Melbourne City vs Auckland FC - TNT SPORTS" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Melbourne City vs Auckland FC - TNT SPORTS
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -109,13 +51,14 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[UPCOMING 2026-12-27 14:00] South Africa vs England - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 14:00] South Africa vs England - TAPMAD - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[UPCOMING 2026-12-27 14:00] South Africa vs England - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 14:00] South Africa vs England - EUROSPORT EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[UPCOMING 2026-12-27 14:00] South Africa vs England - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 14:00] South Africa vs England - TAPMAD - AQ
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8|Referer=https://tapmad.com/
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[UPCOMING 2026-12-27 14:00] South Africa vs England - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 14:00] South Africa vs England - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -373,6 +316,60 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f19
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - WILLOW AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ec3b4c1c5d271f5b34b6aa1eb5b9b806:97c8025f004c6d79d6c7c8599be34e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dzshihzprz/out/v1/c399b301da674d598194732b8d381442/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - FANCODE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - FANCODE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - AUSTRALIA TV AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - AUSTRALIA TV AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__ZX46WUcC7xB3NZThwaBgzcpb6YNQDuuM7jKDpUJghwveyYAAsrbHBbZPWh8vjWtijxkHGEDupA8/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=272BEE726481
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - TAPMAD - AQ [50 FPS]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - TAPMAD - AQ [50 FPS]
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8|Referer=https://tapmad.com/
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - WILLOW SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - WILLOW SPORTS AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - FOX CRICKET FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - FOX CRICKET FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Mobile)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Mobile%20Safari/537.36
+#EXTVLCOPT:http-referrer=https://tim-streams.com/
+#EXTVLCOPT:http-origin=https://tim-streams.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://gere5tgtrhhrtygtdf.pages.dev/main/secure/6ffc61f93295b52b3ff43b9dd9d10a246dd4d0f291ce61680956029c3380a3d1/1798354585/fox-sports-501.m3u8|User-Agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Mobile)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Mobile%20Safari/537.36&Referer=https://tim-streams.com/&Origin=https://tim-streams.com
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - TEN SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - PTV SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[UPCOMING 2026-12-28 06:30] Australia vs New Zealand - FANCODE AQ (IND)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 06:30] Australia vs New Zealand - FANCODE AQ (IND)
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_c1008d7a1e02" tvg-name="[UPCOMING 2026-12-28 07:00] Denver Nuggets vs Indiana Pacers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-28 07:00] Denver Nuggets vs Indiana Pacers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

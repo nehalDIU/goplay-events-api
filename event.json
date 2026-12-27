@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T14:00:45.506Z",
+  "updatedAt": "2026-12-27T14:05:24.734Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 162,
+  "playlistEntries": 163,
   "counts": {
     "total": 87,
     "live": 9,
@@ -676,7 +676,8 @@
         "HOTSTAR TEL - [IND]",
         "FOX CRICKET FHD",
         "SKY SPORT NZ FHD",
-        "STAR SPORTS FHD"
+        "STAR SPORTS FHD",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_9f14fd7a8a32/streams",
@@ -780,7 +781,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798460395~acl=%2f*~id=2e157fc049ac34d67e5739d576f78ab2~data=hdntl~hmac=1daa93d399e79dce9101e222b1d506eb4520904f8a3e699ef1b6c5d23e889e30",
+            "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -807,7 +808,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798460395~acl=%2f*~id=2e157fc049ac34d67e5739d576f78ab2~data=hdntl~hmac=1daa93d399e79dce9101e222b1d506eb4520904f8a3e699ef1b6c5d23e889e30",
+            "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -834,7 +835,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798460395~acl=%2f*~id=2e157fc049ac34d67e5739d576f78ab2~data=hdntl~hmac=1daa93d399e79dce9101e222b1d506eb4520904f8a3e699ef1b6c5d23e889e30",
+            "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -861,7 +862,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798460395~acl=%2f*~id=2e157fc049ac34d67e5739d576f78ab2~data=hdntl~hmac=1daa93d399e79dce9101e222b1d506eb4520904f8a3e699ef1b6c5d23e889e30",
+            "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -888,7 +889,7 @@
           "resolverType": "direct",
           "url": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?",
           "headers": {
-            "Cookie": "hdntl=exp=1798460395~acl=%2f*~id=2e157fc049ac34d67e5739d576f78ab2~data=hdntl~hmac=1daa93d399e79dce9101e222b1d506eb4520904f8a3e699ef1b6c5d23e889e30",
+            "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218",
             "Referer": "https://www.hotstar.com/",
             "Origin": "https://www.hotstar.com"
           },
@@ -963,6 +964,29 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 13,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/HH888AAAX.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },
@@ -1064,7 +1088,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029",
+          "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=5b5afa7e8a22d57fb7dda67b53a552965264570e-dc-1798425052-1798371052",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=disney3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -1594,9 +1618,9 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=28e9e57c985b10b8ed7d0596f1e3de2aa2edcaca-1a-1798389036-1798335036",
+          "url": "https://99.envivos85x.beer:443/disney2/mono.m3u8?token=2c0eeb845071c4f4d1c9e24ac3111bbd1d5469e2-10-1798393504-1798375504",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney2",
+            "Referer": "https://stream85x.sbs/global1.php?channel=disney2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1805,7 +1829,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029",
+          "url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=5b5afa7e8a22d57fb7dda67b53a552965264570e-dc-1798425052-1798371052",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=disney3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2016,7 +2040,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=bab9e6fcc72ec2cca55a2af8e3a50f23af5242e1-fc-1798389020-1798335020",
+          "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=dd95093834a22dc5dd42b5646158d1fa8fda4fc5-ba-1798425034-1798371034",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=fox1ar",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2123,7 +2147,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=c1f007898f253f4098aac98447620279b647ee6f-6a-1798389018-1798335018",
+          "url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=748882bee29537cd5a6419086392bc83090493dc-23-1798425031-1798371031",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=canal9mx",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2282,7 +2306,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=96ce50623e55212a77163b275bcbebabe6d9dac9-ed-1798389019-1798335019",
+          "url": "https://khala.futvivosk.com/global/espn7/index.m3u8?token=ef257542e1cfbeb6f26b2a62afb89c41edfb19e4-e6-1798425032-1798371032",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn7",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2575,7 +2599,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=0b6dddce89a1f4d787a7f6b8e2cd5479fe327b61-2a-1798389032-1798335032",
+          "url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=f7636be9f4add0474802658ed3663893734e0c15-e7-1798425055-1798371055",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=disney4",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2734,7 +2758,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=4d33b1e9e0b829aeab26f6df8efa5f46d59b0c43-ae-1798389006-1798335006",
+          "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=5bfcc68c4011b86301518146ed7933c1a4a9b767-59-1798425014-1798371014",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2841,7 +2865,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=3b013e04018302b6fc7a55e401fdb09f067bb4e7-dc-1798389023-1798335023",
+          "url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=e1e4828f34295fc3af1e31d77e1c92638371cc0b-3c-1798425036-1798371036",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=canal5mx",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2948,7 +2972,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=dc6618c9f2dcf61c7f7996c1e412979fe04a9914-49-1798389009-1798335009",
+          "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=d5be6acba53ecfed71cfb5343e537a5cb0f8a5f7-a8-1798425016-1798371016",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3003,7 +3027,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=980d0ba7fc985a5c3fcaec0c2d5df025acf56083-42-1798389010-1798335010",
+          "url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=e7e0492515aa4fe4efeff5251f5e02aab15f392d-b8-1798425017-1798371017",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3058,7 +3082,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=1b8fc06fa5e8a9b374c2872c767e529908620241-e7-1798389010-1798335010",
+          "url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=8afc58cb2845ef1e7cffb70e0df48126501953ce-da-1798425017-1798371017",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3113,7 +3137,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=86b06ab837ab08bf9d3bc84d35a9beb9c2cea6c6-d5-1798389008-1798335008",
+          "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=8ef45ada87d31ab074481d1c49a2183259816bf2-1f-1798425015-1798371015",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3168,7 +3192,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=2b8b0da52db8c3094651684f896e8723b9d807a1-ed-1798389007-1798335007",
+          "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=a1eae97fcd4be81fc6da57e1e530ce460a50d845-0d-1798425014-1798371014",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3223,11 +3247,8 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwRWRtb250b24lMjBPaWxlcnM=",
           "resolverKey": null,
@@ -3278,7 +3299,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=9f06f3c722a4180c8c55cfae262c983b2ea360f4-59-1798389012-1798335012",
+          "url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=755f6244ca0bbd7eb3b3356ca4236268f5f67e48-be-1798425019-1798371019",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3333,7 +3354,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=7d4991fc538fba029dcad9d4dfcc221783a771ba-62-1798389011-1798335011",
+          "url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=9d35cacf66bc0607acfcb18dc89b2f958ee46046-81-1798425018-1798371018",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3388,11 +3409,8 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TW9udHIlQzMlQTlhbCUyMENhbmFkaWVucyUyMHZzJTIwRGFsbGFzJTIwU3RhcnM=",
           "resolverKey": null,
@@ -3443,11 +3461,8 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMElzbGFuZGVycyUyMHZzJTIwT3R0YXdhJTIwU2VuYXRvcnM=",
           "resolverKey": null,
@@ -3498,11 +3513,8 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwSmVyc2V5JTIwRGV2aWxzJTIwdnMlMjBCb3N0b24lMjBCcnVpbnM=",
           "resolverKey": null,
@@ -3807,7 +3819,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=fcb1b30de83fdd5cfd0cb354c66c30880c9d8cac-46-1798389013-1798335013",
+          "url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=cff331b3b544d2c31dd63edcf7e3c1465cdfab9c-3f-1798425020-1798371020",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3914,7 +3926,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=81330fe411f4ea89cabaa45975ca314752481114-21-1798389024-1798335024",
+          "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=5b6a760a9b01dad86c1bf96565e08ecc0e81b3bc-06-1798425037-1798371037",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3969,7 +3981,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=55a60c2a1738262beb96766a87c2110b2013ceae-8f-1798389014-1798335014",
+          "url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=670b375b46e5c4dd3cda19b68b4ed443afed7ab8-08-1798425020-1798371020",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba10",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4024,7 +4036,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=5ddd1a1f3912575d301b8b7d6b6310b9fda3af17-8a-1798389015-1798335015",
+          "url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=357320161e6c86a4dc6566cad3aa517f32c1f796-48-1798425022-1798371022",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba12",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4079,7 +4091,7 @@
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=fc2a1efd793f7ecb34476c2c84dd0c3df4f4cac3-a7-1798389014-1798335014",
+          "url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=5f83718dc5699498e12f3adae46988851be8791b-77-1798425021-1798371021",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba11",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"

@@ -1,543 +1,17 @@
 {
-  "updatedAt": "2026-12-27T21:26:31.846Z",
+  "updatedAt": "2026-12-27T21:30:35.600Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 163,
+  "playlistEntries": 147,
   "counts": {
-    "total": 64,
-    "live": 9,
-    "upcoming": 44,
-    "ended": 11,
+    "total": 65,
+    "live": 7,
+    "upcoming": 46,
+    "ended": 12,
     "unknown": 0
   },
   "total": 53,
   "events": [
-    {
-      "id": "evt_7c7eae344d3e",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NFL | NFL REDZONE",
-      "teamA": "NFL REDZONE",
-      "teamB": "NFL REDZONE",
-      "match": "NFL REDZONE",
-      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image",
-      "startTime": "2026-12-27T17:55:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-28T17:55:00.000Z",
-      "date": "27/12/2026",
-      "time": "17:55:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "REDZONE - AQ",
-        "REDZONE FHD",
-        "RedZone - Week 16",
-        "NFL Konferenz - Week 15",
-        "PlayZ TV NFL REDZONE",
-        "SERVER 1 HD [USA]",
-        "SERVER 2 HD [USA]",
-        "SERVER 3 HD [USA]",
-        "NFL NETWORK HD"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7c7eae344d3e/streams",
-      "startLocal": "2026-12-27 23:55",
-      "startLocalIso": "2026-12-27T23:55:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "23:55:00",
-      "endLocal": "2026-12-28 23:55",
-      "streams": [
-        {
-          "index": 1,
-          "name": "REDZONE - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
-            "kid": "85f340146e46533b39d1415d90746352",
-            "key": "448aafcc613ddfd448f14d9275eda19b",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "REDZONE FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd?",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857",
-            "kid": "f60169a33f5c94aca22d7d93079bbfa1",
-            "key": "888e18968c39f6e3b7fcada59b87e857",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "RedZone - Week 16",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3vcrspaelo/out/v1/4b0ab5d8d6574e47b578f1d4e97ec096/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "1e12b6e197572af405ba509abcb5d8c2:35010e0ac1e09b1dccbd343820e84079",
-            "kid": "1e12b6e197572af405ba509abcb5d8c2",
-            "key": "35010e0ac1e09b1dccbd343820e84079",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "NFL Konferenz - Week 15",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-            "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-            "key": "a883237ef30932b731f71aa59a0805c0",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "PlayZ TV NFL REDZONE",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63490/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "SERVER 1 HD [USA]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63468/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "SERVER 2 HD [USA]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63469/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "SERVER 3 HD [USA]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63470/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "NFL NETWORK HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist?",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_6fcd8173f800",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NFL",
-      "teamA": "Baltimore Ravens",
-      "teamB": "Cleveland Browns",
-      "match": "Baltimore Ravens vs Cleveland Browns",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4413/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4417/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-      "startTime": "2026-12-27T18:00:00.000Z",
-      "endTime": "2026-12-27T21:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T21:30:00.000Z",
-      "date": "27/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "NFL GAMEPASS (Multi-Audio)",
-        "TSN",
-        "NFL GAMEPASS - AQ",
-        "SKY",
-        "HD SERVER",
-        "FOX FHD",
-        "PlayZTV Live",
-        "PlayZ TV NFL HD",
-        "SERVER 1 HD [USA]",
-        "SERVER 2 HD [USA]",
-        "LOW QUALITY"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6fcd8173f800/streams",
-      "startLocal": "2026-12-28 00:00",
-      "startLocalIso": "2026-12-28T00:00:00",
-      "startLocalDate": "2026-12-28",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-28 03:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "NFL GAMEPASS (Multi-Audio)",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fjwdgrkh01/out/v1/773c83fa495d4ea8bb8fe0b14b4abbe5/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "455a61cc109f31cf9883b2a194e30d6c:f423d74013f83b7ec5701fa28a553dfa",
-            "kid": "455a61cc109f31cf9883b2a194e30d6c",
-            "key": "f423d74013f83b7ec5701fa28a553dfa",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "TSN",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-            "kid": "d3250252765347a0c2603c6cb4869f8c",
-            "key": "0c19319460da7e9ed816db46ce839b37",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "NFL GAMEPASS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec",
-            "kid": "798700a18af95d60b6666837e9626ac3",
-            "key": "12c95ba927aba800551b078917fbf4ec",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SKY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-            "kid": "368bd4ebe301406897324bc777650411",
-            "key": "69d27c2c2b7de927d67aacc973259901",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63486/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "FOX FHD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/cle-bal",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/cle-bal in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 7,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
-        },
-        {
-          "index": 8,
-          "name": "PlayZ TV NFL HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63486/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "SERVER 1 HD [USA]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63475/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 10,
-          "name": "SERVER 2 HD [USA]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63476/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 11,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/KIKIKIAA.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_73fc17d986a7",
       "category": "Darts",
@@ -4156,6 +3630,58 @@
       ]
     },
     {
+      "id": "evt_042d18342f7c",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "Big Bash League",
+      "teamA": "Brisbane Heat",
+      "teamB": "Adelaide Strikers",
+      "match": "Brisbane Heat vs Adelaide Strikers",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187736/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187763/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTime": "2026-12-28T08:15:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-29T08:15:00.000Z",
+      "date": "28/12/2026",
+      "time": "08:15:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_042d18342f7c/streams",
+      "startLocal": "2026-12-28 14:15",
+      "startLocalIso": "2026-12-28T14:15:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "14:15:00",
+      "endLocal": "2026-12-29 14:15",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QnJpc2JhbmUlMjBIZWF0JTIwdnMlMjBBZGVsYWlkZSUyMFN0cmlrZXJz",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
       "id": "evt_6b5a02d598fe",
       "category": "WWE",
       "categoryLogo": "https://static.wikia.nocookie.net/wweuniverse/images/f/f6/Wwelogo.png/revision/latest?cb=20101124080717",
@@ -4280,6 +3806,58 @@
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=wwe%20vs%20wwe",
           "resolverKey": "playback_url",
           "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_5bbd6a62c008",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "Big Bash League",
+      "teamA": "Hobart Hurricanes",
+      "teamB": "Melbourne Stars",
+      "match": "Hobart Hurricanes vs Melbourne Stars",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187759/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
+      "startTime": "2026-12-29T08:15:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-30T08:15:00.000Z",
+      "date": "29/12/2026",
+      "time": "08:15:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5bbd6a62c008/streams",
+      "startLocal": "2026-12-29 14:15",
+      "startLocalIso": "2026-12-29T14:15:00",
+      "startLocalDate": "2026-12-29",
+      "startLocalTime": "14:15:00",
+      "endLocal": "2026-12-30 14:15",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SG9iYXJ0JTIwSHVycmljYW5lcyUyMHZzJTIwTWVsYm91cm5lJTIwU3RhcnM=",
+          "resolverKey": null,
+          "resolverMethod": null,
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,

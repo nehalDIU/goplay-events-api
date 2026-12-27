@@ -1,17 +1,69 @@
 {
-  "updatedAt": "2026-12-27T17:30:36.571Z",
+  "updatedAt": "2026-12-27T17:45:27.489Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 153,
+  "playlistEntries": 150,
   "counts": {
     "total": 78,
-    "live": 10,
-    "upcoming": 56,
+    "live": 9,
+    "upcoming": 57,
     "ended": 12,
     "unknown": 0
   },
   "total": 66,
   "events": [
+    {
+      "id": "evt_909d7dfbf1cb",
+      "category": "Hockey",
+      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
+      "eventName": "World Junior Ice Hockey Championships",
+      "teamA": "Czechia U20",
+      "teamB": "Norway U20",
+      "match": "Czechia U20 vs Norway U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/39514/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43406/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+      "startTime": "2026-12-26T18:00:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-27T18:00:00.000Z",
+      "date": "26/12/2026",
+      "time": "18:00:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_909d7dfbf1cb/streams",
+      "startLocal": "2026-12-27 00:00",
+      "startLocalIso": "2026-12-27T00:00:00",
+      "startLocalDate": "2026-12-27",
+      "startLocalTime": "00:00:00",
+      "endLocal": "2026-12-28 00:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q3plY2hpYSUyMFUyMCUyMHZzJTIwTm9yd2F5JTIwVTIw",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
     {
       "id": "evt_5ae76fc8ac5f",
       "category": "Rugby",
@@ -92,223 +144,6 @@
           },
           "playable": true,
           "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_ce2438d722b9",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "United Rugby Championship",
-      "teamA": "Edinburgh Rugby",
-      "teamB": "Glasgow Warriors",
-      "match": "Edinburgh Rugby vs Glasgow Warriors",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4206/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4214/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",
-      "startTime": "2026-12-27T15:00:00.000Z",
-      "endTime": "2026-12-27T18:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T18:00:00.000Z",
-      "date": "27/12/2026",
-      "time": "15:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PREMIER SPORTS FHD",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ce2438d722b9/streams",
-      "startLocal": "2026-12-27 21:00",
-      "startLocalIso": "2026-12-27T21:00:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "21:00:00",
-      "endLocal": "2026-12-28 00:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PREMIER SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-            "kid": "1a5df53609ebc9857898c490f4724918",
-            "key": "77f62980d582ec541280796acf8b2d19",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/JRRR.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_89c7acd2cf08",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "Prem Rugby",
-      "teamA": "Exeter Chiefs",
-      "teamB": "Saracens",
-      "match": "Exeter Chiefs vs Saracens",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/43335/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4197/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-      "startTime": "2026-12-27T15:05:00.000Z",
-      "endTime": "2026-12-27T18:05:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-27T18:05:00.000Z",
-      "date": "27/12/2026",
-      "time": "15:05:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS",
-        "NOVA SPORT CZ AQ",
-        "SD STREAM",
-        "STAN SPORTS AQ (AUS)"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_89c7acd2cf08/streams",
-      "startLocal": "2026-12-27 21:05",
-      "startLocalIso": "2026-12-27T21:05:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "21:05:00",
-      "endLocal": "2026-12-28 00:05",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "NOVA SPORT CZ AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/JRRRAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "STAN SPORTS AQ (AUS)",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-7472604B/CENCxALL/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b3133dd061a6b312cd507507499a97a255448d7b74a7d3296ff7eae190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732363034422f43454e4378414c4c3a00011170005820a2376ec0131c4010a677d1ed1741fe43ea0b60e7b5b592ca944d00fddee4340c"
-          },
-          "drm": {
-            "raw": "9e95dc26198831eb8124ae3dfc836bca:8f26006a68af1e2f373be5ac1e1dd2fb",
-            "kid": "9e95dc26198831eb8124ae3dfc836bca",
-            "key": "8f26006a68af1e2f373be5ac1e1dd2fb",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
         }
       ]
     },
@@ -1316,8 +1151,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN",
+        "FOX FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d12c0f4c94c2/streams",
       "startLocal": "2026-12-28 00:00",
@@ -1328,16 +1166,18 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=dd95093834a22dc5dd42b5646158d1fa8fda4fc5-ba-1798425034-1798371034",
-          "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=fox1ar",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          "name": "TSN",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
+            "kid": "85f340146e46533b39d1415d90746352",
+            "key": "448aafcc613ddfd448f14d9275eda19b",
+            "type": "clearkey"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWlhbWklMjBEb2xwaGlucyUyMHZzJTIwTG9zJTIwQW5nZWxlcyUyMENoYXJnZXJz",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1346,6 +1186,25 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FOX FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/lac-mia",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/lac-mia in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -1371,8 +1230,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN",
+        "SKY"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6fcd8173f800/streams",
       "startLocal": "2026-12-28 00:00",
@@ -1383,13 +1245,43 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "TSN",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmFsdGltb3JlJTIwUmF2ZW5zJTIwdnMlMjBDbGV2ZWxhbmQlMjBCcm93bnM=",
+          "drm": {
+            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+            "kid": "d3250252765347a0c2603c6cb4869f8c",
+            "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SKY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+            "kid": "368bd4ebe301406897324bc777650411",
+            "key": "69d27c2c2b7de927d67aacc973259901",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1423,8 +1315,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "NOVA",
+        "FOX FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_765448d9255e/streams",
       "startLocal": "2026-12-28 00:00",
@@ -1435,16 +1330,18 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/canal9mx/index.m3u8?token=748882bee29537cd5a6419086392bc83090493dc-23-1798425031-1798371031",
-          "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=canal9mx",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          "name": "NOVA",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "kid": "11223344556677889900112233445566",
+            "key": "4b80724d0ef86bcb2c21f7999d67739d",
+            "type": "clearkey"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGl0dHNidXJnaCUyMFN0ZWVsZXJzJTIwdnMlMjBDYXJvbGluYSUyMFBhbnRoZXJz",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1453,6 +1350,25 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FOX FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/car-pit",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/car-pit in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -1478,8 +1394,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live",
+        "FOX FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d5ef509795a1/streams",
       "startLocal": "2026-12-28 00:00",
@@ -1505,6 +1424,25 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FOX FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/ari-no",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/ari-no in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -1530,8 +1468,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live",
+        "FOX FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7e384c37c6fd/streams",
       "startLocal": "2026-12-28 00:00",
@@ -1557,6 +1498,25 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FOX FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/tb-atl",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/tb-atl in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -1582,8 +1542,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZ TV Live",
+        "FOX FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_3c6817a8459f/streams",
       "startLocal": "2026-12-28 00:00",
@@ -1604,6 +1567,86 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMEpldHMlMjB2cyUyME5ldyUyMEVuZ2xhbmQlMjBQYXRyaW90cw==",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FOX FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nfl/2026-12-27/ne-nyj",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nfl/2026-12-27/ne-nyj in a WebView (Resolver response did not contain 'playback_url')"
+        }
+      ]
+    },
+    {
+      "id": "evt_c26212d0f3d5",
+      "category": "Hockey",
+      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
+      "eventName": "World Junior Ice Hockey Championships",
+      "teamA": "Latvia U20",
+      "teamB": "Czechia U20",
+      "match": "Latvia U20 vs Czechia U20",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/39516/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/39514/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
+      "startTime": "2026-12-27T18:00:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-28T18:00:00.000Z",
+      "date": "27/12/2026",
+      "time": "18:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN+"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c26212d0f3d5/streams",
+      "startLocal": "2026-12-28 00:00",
+      "startLocalIso": "2026-12-28T00:00:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "00:00:00",
+      "endLocal": "2026-12-29 00:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "TSN+",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+            "kid": "abc5b2883121012850ebda05b528c5ec",
+            "key": "e5250924f4b738905f7163a0134587a7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T06:30:54.427Z",
+  "updatedAt": "2026-12-27T06:40:29.620Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 92,
+  "playlistEntries": 93,
   "counts": {
     "total": 83,
     "live": 2,
@@ -42,6 +42,7 @@
         "AUSTRALIA TV AQ",
         "TAPMAD - AQ [50 FPS]",
         "WILLOW SPORTS AQ",
+        "FOX CRICKET FHD",
         "TEN SPORTS HD",
         "PTV SPORTS HD",
         "FANCODE AQ (IND)"
@@ -186,6 +187,28 @@
         },
         {
           "index": 7,
+          "name": "FOX CRICKET FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://gere5tgtrhhrtygtdf.pages.dev/main/secure/6ffc61f93295b52b3ff43b9dd9d10a246dd4d0f291ce61680956029c3380a3d1/1798354585/fox-sports-501.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0%20(Linux;%20Android%2014;%20Mobile)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Mobile%20Safari/537.36",
+            "Referer": "https://tim-streams.com/",
+            "Origin": "https://tim-streams.com"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -203,7 +226,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -221,7 +244,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "FANCODE AQ (IND)",
           "type": "direct",
           "resolverType": "direct",
@@ -319,8 +342,10 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TNT SPORTS"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_0f7cc2ddc92d/streams",
       "startLocal": "2026-12-27 13:00",
@@ -331,17 +356,18 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "http://193.47.62.44/hls/QAQAQAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "name": "TNT SPORTS",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+            "kid": "f3df7843080ae743bf865dc5fdf64c68",
+            "key": "567c863bc12eb74788ea74888c042e1b",
+            "type": "clearkey"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWVsYm91cm5lJTIwQ2l0eSUyMHZzJTIwQXVja2xhbmQlMjBGQw==",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T06:55:25.629Z
+#EXT-X-UPDATED: 2026-12-27T07:00:41.347Z
 
 #EXTINF:-1 tvg-id="evt_e7424311b6eb" tvg-name="[LIVE] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -60,7 +60,7 @@ https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78
 
-#EXTINF:-1 tvg-id="evt_0f7cc2ddc92d" tvg-name="[UPCOMING 2026-12-27 13:00] Melbourne City vs Auckland FC - TNT SPORTS" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 13:00] Melbourne City vs Auckland FC - TNT SPORTS
+#EXTINF:-1 tvg-id="evt_0f7cc2ddc92d" tvg-name="[LIVE] Melbourne City vs Auckland FC - TNT SPORTS" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Melbourne City vs Auckland FC - TNT SPORTS
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
@@ -118,6 +118,14 @@ http://193.47.62.41/hls/FRFRFRa.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/QAQAQAAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_ed19ef57833f" tvg-name="[UPCOMING 2026-12-27 18:00] Heart of Midlothian vs Hibernian - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 18:00] Heart of Midlothian vs Hibernian - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_5139d9bd26aa" tvg-name="[UPCOMING 2026-12-27 18:30] RSC Anderlecht vs Sint-Truidense VV - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 18:30] RSC Anderlecht vs Sint-Truidense VV - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-27 19:30] India vs Sri Lanka - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -134,6 +142,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/disney1/index.m3u8?token=009f73d5c3d1cdc40d4061e537241a2382a94c55-33-1798389026-1798335026|Referer=https://streamxhd1.com/live1.php?stream=disney1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_bd1b2cc4e5af" tvg-name="[UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:00] KRC Genk vs Lommel SK - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_9f82db052095" tvg-name="[UPCOMING 2026-12-27 21:30] Santa Clara vs CF Estrela Amadora - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 21:30] Santa Clara vs CF Estrela Amadora - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -149,6 +161,10 @@ https://khala.futvivosk.com/global/disney2/index.m3u8?token=28e9e57c985b10b8ed7d
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/disney3/index.m3u8?token=2915c709c8a0b23aa9a5b8c997ceb53fe2f737a0-53-1798389029-1798335029|Referer=https://streamxhd1.com/live1.php?stream=disney3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_06411c3f3568" tvg-name="[UPCOMING 2026-12-27 23:30] KAA Gent vs Royal Antwerp FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 23:30] KAA Gent vs Royal Antwerp FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_d12c0f4c94c2" tvg-name="[UPCOMING 2026-12-28 00:00] Miami Dolphins vs Los Angeles Chargers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-28 00:00] Miami Dolphins vs Los Angeles Chargers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -179,6 +195,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn7
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/espn7/index.m3u8?token=96ce50623e55212a77163b275bcbebabe6d9dac9-ed-1798389019-1798335019|Referer=https://streamxhd1.com/live1.php?stream=espn7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_fdc97c53d0a0" tvg-name="[UPCOMING 2026-12-28 00:15] KV Mechelen vs SV Zulte Waregem - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:15] KV Mechelen vs SV Zulte Waregem - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

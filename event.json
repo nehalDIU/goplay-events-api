@@ -1,78 +1,17 @@
 {
-  "updatedAt": "2026-12-27T00:35:24.578Z",
+  "updatedAt": "2026-12-27T00:45:29.434Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 123,
+  "playlistEntries": 125,
   "counts": {
-    "total": 83,
-    "live": 13,
+    "total": 82,
+    "live": 12,
     "upcoming": 40,
     "ended": 30,
     "unknown": 0
   },
-  "total": 53,
+  "total": 52,
   "events": [
-    {
-      "id": "evt_377b5eec8261",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "World Junior Ice Hockey Championships",
-      "teamA": "Sweden U20",
-      "teamB": "Finland U20",
-      "match": "Sweden U20 vs Finland U20",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/39512/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-      "startTime": "2026-12-26T20:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-27T20:30:00.000Z",
-      "date": "26/12/2026",
-      "time": "20:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "FOCK SPORTSU"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_377b5eec8261/streams",
-      "startLocal": "2026-12-27 02:30",
-      "startLocalIso": "2026-12-27T02:30:00",
-      "startLocalDate": "2026-12-27",
-      "startLocalTime": "02:30:00",
-      "endLocal": "2026-12-28 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "FOCK SPORTSU",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
-            "kid": "abc5b2883121012850ebda05b528c5ec",
-            "key": "e5250924f4b738905f7163a0134587a7",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_bfd43570ca21",
       "category": "American football",
@@ -835,8 +774,11 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SPORTSNET AQ",
+        "HD SERVER",
         "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ed7c44e1d48a/streams",
@@ -848,6 +790,49 @@
       "streams": [
         {
           "index": 1,
+          "name": "SPORTSNET AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/0ywm5zjcen/0ywm5zjcen/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "8c26b8371485fea59e5dc664af6cec09:981917f15d021b849b0b37e0b601c55e",
+            "kid": "8c26b8371485fea59e5dc664af6cec09",
+            "key": "981917f15d021b849b0b37e0b601c55e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63446/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -869,7 +854,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -885,8 +870,29 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-26/wpg-min in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 5,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -1157,7 +1163,8 @@
         "TAPMAD - AQ [50 FPS]",
         "WILLOW SPORTS AQ",
         "TEN SPORTS HD",
-        "PTV SPORTS HD"
+        "PTV SPORTS HD",
+        "FANCODE AQ (IND)"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_e7424311b6eb/streams",
@@ -1236,7 +1243,7 @@
           "name": "TAPMAD - AQ [50 FPS]",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "headers": {
             "Referer": "https://tapmad.com/"
           },
@@ -1299,6 +1306,27 @@
           "resolverType": "direct",
           "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
           "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "FANCODE AQ (IND)",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

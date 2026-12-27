@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T16:45:44.444Z
+#EXT-X-UPDATED: 2026-12-27T16:50:46.002Z
 
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -369,8 +369,11 @@ https://playztv.pages.dev/sss/index.m3u8
 https://khala.futvivosk.com/global/espn7/index.m3u8?token=ef257542e1cfbeb6f26b2a62afb89c41edfb19e4-e6-1798425032-1798371032|Referer=https://streamxhd1.com/live1.php?stream=espn7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_da9f14edb57f" tvg-name="[UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 00:30] Sampdoria vs Hellas Verona - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.44/hls/SIIIIA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_704f660fd49a" tvg-name="[UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 01:00] Crystal Palace vs Arsenal - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T15:05:23.421Z
+#EXT-X-UPDATED: 2026-12-27T15:25:36.718Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -109,6 +109,15 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397|Cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
+#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - HOTSTAR HINDI - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - HOTSTAR HINDI - [IND]
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218
+#EXTVLCOPT:http-origin=https://www.hotstar.com
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
+
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - SS EN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - SS EN - [IND]
 #EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 #EXTVLCOPT:http-cookie=__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008
@@ -141,15 +150,6 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
 https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?|Cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
-
-#EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - HOTSTAR HINDI - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - HOTSTAR HINDI - [IND]
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218
-#EXTVLCOPT:http-origin=https://www.hotstar.com
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?|Cookie=hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218&Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com
 
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - HOTSTAR KAN - [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - HOTSTAR KAN - [IND]
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
@@ -325,14 +325,6 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://99.envivos85x.beer:443/disney2/mono.m3u8?token=2c0eeb845071c4f4d1c9e24ac3111bbd1d5469e2-10-1798393504-1798375504|Referer=https://stream85x.sbs/global1.php?channel=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_7eb46a3ff1c1" tvg-name="[UPCOMING 2026-12-27 22:00] Al Khaldiya vs Sitra - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al Khaldiya vs Sitra - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_ed95a03f3e2c" tvg-name="[UPCOMING 2026-12-27 22:00] Al-Muharraq SC vs Hidd - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:00] Al-Muharraq SC vs Hidd - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_aeffc649716a" tvg-name="[UPCOMING 2026-12-27 22:15] Cesena vs Pisa - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-27 22:15] Cesena vs Pisa - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

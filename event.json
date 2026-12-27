@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:15:31.740Z",
+  "updatedAt": "2026-12-27T01:20:31.410Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 135,
@@ -1384,7 +1384,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "HBO MAX AQ",
+        "HBO MAX EN/ES AQ",
         "FOX SPORTS ES AQ",
         "WWE LIVE FHD",
         "EUROSPORT - AQ",
@@ -1401,7 +1401,7 @@
       "streams": [
         {
           "index": 1,
-          "name": "HBO MAX AQ",
+          "name": "HBO MAX EN/ES AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ckszo93wr/out/v1/276915e30a674f279fa23d2d051cac89/cenc.mpd",

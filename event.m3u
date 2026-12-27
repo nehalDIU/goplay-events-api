@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T18:00:41.191Z
+#EXT-X-UPDATED: 2026-12-27T18:10:31.070Z
 
 #EXTINF:-1 tvg-id="evt_aeffc649716a" tvg-name="[LIVE] Cesena vs Pisa - LAB IT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Cesena vs Pisa - LAB IT AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -357,6 +357,12 @@ http://193.47.62.59/hls/LILILI.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3cf31d39c064af36f751169ca7ea152e:4db5e454322371065ef3787597ad46d1
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4ycx6rpolm/out/v1/a57e367309474034ad98427441adcc3b/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_3c6817a8459f" tvg-name="[LIVE] New York Jets vs New England Patriots - NFL GAMEPASS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] New York Jets vs New England Patriots - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3d8187b5fe7f1a864c94c7eb05c3cb1c:90232bf60ac487361e0ac66dc0361728
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k6vkvkrlcj/out/v1/874b37b03c734d2ab674f14d9d613cbd/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_3c6817a8459f" tvg-name="[LIVE] New York Jets vs New England Patriots - CBS STATION FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] New York Jets vs New England Patriots - CBS STATION FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

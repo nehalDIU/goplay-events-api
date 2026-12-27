@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T00:45:29.434Z",
+  "updatedAt": "2026-12-27T00:50:28.205Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 125,
+  "playlistEntries": 130,
   "counts": {
     "total": 82,
     "live": 12,
@@ -423,10 +423,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3694/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-26T23:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-27T23:00:00.000Z",
+      "endTime": "2026-12-27T02:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T02:00:00.000Z",
       "date": "26/12/2026",
       "time": "23:00:00",
       "status": "live",
@@ -435,6 +435,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SKY TOP EVENT DE AQ",
         "PlayZ TV Live",
         "PLAYZTV Live [FHD]"
       ],
@@ -444,10 +445,35 @@
       "startLocalIso": "2026-12-27T05:00:00",
       "startLocalDate": "2026-12-27",
       "startLocalTime": "05:00:00",
-      "endLocal": "2026-12-28 05:00",
+      "endLocal": "2026-12-27 08:00",
       "streams": [
         {
           "index": 1,
+          "name": "SKY TOP EVENT DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+            "kid": "368bd4ebe301406897324bc777650411",
+            "key": "69d27c2c2b7de927d67aacc973259901",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -469,7 +495,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -485,7 +511,6 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-26/tb-fla in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
@@ -604,10 +629,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3697/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-27T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-28T00:00:00.000Z",
+      "endTime": "2026-12-27T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T03:00:00.000Z",
       "date": "27/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -616,8 +641,10 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "HD SERVER",
         "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b0c2d57df69e/streams",
@@ -625,10 +652,30 @@
       "startLocalIso": "2026-12-27T06:00:00",
       "startLocalDate": "2026-12-27",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-28 06:00",
+      "endLocal": "2026-12-27 09:00",
       "streams": [
         {
           "index": 1,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63449/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -650,7 +697,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -666,8 +713,29 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-26/pit-car in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -683,10 +751,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3685/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-27T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-28T00:00:00.000Z",
+      "endTime": "2026-12-27T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T03:00:00.000Z",
       "date": "27/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -695,8 +763,10 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "HD SERVER",
         "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_aaac1a2ca28a/streams",
@@ -704,10 +774,30 @@
       "startLocalIso": "2026-12-27T06:00:00",
       "startLocalDate": "2026-12-27",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-28 06:00",
+      "endLocal": "2026-12-27 09:00",
       "streams": [
         {
           "index": 1,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63451/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -729,7 +819,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -745,8 +835,29 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-26/det-nsh in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -762,10 +873,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3676/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-27T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-28T00:00:00.000Z",
+      "endTime": "2026-12-27T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T03:00:00.000Z",
       "date": "27/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -786,7 +897,7 @@
       "startLocalIso": "2026-12-27T06:00:00",
       "startLocalDate": "2026-12-27",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-28 06:00",
+      "endLocal": "2026-12-27 09:00",
       "streams": [
         {
           "index": 1,
@@ -908,10 +1019,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-27T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-28T00:00:00.000Z",
+      "endTime": "2026-12-27T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T03:00:00.000Z",
       "date": "27/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -920,8 +1031,10 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "HD SERVER",
         "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cb9ac5f0b323/streams",
@@ -929,10 +1042,30 @@
       "startLocalIso": "2026-12-27T06:00:00",
       "startLocalDate": "2026-12-27",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-28 06:00",
+      "endLocal": "2026-12-27 09:00",
       "streams": [
         {
           "index": 1,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63450/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -954,7 +1087,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -970,8 +1103,29 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-26/tor-mtl in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -987,10 +1141,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3704/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-27T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-28T00:00:00.000Z",
+      "endTime": "2026-12-27T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-27T03:00:00.000Z",
       "date": "27/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -999,8 +1153,10 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "HD SERVER",
         "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_37f2faca2bdf/streams",
@@ -1008,10 +1164,30 @@
       "startLocalIso": "2026-12-27T06:00:00",
       "startLocalDate": "2026-12-27",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-28 06:00",
+      "endLocal": "2026-12-27 09:00",
       "streams": [
         {
           "index": 1,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63447/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -1033,7 +1209,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1049,8 +1225,29 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-26/nj-buf in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

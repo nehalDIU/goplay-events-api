@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T13:30:53.047Z
+#EXT-X-UPDATED: 2026-12-27T13:50:26.810Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -47,26 +47,6 @@ http://193.47.62.44/hls/QAQAQAAAAAa.m3u8|Referer=http://www.fawanews.sc/&Origin=
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_b1b7ea623a8b" tvg-name="[LIVE] Modena vs Palermo - SERIE BKT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Modena vs Palermo - SERIE BKT AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=320ecc1d791469aa3285967494309d62:b6ee72c9bab0fc30444e615f55a616c9
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_b1b7ea623a8b" tvg-name="[LIVE] Modena vs Palermo - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Modena vs Palermo - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel13.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_b1b7ea623a8b" tvg-name="[LIVE] Modena vs Palermo - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark" group-title="Live Events - Football", [LIVE] Modena vs Palermo - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/LTTTAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ed19ef57833f" tvg-name="[LIVE] Heart of Midlothian vs Hibernian - PARAMOUNT+ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [LIVE] Heart of Midlothian vs Hibernian - PARAMOUNT+ AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

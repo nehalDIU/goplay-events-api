@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T16:00:37.106Z
+#EXT-X-UPDATED: 2026-12-27T16:05:26.820Z
 
 #EXTINF:-1 tvg-id="evt_e5f7d2dec944" tvg-name="[LIVE] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -309,13 +309,25 @@ http://193.47.62.44/hls/JRRRAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - SPORTDIGITAL+ 1 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - SPORTDIGITAL+ 1 - AQ
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - SPORTDIGITAL+ 1 FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - SPORTDIGITAL+ 1 FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
 
 #EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - TAPMAD - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - BeIN Arabic - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - BeIN Arabic - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://streams.thefoxhole.app/live/203759/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://ez.romera.site/coren/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - ARABIA HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - ARABIA HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://27day.publicvm.com/hls/2/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_d8740e8919e2" tvg-name="[LIVE] Al-Nassr vs Al Wasl - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al Wasl - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:45:32.029Z",
+  "updatedAt": "2026-12-27T11:50:31.300Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 152,
@@ -516,9 +516,9 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": {
-            "raw": "b6ee72c9bab0fc30444e615f55a616c9:320ecc1d791469aa3285967494309d62",
-            "kid": "b6ee72c9bab0fc30444e615f55a616c9",
-            "key": "320ecc1d791469aa3285967494309d62",
+            "raw": "320ecc1d791469aa3285967494309d62:b6ee72c9bab0fc30444e615f55a616c9",
+            "kid": "320ecc1d791469aa3285967494309d62",
+            "key": "b6ee72c9bab0fc30444e615f55a616c9",
             "type": "clearkey"
           },
           "resolverUrl": null,

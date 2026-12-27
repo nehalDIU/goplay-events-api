@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T20:05:26.275Z
+#EXT-X-UPDATED: 2026-12-27T20:25:27.125Z
 
 #EXTINF:-1 tvg-id="evt_40d5b3572e72" tvg-name="[LIVE] Bath Rugby vs Leicester Tigers - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [LIVE] Bath Rugby vs Leicester Tigers - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -551,8 +551,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1
 https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=6926ff38c2f24611f91bfe515e984399cfe4ab8c-da-1798444825-1798390825|Referer=https://streamxhd1.com/live1.php?stream=canal5mx&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_b32a247683ea" tvg-name="[UPCOMING 2026-12-28 04:00] St. Louis Blues vs New York Rangers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-28 04:00] St. Louis Blues vs New York Rangers - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_9ef8949942e9" tvg-name="[UPCOMING 2026-12-28 05:00] Orlando Magic vs Milwaukee Bucks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-28 05:00] Orlando Magic vs Milwaukee Bucks - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

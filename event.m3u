@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-27T16:30:36.141Z
+#EXT-X-UPDATED: 2026-12-27T16:35:27.419Z
 
 #EXTINF:-1 tvg-id="evt_9f14fd7a8a32" tvg-name="[LIVE] India vs Sri Lanka - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark" group-title="Live Events - Cricket", [LIVE] India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -260,10 +260,23 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1
 #KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[LIVE] Manchester United vs Nottingham Forest - MYCO BD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Nottingham Forest - MYCO BD - AQ
+#EXTVLCOPT:http-referrer=https://myco.io/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8|Referer=https://myco.io/
+
 #EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[LIVE] Manchester United vs Nottingham Forest - USA NETWORK HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Nottingham Forest - USA NETWORK HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63483/load-playlist-multi?|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[LIVE] Manchester United vs Nottingham Forest - BeIN Arabic - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Nottingham Forest - BeIN Arabic - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://streams.thefoxhole.app/live/198994/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[LIVE] Manchester United vs Nottingham Forest - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Nottingham Forest - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.ylpkooralive.online/live1/master.m3u8
 
 #EXTINF:-1 tvg-id="evt_c2e7f343b059" tvg-name="[LIVE] Manchester United vs Nottingham Forest - HD QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Nottingham Forest - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

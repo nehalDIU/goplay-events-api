@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T02:30:37.534Z",
+  "updatedAt": "2026-12-28T02:35:27.018Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 139,
+  "playlistEntries": 147,
   "counts": {
     "total": 57,
     "live": 13,
@@ -267,9 +267,14 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NBA BLAZERS AQ",
+        "NBA PISTONS AQ",
+        "SERVER 1 HD",
+        "HD SERVER",
         "PlayZ TV Live",
         "PLAYZTV Live [FHD]",
-        "HD SERVER"
+        "HD QUALITY",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_0a4f15cc45d8/streams",
@@ -281,6 +286,87 @@
       "streams": [
         {
           "index": 1,
+          "name": "NBA BLAZERS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://digitalstream.nba.com/s/q/iq__2L73hVaJJFEQSwFrXi7PfUDddALM/rep/playout/default/hls-clear/playlist.m3u8?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "NBA PISTONS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://digitalstream.nba.com/s/q/iq__2fHZ2hFTf84tZfJEyoTccjm4VrfB/rep/playout/default/hls-clear/playlist.m3u8?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63514/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b470af39a274bb1f9aa2&wsABSTime=1798439641",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -302,7 +388,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 6,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -318,18 +404,18 @@
             "customUa": false
           },
           "playable": false,
-          "tag": "----no---",
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2026-12-27/por-det in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 3,
-          "name": "HD SERVER",
+          "index": 7,
+          "name": "HD QUALITY",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b470af39a274bb1f9aa2&wsABSTime=1798439641",
+          "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f63729c-d114-46b3-b09a-98e05a9ac40f/master.m3u8",
           "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel47/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,
@@ -340,8 +426,29 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/SSSSA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -357,10 +464,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3684/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-28T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T00:00:00.000Z",
+      "endTime": "2026-12-28T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-28T03:00:00.000Z",
       "date": "28/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -380,7 +487,7 @@
       "startLocalIso": "2026-12-28T06:00:00",
       "startLocalDate": "2026-12-28",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-29 06:00",
+      "endLocal": "2026-12-28 09:00",
       "streams": [
         {
           "index": 1,
@@ -479,10 +586,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3700/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-28T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T00:00:00.000Z",
+      "endTime": "2026-12-28T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-28T03:00:00.000Z",
       "date": "28/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -502,7 +609,7 @@
       "startLocalIso": "2026-12-28T06:00:00",
       "startLocalDate": "2026-12-28",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-29 06:00",
+      "endLocal": "2026-12-28 09:00",
       "streams": [
         {
           "index": 1,
@@ -601,10 +708,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3677/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-28T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T00:00:00.000Z",
+      "endTime": "2026-12-28T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-28T03:00:00.000Z",
       "date": "28/12/2026",
       "time": "00:00:00",
       "status": "live",
@@ -625,7 +732,7 @@
       "startLocalIso": "2026-12-28T06:00:00",
       "startLocalDate": "2026-12-28",
       "startLocalTime": "06:00:00",
-      "endLocal": "2026-12-29 06:00",
+      "endLocal": "2026-12-28 09:00",
       "streams": [
         {
           "index": 1,
@@ -1168,10 +1275,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/3682/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
       "startTime": "2026-12-28T01:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T01:00:00.000Z",
+      "endTime": "2026-12-28T04:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-28T04:00:00.000Z",
       "date": "28/12/2026",
       "time": "01:00:00",
       "status": "live",
@@ -1192,7 +1299,7 @@
       "startLocalIso": "2026-12-28T07:00:00",
       "startLocalDate": "2026-12-28",
       "startLocalTime": "07:00:00",
-      "endLocal": "2026-12-29 07:00",
+      "endLocal": "2026-12-28 10:00",
       "streams": [
         {
           "index": 1,
@@ -1673,6 +1780,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NBA TIMBERWOLVES AQ",
+        "NBA WARRIORS AQ",
         "HD SERVER",
         "HD SERVER",
         "PlayZ TV Live",
@@ -1690,6 +1799,46 @@
       "streams": [
         {
           "index": 1,
+          "name": "NBA TIMBERWOLVES AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://digitalstream.nba.com/s/q/iq__3bRFKwF83NjMW3zAXLbQrzVye12Y/rep/playout/default/hls-clear/playlist.m3u8?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "NBA WARRIORS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://digitalstream.nba.com/s/q/iq__3yAnGGJLhcb5WkJFdLsuLt2MtRUm/rep/playout/default/hls-clear/playlist.m3u8?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1709,7 +1858,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -1730,7 +1879,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -1752,7 +1901,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -1771,7 +1920,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2026-12-27/min-gs in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1793,7 +1942,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -1828,10 +1977,10 @@
       "teamBFlag": "https://img.sofascore.com/api/v1/team/6391/image",
       "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
       "startTime": "2026-12-28T01:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T01:30:00.000Z",
+      "endTime": "2026-12-28T04:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-28T04:30:00.000Z",
       "date": "28/12/2026",
       "time": "01:30:00",
       "status": "live",
@@ -1851,7 +2000,7 @@
       "startLocalIso": "2026-12-28T07:30:00",
       "startLocalDate": "2026-12-28",
       "startLocalTime": "07:30:00",
-      "endLocal": "2026-12-29 07:30",
+      "endLocal": "2026-12-28 10:30",
       "streams": [
         {
           "index": 1,
@@ -1967,6 +2116,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NBA GRIZZLIES AQ",
+        "NBA LAKERS AQ",
         "HD SERVER",
         "HD SERVER",
         "PlayZ TV Live",
@@ -1984,6 +2135,46 @@
       "streams": [
         {
           "index": 1,
+          "name": "NBA GRIZZLIES AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://digitalstream.nba.com/s/q/iq__b6JoeFkiJ48o5vVnaVTopEk2YBM/rep/playout/default/hls-clear/playlist.m3u8?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "NBA LAKERS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://digitalstream.nba.com/s/q/iq__3uLac6314LGmUi4uBv8GXujFP2So/rep/playout/default/hls-clear/playlist.m3u8?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2003,7 +2194,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "resolverType": "direct",
@@ -2024,7 +2215,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "PlayZ TV Live",
           "type": "sp",
           "resolverType": "sp",
@@ -2046,7 +2237,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -2065,7 +2256,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2026-12-27/mem-lal in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2087,7 +2278,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

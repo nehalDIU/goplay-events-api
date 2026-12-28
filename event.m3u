@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T14:05:29.121Z
+#EXT-X-UPDATED: 2026-12-28T14:35:28.098Z
 
 #EXTINF:-1 tvg-id="evt_c01accf2dfd2" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -107,6 +107,27 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-id="evt_d16dd5272034" tvg-name="[UPCOMING 2026-12-28 21:00] El Gouna FC vs Ghazl El Mahalla FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 21:00] El Gouna FC vs Ghazl El Mahalla FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[UPCOMING 2026-12-28 21:00] Globe Soccer Awards - beIN ENGLISH FHD" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [UPCOMING 2026-12-28 21:00] Globe Soccer Awards - beIN ENGLISH FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[UPCOMING 2026-12-28 21:00] Globe Soccer Awards - beIN SPORTS FHD" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [UPCOMING 2026-12-28 21:00] Globe Soccer Awards - beIN SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[UPCOMING 2026-12-28 21:00] Globe Soccer Awards - beIN ESPNAOL FHD" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [UPCOMING 2026-12-28 21:00] Globe Soccer Awards - beIN ESPNAOL FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_deb81b63d7aa" tvg-name="[UPCOMING 2026-12-28 23:00] Harlequin FC vs Northampton Saints - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [UPCOMING 2026-12-28 23:00] Harlequin FC vs Northampton Saints - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

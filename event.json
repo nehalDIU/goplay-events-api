@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T14:05:29.121Z",
+  "updatedAt": "2026-12-28T14:35:28.098Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 150,
+  "playlistEntries": 153,
   "counts": {
-    "total": 86,
+    "total": 87,
     "live": 3,
-    "upcoming": 74,
+    "upcoming": 75,
     "ended": 9,
     "unknown": 0
   },
-  "total": 77,
+  "total": 78,
   "events": [
     {
       "id": "evt_c01accf2dfd2",
@@ -646,6 +646,119 @@
           "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RWwlMjBHb3VuYSUyMEZDJTIwdnMlMjBHaGF6bCUyMEVsJTIwTWFoYWxsYSUyMEZD",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_1dfc9cd52d2a",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Globe Soccer Awards",
+      "teamA": "Globe Soccer Awards",
+      "teamB": "Globe Soccer Awards",
+      "match": "Globe Soccer Awards",
+      "teamAFlag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+      "teamBFlag": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+      "eventLogo": "https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",
+      "startTime": "2026-12-28T15:00:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-29T15:00:00.000Z",
+      "date": "28/12/2026",
+      "time": "15:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#FF0000",
+      "streamNames": [
+        "beIN ENGLISH FHD",
+        "beIN SPORTS FHD",
+        "beIN ESPNAOL FHD"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_1dfc9cd52d2a/streams",
+      "startLocal": "2026-12-28 21:00",
+      "startLocalIso": "2026-12-28T21:00:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "21:00:00",
+      "endLocal": "2026-12-29 21:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "beIN ENGLISH FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "kid": "7995c724a13748ed970840a8ab5bb9b3",
+            "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "beIN SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe",
+            "kid": "27759a440e8ad821b800b3de00cd5851",
+            "key": "1b8743adee559f27845f55e8b4d639fe",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "beIN ESPNAOL FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c",
+            "kid": "74cbe15488783fab07ff8c702fabafcd",
+            "key": "bb607803a49c2d6104f845e7886c971c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

@@ -1,25 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T20:00:40.814Z
-
-#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel12.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-
-#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/LEEEEA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-28T20:05:29.779Z
 
 #EXTINF:-1 tvg-id="evt_09ff9d2d4445" tvg-name="[LIVE] CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -432,11 +413,79 @@ http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http:/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_b5c63ffa614a" tvg-name="[UPCOMING 2026-12-29 14:30] Bangladesh Police FC vs Arambagh Krira Sangha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 14:30] Bangladesh Police FC vs Arambagh Krira Sangha - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_7e1179671ac8" tvg-name="[UPCOMING 2026-12-29 14:30] City Club Dhaka vs Dhaka Wanderers Club - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 14:30] City Club Dhaka vs Dhaka Wanderers Club - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_07319c0d4f9f" tvg-name="[UPCOMING 2026-12-29 14:30] Bashundhara Kings vs PWD SC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 14:30] Bashundhara Kings vs PWD SC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_8b5b86111160" tvg-name="[UPCOMING 2026-12-29 14:45] Melbourne Victory vs Wellington Phoenix - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 14:45] Melbourne Victory vs Wellington Phoenix - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_cb9d84177326" tvg-name="[UPCOMING 2026-12-29 18:55] United vs Khor Fakkan - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] United vs Khor Fakkan - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_96322b6c67b0" tvg-name="[UPCOMING 2026-12-29 18:55] Al-Sharjah vs Al-Nasr Dubai - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] Al-Sharjah vs Al-Nasr Dubai - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_5d4630fde049" tvg-name="[UPCOMING 2026-12-29 18:55] Hatta vs Shabab Al-Ahli Dubai - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] Hatta vs Shabab Al-Ahli Dubai - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_b373841a7e42" tvg-name="[UPCOMING 2026-12-29 21:00] Tala'ea El-Gaish vs Cleopatra FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 21:00] Tala'ea El-Gaish vs Cleopatra FC - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_a9437acdf809" tvg-name="[UPCOMING 2026-12-29 21:00] Wadi Degla vs Asyut Petroleum - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 21:00] Wadi Degla vs Asyut Petroleum - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_8778854ba97a" tvg-name="[UPCOMING 2026-12-29 21:40] Al-Wahda FC vs Al-Jazira - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 21:40] Al-Wahda FC vs Al-Jazira - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_4f5f370bf9e9" tvg-name="[UPCOMING 2026-12-29 21:40] Khor Fakkan vs Al-Ittihad Kalba - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 21:40] Khor Fakkan vs Al-Ittihad Kalba - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_ba2c8f3faff7" tvg-name="[UPCOMING 2026-12-29 21:45] Al-Ain vs Ajman - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 21:45] Al-Ain vs Ajman - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[UPCOMING 2026-12-30 00:00] Wrexham vs Blackburn Rovers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] Wrexham vs Blackburn Rovers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_8c2e2bbe8211" tvg-name="[UPCOMING 2026-12-30 00:00] CD Tropezón vs Rayo Cantabria - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/853/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] CD Tropezón vs Rayo Cantabria - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_5d1b66ebfc06" tvg-name="[UPCOMING 2026-12-30 00:00] ZED FC vs Smouha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] ZED FC vs Smouha - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_8963eff2055d" tvg-name="[UPCOMING 2026-12-30 00:00] Modern Sport FC vs Al-Masry - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] Modern Sport FC vs Al-Masry - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_27232cfc9a60" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_069b456ca33a" tvg-name="[UPCOMING 2026-12-30 01:00] Hapoel Tel-Aviv vs Maccabi Tel Aviv - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-30 01:00] Hapoel Tel-Aviv vs Maccabi Tel Aviv - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_7cdd820e592c" tvg-name="[UPCOMING 2026-12-30 01:00] Forest Green Rovers vs Solihull Moors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/173/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 01:00] Forest Green Rovers vs Solihull Moors - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T17:20:34.263Z
+#EXT-X-UPDATED: 2026-12-28T17:25:28.701Z
 
 #EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -74,11 +74,13 @@ https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd|co
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/IBBBAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_17a73a66def9" tvg-name="[UPCOMING 2026-12-29 00:00] Al Ahly FC vs Al-Ittihad Alexandria - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 00:00] Al Ahly FC vs Al-Ittihad Alexandria - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_b1570c621506" tvg-name="[UPCOMING 2026-12-29 00:00] Al Ahly FC vs Al-Ittihad Alexandria - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 00:00] Al Ahly FC vs Al-Ittihad Alexandria - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live1080.nyxelledgepipeline.com/live/channel24.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_8bd9ab2fa2c2" tvg-name="[UPCOMING 2026-12-29 00:00] Canal SC vs Suez Petrojet FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 00:00] Canal SC vs Suez Petrojet FC - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[UPCOMING 2026-12-29 00:00] Canal SC vs Suez Petrojet FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 00:00] Canal SC vs Suez Petrojet FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

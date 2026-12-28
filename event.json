@@ -1,149 +1,17 @@
 {
-  "updatedAt": "2026-12-28T19:10:31.233Z",
+  "updatedAt": "2026-12-28T19:15:28.917Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 162,
+  "playlistEntries": 157,
   "counts": {
-    "total": 82,
-    "live": 8,
+    "total": 81,
+    "live": 7,
     "upcoming": 68,
     "ended": 6,
     "unknown": 0
   },
-  "total": 76,
+  "total": 75,
   "events": [
-    {
-      "id": "evt_deb81b63d7aa",
-      "category": "Rugby",
-      "categoryLogo": "https://cat-logo.pages.dev/rugby-1.png",
-      "eventName": "Prem Rugby",
-      "teamA": "Harlequin FC",
-      "teamB": "Northampton Saints",
-      "match": "Harlequin FC vs Northampton Saints",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4201/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4194/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-      "startTime": "2026-12-28T17:00:00.000Z",
-      "endTime": "2026-12-28T20:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-28T20:00:00.000Z",
-      "date": "28/12/2026",
-      "time": "17:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS AQ",
-        "NOVA SPORT CZ AQ",
-        "STAN SPORTS AQ (AUS)",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_deb81b63d7aa/streams",
-      "startLocal": "2026-12-28 23:00",
-      "startLocalIso": "2026-12-28T23:00:00",
-      "startLocalDate": "2026-12-28",
-      "startLocalTime": "23:00:00",
-      "endLocal": "2026-12-29 02:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "NOVA SPORT CZ AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "STAN SPORTS AQ (AUS)",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b329f26061a6b32981e0750085e11e31cbd453ebf3c0e31471aabd7190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353837422f43454e4378414c4c3a0001117000582008fc5d8b09ae150813ad4fc341fa3fe690ceba0135342d73e20a1087a320dd63"
-          },
-          "drm": {
-            "raw": "b9a221bcb9c83134b62f2555ed14d9a2:964fbf02252441107af696cb69fb8039",
-            "kid": "b9a221bcb9c83134b62f2555ed14d9a2",
-            "key": "964fbf02252441107af696cb69fb8039",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/IBBBAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_b1570c621506",
       "category": "Football",
@@ -612,10 +480,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "DAZN EN AQ",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
-        "SKY SPORTS DARTS FHD",
         "PDC.TV [FHD]",
         "SD STREAM"
       ],
@@ -629,31 +495,6 @@
       "streams": [
         {
           "index": 1,
-          "name": "DAZN EN AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zdmcwzr1bf/out/v1/e46d0a72f99b48dea36740bf59daf69d/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "97ac4ae5ae2c95cf429cb1a9079d8182:01660c78436d3f312b5135d4d047797b",
-            "kid": "97ac4ae5ae2c95cf429cb1a9079d8182",
-            "key": "01660c78436d3f312b5135d4d047797b",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -676,7 +517,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 2,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -699,33 +540,14 @@
           "playable": true
         },
         {
-          "index": 4,
-          "name": "SKY SPORTS DARTS FHD",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/sky-sports-darts-33944",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/sky-sports-darts-33944 in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 5,
+          "index": 3,
           "name": "PDC.TV [FHD]",
           "type": "embed",
           "resolverType": "embed",
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/darts/2026-12-28/world-championships-day-15-morning-session",
+          "resolverUrl": "https://streamer.st/embed/darts/2026-12-28/world-championships-day-15-evening-session",
           "resolverKey": "playback_url",
           "resolverMethod": "GET",
           "flags": {
@@ -734,10 +556,10 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-28/world-championships-day-15-morning-session in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-28/world-championships-day-15-evening-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 6,
+          "index": 4,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

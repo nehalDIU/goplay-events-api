@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:30:40.747Z",
+  "updatedAt": "2026-12-28T16:35:27.426Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 159,
@@ -235,8 +235,8 @@
       "time": "15:00:00",
       "status": "live",
       "isLive": true,
-      "isHot": false,
-      "priority": -1,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#FF0000",
       "streamNames": [
         "DAZN EN/IT/FR/POR AQ",

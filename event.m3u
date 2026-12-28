@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T10:20:27.552Z
+#EXT-X-UPDATED: 2026-12-28T10:40:30.893Z
 
 #EXTINF:-1 tvg-id="evt_c01accf2dfd2" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -262,16 +262,20 @@ https://playztv.pages.dev/sss/index.m3u8
 https://khala.futvivosk.com/global/espn2/index.m3u8?token=66aee0d6a0abf115c280dd6d6fca79fac7f79082-11-1798459213-1798405213|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_82489b2d155a" tvg-name="[UPCOMING 2026-12-29 08:00] Phoenix Suns vs Golden State Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 08:00] Phoenix Suns vs Golden State Warriors - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/5289950218950266688_1_7930558136153789488/playlist.m3u8?sign=e3549da0f81f5476c86be2a36759e5e3&t=1798425157|http-referer=https://sportslivenow.top/
+https://khala.futvivosk.com/global/nba3/index.m3u8?token=b9f855e5cc5ed11b46dc1b999536e88b2c03c68f-5e-1798459210-1798405210|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_843228365200" tvg-name="[UPCOMING 2026-12-29 09:30] Denver Nuggets vs Minnesota Timberwolves - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 09:30] Denver Nuggets vs Minnesota Timberwolves - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/3560567962039996224_1_2690583136068686896/playlist.m3u8?sign=76fd9eab32041fe961188c9eb52b0dfa&t=1798425175|http-referer=https://sportslivenow.top/
+https://khala.futvivosk.com/global/nba4/index.m3u8?token=cfc301fef69063f436b0b4a419d4c4c6234752c5-11-1798459211-1798405211|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5bbd6a62c008" tvg-name="[UPCOMING 2026-12-29 14:15] Hobart Hurricanes vs Melbourne Stars - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-29 14:15] Hobart Hurricanes vs Melbourne Stars - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

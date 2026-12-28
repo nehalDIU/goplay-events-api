@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T13:05:24.524Z
+#EXT-X-UPDATED: 2026-12-28T14:05:29.121Z
 
 #EXTINF:-1 tvg-id="evt_c01accf2dfd2" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -68,6 +68,18 @@ https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_57f93f4bd626" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=97ac4ae5ae2c95cf429cb1a9079d8182:01660c78436d3f312b5135d4d047797b
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zdmcwzr1bf/out/v1/e46d0a72f99b48dea36740bf59daf69d/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_57f93f4bd626" tvg-name="[LIVE] Darts - DAZN DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e7d6fd192ce0722e0633a960312f42d:3d157d6d265be87d0b1b2869c9f10bfb
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/lhksnspzul/out/v1/213c7cc9859f47d186a38ad6dc59c719/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_57f93f4bd626" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

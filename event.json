@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:35:27.426Z",
+  "updatedAt": "2026-12-28T16:40:34.111Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 159,
@@ -244,6 +244,8 @@
         "beIN SPORTS FHD",
         "BEIN SPORTS ES AQ",
         "SKY TOP EVENT DE AQ",
+        "DAZN ES AQ",
+        "DAZN PT AQ",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -379,6 +381,30 @@
         },
         {
           "index": 6,
+          "name": "DAZN PT AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488",
+            "kid": "cb3277e076c0eea770b5a2e7d01ccbda",
+            "key": "61e509dc1b1f99dcb9256190446bf488",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "audio": "pt"
+        },
+        {
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",

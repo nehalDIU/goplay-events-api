@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T00:35:41.715Z
+#EXT-X-UPDATED: 2026-12-28T00:55:27.700Z
 
 #EXTINF:-1 tvg-id="evt_dc7a9849617d" tvg-name="[LIVE] Chicago Blackhawks vs Philadelphia Flyers - SPORTNET - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Chicago Blackhawks vs Philadelphia Flyers - SPORTNET - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -47,30 +47,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_3acfc90694ce" tvg-name="[LIVE] Kansas City Chiefs vs San Francisco 49ers - CBS STATION FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Kansas City Chiefs vs San Francisco 49ers - CBS STATION FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_3acfc90694ce" tvg-name="[LIVE] Kansas City Chiefs vs San Francisco 49ers - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Kansas City Chiefs vs San Francisco 49ers - PlayZTV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_3acfc90694ce" tvg-name="[LIVE] Kansas City Chiefs vs San Francisco 49ers - SERVER 2 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Kansas City Chiefs vs San Francisco 49ers - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_3acfc90694ce" tvg-name="[LIVE] Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.55/hls/KIKIKIAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_b32a247683ea" tvg-name="[LIVE] St. Louis Blues vs New York Rangers - SPORTCAST - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] St. Louis Blues vs New York Rangers - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

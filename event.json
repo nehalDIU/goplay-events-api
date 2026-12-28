@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:35:28.037Z",
+  "updatedAt": "2026-12-28T15:50:41.152Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 164,
@@ -12,121 +12,6 @@
   },
   "total": 78,
   "events": [
-    {
-      "id": "evt_c01accf2dfd2",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "D3 Trophy T20 2026",
-      "teamA": "D3 Trophy T20",
-      "teamB": "D3 Trophy T20",
-      "match": "D3 Trophy T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "eventLogo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-      "startTime": "2026-12-28T06:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T06:30:00.000Z",
-      "date": "28/12/2026",
-      "time": "06:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "T SPORTS HD",
-        "T SPORTS - AQ",
-        "T SPORTS FHD",
-        "FANCODE [IND]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_c01accf2dfd2/streams",
-      "startLocal": "2026-12-28 12:30",
-      "startLocalIso": "2026-12-28T12:30:00",
-      "startLocalDate": "2026-12-28",
-      "startLocalTime": "12:30:00",
-      "endLocal": "2026-12-29 12:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "T SPORTS HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "T SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "T SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "FANCODE [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
-          "headers": {
-            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-            "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
     {
       "id": "evt_100053a663fc",
       "category": "Cricket",
@@ -356,6 +241,121 @@
             "customUa": false
           },
           "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_15524b92cf47",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "D3 Trophy T20 2026",
+      "teamA": "D3 Trophy T20",
+      "teamB": "D3 Trophy T20",
+      "match": "D3 Trophy T20",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
+      "eventLogo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
+      "startTime": "2026-12-28T12:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2026-12-29T12:30:00.000Z",
+      "date": "28/12/2026",
+      "time": "12:30:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "T SPORTS HD",
+        "T SPORTS - AQ",
+        "T SPORTS FHD",
+        "FANCODE [IND]"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_15524b92cf47/streams",
+      "startLocal": "2026-12-28 18:30",
+      "startLocalIso": "2026-12-28T18:30:00",
+      "startLocalDate": "2026-12-28",
+      "startLocalTime": "18:30:00",
+      "endLocal": "2026-12-29 18:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "T SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "T SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "T SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

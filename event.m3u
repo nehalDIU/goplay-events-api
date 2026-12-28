@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T17:25:28.701Z
+#EXT-X-UPDATED: 2026-12-28T17:30:37.649Z
 
 #EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -55,17 +55,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_deb81b63d7aa" tvg-name="[LIVE] Harlequin FC vs Northampton Saints - FLO SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [LIVE] Harlequin FC vs Northampton Saints - FLO SPORTS AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
-
 #EXTINF:-1 tvg-id="evt_deb81b63d7aa" tvg-name="[LIVE] Harlequin FC vs Northampton Saints - STAN SPORTS AQ (AUS)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [LIVE] Harlequin FC vs Northampton Saints - STAN SPORTS AQ (AUS)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7
-https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1320a1061a6b13199907503b2b7ee7a0144fa19b44128bf451a8e1190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353830422f43454e4378414c4c3a0001117000582034d640977774b8bea724d695ab6fc039de0c9f05daea8edd0300c1eefa03845f
+#KODIPROP:inputstream.adaptive.license_key=b9a221bcb9c83134b62f2555ed14d9a2:964fbf02252441107af696cb69fb8039
+https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b329f26061a6b32981e0750085e11e31cbd453ebf3c0e31471aabd7190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353837422f43454e4378414c4c3a0001117000582008fc5d8b09ae150813ad4fc341fa3fe690ceba0135342d73e20a1087a320dd63
 
 #EXTINF:-1 tvg-id="evt_deb81b63d7aa" tvg-name="[LIVE] Harlequin FC vs Northampton Saints - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [LIVE] Harlequin FC vs Northampton Saints - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

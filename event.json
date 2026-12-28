@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T17:25:28.701Z",
+  "updatedAt": "2026-12-28T17:30:37.649Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 157,
+  "playlistEntries": 156,
   "counts": {
     "total": 85,
     "live": 2,
@@ -250,7 +250,6 @@
       "streamNames": [
         "TNT SPORTS AQ",
         "NOVA SPORT CZ AQ",
-        "FLO SPORTS AQ",
         "STAN SPORTS AQ (AUS)",
         "SD STREAM"
       ],
@@ -310,15 +309,17 @@
         },
         {
           "index": 3,
-          "name": "FLO SPORTS AQ",
+          "name": "STAN SPORTS AQ (AUS)",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-          "headers": {},
+          "url": "https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd",
+          "headers": {
+            "common-access-token": "d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b329f26061a6b32981e0750085e11e31cbd453ebf3c0e31471aabd7190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353837422f43454e4378414c4c3a0001117000582008fc5d8b09ae150813ad4fc341fa3fe690ceba0135342d73e20a1087a320dd63"
+          },
           "drm": {
-            "raw": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc",
-            "kid": "7b87c59bba50e62ca4fef8ba2f79b99a",
-            "key": "417b7577df2477d1842a4bb9eee852bc",
+            "raw": "b9a221bcb9c83134b62f2555ed14d9a2:964fbf02252441107af696cb69fb8039",
+            "kid": "b9a221bcb9c83134b62f2555ed14d9a2",
+            "key": "964fbf02252441107af696cb69fb8039",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -333,31 +334,6 @@
         },
         {
           "index": 4,
-          "name": "STAN SPORTS AQ (AUS)",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd",
-          "headers": {
-            "common-access-token": "d18443a10105a104477065727369616e58a6a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b1320a1061a6b13199907503b2b7ee7a0144fa19b44128bf451a8e1190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178232f6f75742f76312f6c6976652f6c6976652d37343732353830422f43454e4378414c4c3a0001117000582034d640977774b8bea724d695ab6fc039de0c9f05daea8edd0300c1eefa03845f"
-          },
-          "drm": {
-            "raw": "61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7",
-            "kid": "61bfe4de64ac3486a9bbec2d5cc07c37",
-            "key": "f49c50669f419c2b3d5f0f26c338add7",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -376,8 +352,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         }
       ]
     },

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T01:00:40.414Z
+#EXT-X-UPDATED: 2026-12-28T01:05:26.472Z
 
 #EXTINF:-1 tvg-id="evt_dc7a9849617d" tvg-name="[LIVE] Chicago Blackhawks vs Philadelphia Flyers - SPORTNET - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Chicago Blackhawks vs Philadelphia Flyers - SPORTNET - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -285,9 +285,9 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/
 
 #EXTINF:-1 tvg-id="evt_d1e76da65476" tvg-name="[UPCOMING 2026-12-28 07:20] Dallas Cowboys vs Jacksonville Jaguars - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-28 07:20] Dallas Cowboys vs Jacksonville Jaguars - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney18
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://11.ftlly.com:443/disney18/mono.m3u8?token=5d78f67358c91743202d0a01e4108dc92b8b39c7-a4-1798433107-1798415107|Referer=https://tvf90.com/1.php?stream=disney18&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-d7c7b02ae08ae2548936.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_8191f1d488a4" tvg-name="[UPCOMING 2026-12-28 07:30] Golden State Warriors vs Minnesota Timberwolves - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-28 07:30] Golden State Warriors vs Minnesota Timberwolves - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

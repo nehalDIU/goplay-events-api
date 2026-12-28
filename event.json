@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:45:31.958Z",
+  "updatedAt": "2026-12-28T20:55:29.383Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 172,
@@ -181,12 +181,12 @@
           "name": "DAZN DE AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://fuckyoSportzxxx@otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d457188",
+            "raw": "27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d45718",
             "kid": "27b7b5d0f95516299d2b9ef7a8913b54",
-            "key": "0d58b46fb0a50a37771e0b3da4d457188",
+            "key": "0d58b46fb0a50a37771e0b3da4d45718",
             "type": "clearkey"
           },
           "resolverUrl": null,

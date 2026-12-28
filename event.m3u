@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T23:05:42.265Z
+#EXT-X-UPDATED: 2026-12-28T23:10:32.141Z
 
 #EXTINF:-1 tvg-id="evt_6dd7eac2da25" tvg-name="[LIVE] Slovakia U20 vs USA U20 - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Slovakia U20 vs USA U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -59,8 +59,9 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_b6335bafda74" tvg-name="[UPCOMING 2026-12-29 06:00] Buffalo Sabres vs Detroit Red Wings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 06:00] Buffalo Sabres vs Detroit Red Wings - PlayZ TV Live
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://chatgpt.hereisman.net/playlist/63560/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0
 
 #EXTINF:-1 tvg-id="evt_ccf9aad0e74f" tvg-name="[UPCOMING 2026-12-29 06:00] Washington Capitals vs Edmonton Oilers - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 06:00] Washington Capitals vs Edmonton Oilers - PREMIER SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

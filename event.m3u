@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T07:10:29.354Z
+#EXT-X-UPDATED: 2026-12-28T07:35:29.698Z
 
 #EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[LIVE] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -80,12 +80,6 @@ https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[UPCOMING 2026-12-28 14:00] South Africa vs England - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:00] South Africa vs England - WILLOW AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
-
 #EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[UPCOMING 2026-12-28 14:00] South Africa vs England - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:00] South Africa vs England - FANCODE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -107,24 +101,6 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[UPCOMING 2026-12-28 14:00] South Africa vs England - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:00] South Africa vs England - EUROSPORT EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[UPCOMING 2026-12-28 14:00] South Africa vs England - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:00] South Africa vs England - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8|Referer=https://tapmad.com/
-
-#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[UPCOMING 2026-12-28 14:00] South Africa vs England - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:00] South Africa vs England - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/QAQAQAAAAAa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[UPCOMING 2026-12-28 14:00] South Africa vs England - FANCODE AQ (IND)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:00] South Africa vs England - FANCODE AQ (IND)
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -312,6 +288,14 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_069b456ca33a" tvg-name="[UPCOMING 2026-12-30 01:00] Hapoel Tel-Aviv vs Maccabi Tel Aviv - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-30 01:00] Hapoel Tel-Aviv vs Maccabi Tel Aviv - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_5a4520b5b486" tvg-name="[UPCOMING 2026-12-30 01:30] Kosner Baskonia vs Valencia Basket - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-30 01:30] Kosner Baskonia vs Valencia Basket - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_dbf2ab092680" tvg-name="[UPCOMING 2026-12-30 01:30] Tottenham Hotspur vs Brighton & Hove Albion - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 01:30] Tottenham Hotspur vs Brighton & Hove Albion - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -357,6 +341,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_a7fb71c7aed1" tvg-name="[UPCOMING 2026-12-30 02:00] Birmingham City vs Cardiff City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 02:00] Birmingham City vs Cardiff City - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_0acd4c7e5123" tvg-name="[UPCOMING 2026-12-30 02:00] Real Madrid vs BC Dubai - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-30 02:00] Real Madrid vs BC Dubai - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

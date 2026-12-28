@@ -1,47 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T18:05:30.874Z
-
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - BEIN SPORTS EN AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - BEIN SPORTS EN AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - beIN SPORTS FHD" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - beIN SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - BEIN SPORTS ES AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - BEIN SPORTS ES AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - SKY TOP EVENT DE AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - SKY TOP EVENT DE AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - SD STREAM" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/ORRR.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-28T18:10:30.693Z
 
 #EXTINF:-1 tvg-id="evt_deb81b63d7aa" tvg-name="[LIVE] Harlequin FC vs Northampton Saints - TNT SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark" group-title="Live Events - Rugby", [LIVE] Harlequin FC vs Northampton Saints - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -81,9 +40,24 @@ https://live1080.nyxelledgepipeline.com/live/channel24.flv|Referer=https://xlz.d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/LEEEE.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://live1080.nyxelledgepipeline.com/live/channel12.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.zktsva.app/live/301263.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 tvg-id="evt_a640d32c950b" tvg-name="[LIVE] Canal SC vs Suez Petrojet FC - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Canal SC vs Suez Petrojet FC - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.59/hls/LEEEEA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_09ff9d2d4445" tvg-name="[LIVE] CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T00:55:27.700Z",
+  "updatedAt": "2026-12-28T01:00:40.414Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 130,
   "counts": {
     "total": 62,
-    "live": 16,
-    "upcoming": 32,
+    "live": 18,
+    "upcoming": 30,
     "ended": 14,
     "unknown": 0
   },
@@ -1540,7 +1540,7 @@
           },
           "playable": false,
           "tag": "----no---",
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-27/ott-nyi in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-27/ott-nyi in a WebView (fetch failed)"
         }
       ]
     },
@@ -1834,8 +1834,8 @@
       "estimatedEndTime": "2026-12-28T04:00:00.000Z",
       "date": "28/12/2026",
       "time": "01:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -1936,8 +1936,8 @@
       "estimatedEndTime": "2026-12-29T01:00:00.000Z",
       "date": "28/12/2026",
       "time": "01:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T17:35:26.379Z
+#EXT-X-UPDATED: 2026-12-28T17:40:33.514Z
 
 #EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -605,8 +605,11 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_1d58516fd28f" tvg-name="[UPCOMING 2026-12-31 23:00] Al-Ittihad vs Al-Taawoun - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 23:00] Al-Ittihad vs Al-Taawoun - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.59/hls/LEEEE.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3a22d946d5a4" tvg-name="[UPCOMING 2027-01-01 19:30] ONE - ONE PPV - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" group-title="Live Events - Mixed Martial Arts", [UPCOMING 2027-01-01 19:30] ONE - ONE PPV - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0

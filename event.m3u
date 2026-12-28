@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T15:00:42.445Z
+#EXT-X-UPDATED: 2026-12-28T15:05:28.334Z
 
 #EXTINF:-1 tvg-id="evt_c01accf2dfd2" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -108,7 +108,7 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - beIN ENGLISH FHD" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - beIN ENGLISH FHD
+#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - BEIN SPORTS EN AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - BEIN SPORTS EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -122,7 +122,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - beIN ESPNAOL FHD" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - beIN ESPNAOL FHD
+#EXTINF:-1 tvg-id="evt_1dfc9cd52d2a" tvg-name="[LIVE] Globe Soccer Awards - BEIN SPORTS ES AQ" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png" group-title="Live Events - Football", [LIVE] Globe Soccer Awards - BEIN SPORTS ES AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -260,9 +260,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 
 #EXTINF:-1 tvg-id="evt_d7e4ffa7e2ca" tvg-name="[UPCOMING 2026-12-29 06:30] Toronto Raptors vs New Orleans Pelicans - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 06:30] Toronto Raptors vs New Orleans Pelicans - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=nba1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba1/index.m3u8?token=a2fc02014fa5dc8224d5a68da290e450ae82a367-60-1798507815-1798453815|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/nba1/mono.m3u8?token=52746ed0c774de9dd187a25d3763a66e1f6eb5af-8e-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_005c2a7c9693" tvg-name="[UPCOMING 2026-12-29 06:30] Australia vs New Zealand - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-29 06:30] Australia vs New Zealand - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -343,15 +343,15 @@ https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_eb098f9176c0" tvg-name="[UPCOMING 2026-12-29 07:15] Detroit Lions vs New York Giants - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-29 07:15] Detroit Lions vs New York Giants - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/espn2/index.m3u8?token=49dda04e9954940dac4a41b62e5d5e82460d75e9-70-1798507821-1798453821|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/espn2/mono.m3u8?token=398351e0bac2181d073ff4cb787fc1635330aa15-a3-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_82489b2d155a" tvg-name="[UPCOMING 2026-12-29 08:00] Phoenix Suns vs Golden State Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 08:00] Phoenix Suns vs Golden State Warriors - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=nba3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=34db4b21e6e6b9d76e424c9c41a4fb7937f1ae92-51-1798507816-1798453816|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/nba3/mono.m3u8?token=76c79e7bdc54931455ef5fe9bb17680e10009708-a3-1798487105-1798469105|Referer=https://streamtp99a.sbs/global1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

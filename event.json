@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T19:20:33.741Z",
+  "updatedAt": "2026-12-28T19:25:29.004Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 158,
+  "playlistEntries": 161,
   "counts": {
     "total": 81,
     "live": 7,
@@ -480,6 +480,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN EN AQ",
+        "DAZN DE AQ",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
         "PDC.TV [FHD]",
@@ -495,6 +497,52 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN EN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/7kfslxkg8o/out/v1/c0937ea3fa0347eeba0b2c074b41dc51/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "75dd14f9eaeaa52e9005d643a759725a:c311a1bf00768e7b161c2af97a31e130",
+            "kid": "75dd14f9eaeaa52e9005d643a759725a",
+            "key": "c311a1bf00768e7b161c2af97a31e130",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "DAZN DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://fuckyoSportzxxx@otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d457188",
+            "kid": "27b7b5d0f95516299d2b9ef7a8913b54",
+            "key": "0d58b46fb0a50a37771e0b3da4d457188",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -517,7 +565,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -540,7 +588,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "PDC.TV [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -559,7 +607,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-28/world-championships-day-15-evening-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -606,7 +654,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "TSN SPORTS AQ"
+        "TSN SPORTS AQ",
+        "HD SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a293af3b921a/streams",
@@ -640,6 +689,27 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63536/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

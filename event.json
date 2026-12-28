@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T08:20:29.994Z",
+  "updatedAt": "2026-12-28T10:20:27.552Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 143,
+  "playlistEntries": 142,
   "counts": {
     "total": 86,
-    "live": 4,
+    "live": 3,
     "upcoming": 74,
-    "ended": 8,
+    "ended": 9,
     "unknown": 0
   },
-  "total": 78,
+  "total": 77,
   "events": [
     {
       "id": "evt_c01accf2dfd2",
@@ -124,65 +124,6 @@
           },
           "playable": true,
           "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_ae8e31ab0bcc",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "A-League Men",
-      "teamA": "Sydney FC",
-      "teamB": "Macarthur FC",
-      "match": "Sydney FC vs Macarthur FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5971/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTime": "2026-12-28T08:00:00.000Z",
-      "endTime": "2026-12-28T10:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-28T10:20:00.000Z",
-      "date": "28/12/2026",
-      "time": "08:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS - AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ae8e31ab0bcc/streams",
-      "startLocal": "2026-12-28 14:00",
-      "startLocalIso": "2026-12-28T14:00:00",
-      "startLocalDate": "2026-12-28",
-      "startLocalTime": "14:00:00",
-      "endLocal": "2026-12-28 16:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
         }
       ]
     },

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-28T08:00:39.126Z
+#EXT-X-UPDATED: 2026-12-28T08:05:28.943Z
 
 #EXTINF:-1 tvg-id="evt_9dcf11376b96" tvg-name="[LIVE] Australia vs New Zealand - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -80,6 +80,12 @@ https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - FANCODE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -95,24 +101,45 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - EUROSPORT EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
+#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - TAPMAD - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - A SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - A SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - FANCODE [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="evt_100053a663fc" tvg-name="[LIVE] South Africa vs England - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=a85d1a7bb6b75160ad13ac3563626126:f4d312522f59ee0d1dc6a603665bec7b
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0c6wdhlz3o/out/v1/b6de407f604d4796a736d53e690769f9/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - TAPMAD - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -133,19 +160,6 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - SandBrix - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - SandBrix - HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - FANCODE [IND]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="evt_042d18342f7c" tvg-name="[UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-28 14:15] Brisbane Heat vs Adelaide Strikers - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/FRFRFRa.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e922230ba5be" tvg-name="[UPCOMING 2026-12-28 21:00] Arab Contractors FC vs Abu Qir Fertilizers SC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-28 21:00] Arab Contractors FC vs Abu Qir Fertilizers SC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -263,22 +277,16 @@ https://playztv.pages.dev/sss/index.m3u8
 https://khala.futvivosk.com/global/espn2/index.m3u8?token=66aee0d6a0abf115c280dd6d6fca79fac7f79082-11-1798459213-1798405213|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_82489b2d155a" tvg-name="[UPCOMING 2026-12-29 08:00] Phoenix Suns vs Golden State Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 08:00] Phoenix Suns vs Golden State Warriors - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/SSSSAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live-en.aisports.cc/moviebox/5289950218950266688_1_7930558136153789488/playlist.m3u8?sign=e3549da0f81f5476c86be2a36759e5e3&t=1798425157|http-referer=https://sportslivenow.top/
 
 #EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_843228365200" tvg-name="[UPCOMING 2026-12-29 09:30] Denver Nuggets vs Minnesota Timberwolves - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 09:30] Denver Nuggets vs Minnesota Timberwolves - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/IIIIAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live-en.aisports.cc/moviebox/3560567962039996224_1_2690583136068686896/playlist.m3u8?sign=76fd9eab32041fe961188c9eb52b0dfa&t=1798425175|http-referer=https://sportslivenow.top/
 
 #EXTINF:-1 tvg-id="evt_5bbd6a62c008" tvg-name="[UPCOMING 2026-12-29 14:15] Hobart Hurricanes vs Melbourne Stars - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-29 14:15] Hobart Hurricanes vs Melbourne Stars - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

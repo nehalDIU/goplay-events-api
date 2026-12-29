@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T20:15:41.483Z
+#EXT-X-UPDATED: 2026-12-29T20:20:28.299Z
 
 #EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - DAZN EN AQ" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - DAZN EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -35,45 +35,6 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - BEIN SPORTS EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - BEIN SPORTS EN AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - DAZN EN/FR AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - DAZN EN/FR AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - PARAMOUNT+ EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - PARAMOUNT+ EN AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=534a5d426b72e86f6242551381a20386:48903b4e231ecdd6c8a9745457b3c601
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vuwguuwyty/out/v1/ba8bb9d3b3994939bf8fb11b9cf44999/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - PARAMOUNT+ ALT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - PARAMOUNT+ ALT AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - HD QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - HD QUALITY
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
-
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/Y999.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -371,8 +332,9 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563782_gqzm.m3u8?auth_key=1798572845-0-
 http://193.47.62.55/hls/L111.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_2d2895340a62" tvg-name="[LIVE] West Bromwich Albion vs Preston North End - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] West Bromwich Albion vs Preston North End - PlayZ TV Live
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563788_gqzm.m3u8?auth_key=1798573098-0-0-f85352efdecb62fc9f7635561e2dd3a6&token=9681dc480100da20&device=4&platform=rrty
+https://live.vivo155.com/live/sd-1-4563788.m3u8?txSecret=48658d9da32924d300534d97ab33b79d&txTime=6B342268|Referer=https://player.on7z.com/
 
 #EXTINF:-1 tvg-id="evt_2d2895340a62" tvg-name="[LIVE] West Bromwich Albion vs Preston North End - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] West Bromwich Albion vs Preston North End - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -407,11 +369,9 @@ https://live1080.nyxelledgepipeline.com/live/channel18.flv|Referer=https://xlz.d
 http://193.47.62.44/hls/Y999AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a5dd2bf308af" tvg-name="[LIVE] Norwich City vs Charlton Athletic - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Norwich City vs Charlton Athletic - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563785_gqzm.m3u8?auth_key=1798573097-0-0-1df6de18f8b3e0bd6982499cf0f8131c&token=e517e2c0b28117e4&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live.vivo155.com/live/sd-1-4563785.m3u8?txSecret=45216c14c5ed7e65ff03616d56540f65&txTime=6B34221B|Referer=https://player.on7z.com/
 
 #EXTINF:-1 tvg-id="evt_a5dd2bf308af" tvg-name="[LIVE] Norwich City vs Charlton Athletic - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Norwich City vs Charlton Athletic - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -469,11 +429,22 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1
 https://live1080.nyxelledgepipeline.com/live/channel17.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_0acd4c7e5123" tvg-name="[LIVE] Real Madrid vs BC Dubai - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] Real Madrid vs BC Dubai - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.vivo155.com/live/sd-2-3926609.m3u8?txSecret=152129d5f705dc47482c07e650359703&txTime=6B34232E|Referer=https://player.on7z.com/
+
+#EXTINF:-1 tvg-id="evt_0acd4c7e5123" tvg-name="[LIVE] Real Madrid vs BC Dubai - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] Real Madrid vs BC Dubai - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/DHHHAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+http://193.47.62.41/hls/DHHHAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="evt_31311a28a8e9" tvg-name="[LIVE] Southampton vs West Ham United - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Southampton vs West Ham United - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f832b074cae6e2f3067daab7e07d7c80:f611e614ea1a4ce6a759c6bb8291ce54
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqyskcweg/out/v1/fc6ec75f996348058859c480f17bf91c/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_31311a28a8e9" tvg-name="[LIVE] Southampton vs West Ham United - beIN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Southampton vs West Ham United - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -495,11 +466,11 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563786_gqzm.m3u8?auth_key=1798573223-0-
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/L111AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - NBC SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - NBC SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - Sky PL DE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - Sky PL DE - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -519,12 +490,31 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
 
+#EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - BeIN Arabic SD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - BeIN Arabic SD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cp11.adabmedia.com/hls2/bein1.m3u8
+
 #EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - HD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798573223-0-0-a78903ec0ca44d20e3aaa6c203eb2b48&token=9909198214c5e29c&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - BeIN Arabic" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - BeIN Arabic
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
+
+#EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[LIVE] Everton vs Manchester City - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Everton vs Manchester City - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.59/hls/KGGGAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_c84adb2206c1" tvg-name="[UPCOMING 2026-12-30 02:30] Finland U20 vs USA U20 - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-30 02:30] Finland U20 vs USA U20 - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

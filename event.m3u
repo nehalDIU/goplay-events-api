@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T18:40:40.171Z
+#EXT-X-UPDATED: 2026-12-29T18:45:33.162Z
 
 #EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW -AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW -AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -51,7 +51,7 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__h
 #KODIPROP:inputstream.adaptive.license_key=d1ccb60d03408bb0c3f807c32780521d:16ebbebe038bed9c23061e83ccd81247
 https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nc3sxrc7dw/out/v1/5060bc4defb14e97b5f70ab0cd28e92c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - RTL+ AQ" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - RTL+ AQ
+#EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - RTL+ DE AQ" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - RTL+ DE AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -99,19 +99,25 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD SERVER
+#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - CT SPORTS CZ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - CT SPORTS CZ AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[LIVE] Casa Pia vs Famalicão - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Casa Pia vs Famalicão - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel3.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD STREAM [BK]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD STREAM [BK]
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[LIVE] Casa Pia vs Famalicão - HD STREAM [BK]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Casa Pia vs Famalicão - HD STREAM [BK]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://gavang33.live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 
-#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - SD STREAM
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[LIVE] Casa Pia vs Famalicão - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [LIVE] Casa Pia vs Famalicão - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
@@ -131,13 +137,6 @@ http://193.47.62.41/hls/FRRRAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=htt
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/FRRRAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_7fbaa9e22b7e" tvg-name="[UPCOMING 2026-12-30 01:00] South Carolina Gamecocks vs East Carolina Pirates - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-30 01:00] South Carolina Gamecocks vs East Carolina Pirates - TSN SPORTS AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_044ca82e665d" tvg-name="[UPCOMING 2026-12-30 01:00] South Carolina Gamecocks vs East Carolina Pirates - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-30 01:00] South Carolina Gamecocks vs East Carolina Pirates - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -265,12 +264,6 @@ http://193.47.62.41/hls/K555AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/K555AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_dd86c9470394" tvg-name="[UPCOMING 2026-12-30 04:30] Clemson Tigers vs Oklahoma State Cowboys - ESPN DEPORTES AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-30 04:30] Clemson Tigers vs Oklahoma State Cowboys - ESPN DEPORTES AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
 #EXTINF:-1 tvg-id="evt_98c3197a8c1b" tvg-name="[UPCOMING 2026-12-30 04:30] Clemson Tigers vs Oklahoma State Cowboys - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-30 04:30] Clemson Tigers vs Oklahoma State Cowboys - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T18:40:40.171Z",
+  "updatedAt": "2026-12-29T18:45:33.162Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 159,
+  "playlistEntries": 158,
   "counts": {
-    "total": 100,
-    "live": 5,
-    "upcoming": 83,
+    "total": 98,
+    "live": 6,
+    "upcoming": 80,
     "ended": 12,
     "unknown": 0
   },
-  "total": 88,
+  "total": 86,
   "events": [
     {
       "id": "evt_7e81ece5b082",
@@ -236,7 +236,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "DAZN EN AQ",
-        "RTL+ AQ",
+        "RTL+ DE AQ",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -274,7 +274,7 @@
         },
         {
           "index": 2,
-          "name": "RTL+ AQ",
+          "name": "RTL+ DE AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wboogj1kud/out/v1/59e8a7cb020d46858acbc8053bcf239d/cenc.mpd",
@@ -317,8 +317,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         }
       ]
     },
@@ -493,7 +492,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "TSN SPORTS AQ",
-        "TSN SPORTS 3 AQ"
+        "TSN SPORTS 3 AQ",
+        "CT SPORTS CZ AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_56402c7b9177/streams",
@@ -552,6 +552,29 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 3,
+          "name": "CT SPORTS CZ AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "kid": "11223344556677889900112233445566",
+            "key": "4b80724d0ef86bcb2c21f7999d67739d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -573,8 +596,8 @@
       "estimatedEndTime": "2026-12-29T21:05:00.000Z",
       "date": "29/12/2026",
       "time": "18:45:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -778,67 +801,6 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Rm9yZXN0JTIwR3JlZW4lMjBSb3ZlcnMlMjB2cyUyMFNvbGlodWxsJTIwTW9vcnM=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_7fbaa9e22b7e",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "South Carolina Gamecocks",
-      "teamB": "East Carolina Pirates",
-      "match": "South Carolina Gamecocks vs East Carolina Pirates",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4278/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4326/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-29T19:00:00.000Z",
-      "endTime": "2026-12-29T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T22:30:00.000Z",
-      "date": "29/12/2026",
-      "time": "19:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7fbaa9e22b7e/streams",
-      "startLocal": "2026-12-30 01:00",
-      "startLocalIso": "2026-12-30T01:00:00",
-      "startLocalDate": "2026-12-30",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2026-12-30 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
-            "kid": "85b277daf5aae05833fe43a68f587968",
-            "key": "d52d7e9bc0bcd98787efd547ac91eca0",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1943,65 +1905,6 @@
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmVuZmljYSUyMHZzJTIwU3BvcnRpbmclMjBDUA==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_dd86c9470394",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "Clemson Tigers",
-      "teamB": "Oklahoma State Cowboys",
-      "match": "Clemson Tigers vs Oklahoma State Cowboys",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4308/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4281/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-29T22:30:00.000Z",
-      "endTime": "2026-12-30T02:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-30T02:00:00.000Z",
-      "date": "29/12/2026",
-      "time": "22:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "ESPN DEPORTES AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_dd86c9470394/streams",
-      "startLocal": "2026-12-30 04:30",
-      "startLocalIso": "2026-12-30T04:30:00",
-      "startLocalDate": "2026-12-30",
-      "startLocalTime": "04:30:00",
-      "endLocal": "2026-12-30 08:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "ESPN DEPORTES AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-            "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-            "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

@@ -1,119 +1,17 @@
 {
-  "updatedAt": "2026-12-29T18:00:47.676Z",
+  "updatedAt": "2026-12-29T18:05:29.100Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 155,
   "counts": {
-    "total": 103,
-    "live": 9,
+    "total": 100,
+    "live": 5,
     "upcoming": 83,
-    "ended": 11,
+    "ended": 12,
     "unknown": 0
   },
-  "total": 92,
+  "total": 88,
   "events": [
-    {
-      "id": "evt_ba2c8f3faff7",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "UAE Pro League",
-      "teamA": "Al-Ain",
-      "teamB": "Ajman",
-      "match": "Al-Ain vs Ajman",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/37082/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/58687/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",
-      "startTime": "2026-12-29T15:45:00.000Z",
-      "endTime": "2026-12-29T18:05:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T18:05:00.000Z",
-      "date": "29/12/2026",
-      "time": "15:45:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM",
-        "HD STREAM [BK["
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ba2c8f3faff7/streams",
-      "startLocal": "2026-12-29 21:45",
-      "startLocalIso": "2026-12-29T21:45:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "21:45:00",
-      "endLocal": "2026-12-30 00:05",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/HEEEEAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "HD STREAM [BK[",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live2.zktsva.app/live/304565.m3u8",
-          "headers": {
-            "Referer": "https://gavang33.live",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_7e81ece5b082",
       "category": "Cricket",
@@ -495,8 +393,10 @@
       "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "beIN ENGLISH FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cfb9a84b26ed/streams",
       "startLocal": "2026-12-30 00:00",
@@ -507,184 +407,20 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "http://193.47.62.44/hls/Y999.m3u8",
+          "name": "beIN ENGLISH FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
           "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=V3JleGhhbSUyMHZzJTIwQmxhY2tidXJuJTIwUm92ZXJz",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
+          "drm": {
+            "raw": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "kid": "7995c724a13748ed970840a8ab5bb9b3",
+            "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "type": "clearkey"
           },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_8c2e2bbe8211",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Club Friendly Games",
-      "teamA": "CD Tropezón",
-      "teamB": "Rayo Cantabria",
-      "match": "CD Tropezón vs Rayo Cantabria",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/115051/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/24356/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/853/image/dark",
-      "startTime": "2026-12-29T18:00:00.000Z",
-      "endTime": "2026-12-29T20:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T20:20:00.000Z",
-      "date": "29/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8c2e2bbe8211/streams",
-      "startLocal": "2026-12-30 00:00",
-      "startLocalIso": "2026-12-30T00:00:00",
-      "startLocalDate": "2026-12-30",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-30 02:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://edge2.candyshop.st/live3/tv401953458/index.m3u8?st=zE6DhQeQ_Yc8SmIiCxfp8A&e=1798578006",
-          "headers": {
-            "Referer": "https://in-streams.click/livetv/hls.php?stream=tv401953458",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q0QlMjBUcm9wZXolQzMlQjNuJTIwdnMlMjBSYXlvJTIwQ2FudGFicmlh",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_5d1b66ebfc06",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Egyptian Premier League",
-      "teamA": "ZED FC",
-      "teamB": "Smouha",
-      "match": "ZED FC vs Smouha",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/373168/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/43563/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-      "startTime": "2026-12-29T18:00:00.000Z",
-      "endTime": "2026-12-29T20:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T20:20:00.000Z",
-      "date": "29/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5d1b66ebfc06/streams",
-      "startLocal": "2026-12-30 00:00",
-      "startLocalIso": "2026-12-30T00:00:00",
-      "startLocalDate": "2026-12-30",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-30 02:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=WkVEJTIwRkMlMjB2cyUyMFNtb3VoYQ==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_8963eff2055d",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Egyptian Premier League",
-      "teamA": "Modern Sport FC",
-      "teamB": "Al-Masry",
-      "match": "Modern Sport FC vs Al-Masry",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/265830/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/43560/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-      "startTime": "2026-12-29T18:00:00.000Z",
-      "endTime": "2026-12-29T20:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T20:20:00.000Z",
-      "date": "29/12/2026",
-      "time": "18:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8963eff2055d/streams",
-      "startLocal": "2026-12-30 00:00",
-      "startLocalIso": "2026-12-30T00:00:00",
-      "startLocalDate": "2026-12-30",
-      "startLocalTime": "00:00:00",
-      "endLocal": "2026-12-30 02:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/SLLLAAAQQQQA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TW9kZXJuJTIwU3BvcnQlMjBGQyUyMHZzJTIwQWwtTWFzcnk=",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -718,8 +454,11 @@
       "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS FHD",
+        "TSN 3 SPORTS FHD"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_56402c7b9177/streams",
       "startLocal": "2026-12-30 00:00",
@@ -730,17 +469,45 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/FRRR.m3u8",
+          "name": "TSN SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
           "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U3dpdHplcmxhbmQlMjBVMjAlMjB2cyUyMEN6ZWNoaWElMjBVMjA=",
+          "drm": {
+            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "kid": "14eeabf30c14b7fbf3008c03099ce011",
+            "key": "17d2ac8dbc5429bd70af3433aa12158d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "TSN 3 SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+            "kid": "d3250252765347a0c2603c6cb4869f8c",
+            "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

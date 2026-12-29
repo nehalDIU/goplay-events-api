@@ -1,31 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T17:45:30.637Z
-
-#EXTINF:-1 tvg-id="evt_8778854ba97a" tvg-name="[LIVE] Al-Wahda FC vs Al-Jazira - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Wahda FC vs Al-Jazira - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30c008415d1cd230172&wsABSTime=1798590774|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_4f5f370bf9e9" tvg-name="[LIVE] Khor Fakkan vs Al-Ittihad Kalba - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Khor Fakkan vs Al-Ittihad Kalba - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel23.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_4f5f370bf9e9" tvg-name="[LIVE] Khor Fakkan vs Al-Ittihad Kalba - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Khor Fakkan vs Al-Ittihad Kalba - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-
-#EXTINF:-1 tvg-id="evt_4f5f370bf9e9" tvg-name="[LIVE] Khor Fakkan vs Al-Ittihad Kalba - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Khor Fakkan vs Al-Ittihad Kalba - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/DJJJAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-29T18:00:47.676Z
 
 #EXTINF:-1 tvg-id="evt_ba2c8f3faff7" tvg-name="[LIVE] Al-Ain vs Ajman - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Ain vs Ajman - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -101,32 +76,34 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[UPCOMING 2026-12-30 00:00] Wrexham vs Blackburn Rovers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] Wrexham vs Blackburn Rovers - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_cfb9a84b26ed" tvg-name="[LIVE] Wrexham vs Blackburn Rovers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Blackburn Rovers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/Y999.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_8c2e2bbe8211" tvg-name="[UPCOMING 2026-12-30 00:00] CD Tropezón vs Rayo Cantabria - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/853/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] CD Tropezón vs Rayo Cantabria - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_8c2e2bbe8211" tvg-name="[LIVE] CD Tropezón vs Rayo Cantabria - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/853/image/dark" group-title="Live Events - Football", [LIVE] CD Tropezón vs Rayo Cantabria - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401953458
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://edge2.candyshop.st/live3/tv401953458/index.m3u8?st=zE6DhQeQ_Yc8SmIiCxfp8A&e=1798578006|Referer=https://in-streams.click/livetv/hls.php?stream=tv401953458&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_5d1b66ebfc06" tvg-name="[UPCOMING 2026-12-30 00:00] ZED FC vs Smouha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] ZED FC vs Smouha - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_5d1b66ebfc06" tvg-name="[LIVE] ZED FC vs Smouha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] ZED FC vs Smouha - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/SLLLAAAQQQQAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_8963eff2055d" tvg-name="[UPCOMING 2026-12-30 00:00] Modern Sport FC vs Al-Masry - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:00] Modern Sport FC vs Al-Masry - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_8963eff2055d" tvg-name="[LIVE] Modern Sport FC vs Al-Masry - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Modern Sport FC vs Al-Masry - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/SLLLAAAQQQQA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[UPCOMING 2026-12-30 00:00] Switzerland U20 vs Czechia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-30 00:00] Switzerland U20 vs Czechia U20 - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
@@ -171,15 +148,15 @@ https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_dbf2ab092680" tvg-name="[UPCOMING 2026-12-30 01:30] Tottenham Hotspur vs Brighton & Hove Albion - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 01:30] Tottenham Hotspur vs Brighton & Hove Albion - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=foxone2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://99.envivos85x.beer:443/disney2/mono.m3u8?token=53d0f8d27ef4f979cf1e740c6d2f4b33f1ddb372-47-1798580705-1798562705|Referer=https://stream85x.sbs/global1.php?channel=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://93.domhsd.com:443/foxone2/mono.m3u8?token=8453052be220a5439e6e3ba9064cde063fd3e688-a2-1798584305-1798566305|Referer=https://streamtp99a.sbs/global1.php?stream=foxone2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_780a08ff3601" tvg-name="[UPCOMING 2026-12-30 01:30] Hull City vs Leeds United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 01:30] Hull City vs Leeds United - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://99.envivos85x.beer:443/disney1/mono.m3u8?token=aedfd27cb48092db191f803768676c7fe30a9a1e-a4-1798580705-1798562705|Referer=https://stream85x.sbs/global1.php?channel=disney1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/disney2/mono.m3u8?token=90394753f93130ff47c027ef6d0f19f0ce4d6aa7-12-1798584305-1798566305|Referer=https://streamtp99a.sbs/global1.php?stream=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_603e4001f61d" tvg-name="[UPCOMING 2026-12-30 01:45] Middlesbrough vs Bolton Wanderers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 01:45] Middlesbrough vs Bolton Wanderers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -268,9 +245,9 @@ http://193.47.62.55/hls/L111AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 
 #EXTINF:-1 tvg-id="evt_cfd44d689be3" tvg-name="[UPCOMING 2026-12-30 02:15] Everton vs Manchester City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 02:15] Everton vs Manchester City - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney3
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://99.envivos85x.beer:443/disney3/mono.m3u8?token=f7c57bec891aeb848f466e4d4aab8a1afa952033-c1-1798580705-1798562705|Referer=https://stream85x.sbs/global1.php?channel=disney3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com:443/espn/mono.m3u8?token=b194a059808379f5260ba34bfbbf298d042c3c86-cc-1798584305-1798566305|Referer=https://streamtp99a.sbs/global1.php?stream=espn&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_c84adb2206c1" tvg-name="[UPCOMING 2026-12-30 02:30] Finland U20 vs USA U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-30 02:30] Finland U20 vs USA U20 - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

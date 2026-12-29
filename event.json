@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T23:30:37.511Z",
+  "updatedAt": "2026-12-29T00:00:46.618Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 152,
+  "playlistEntries": 154,
   "counts": {
     "total": 96,
-    "live": 3,
-    "upcoming": 83,
+    "live": 8,
+    "upcoming": 78,
     "ended": 10,
     "unknown": 0
   },
@@ -319,8 +319,8 @@
       "estimatedEndTime": "2026-12-30T00:00:00.000Z",
       "date": "29/12/2026",
       "time": "00:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -374,8 +374,8 @@
       "estimatedEndTime": "2026-12-30T00:00:00.000Z",
       "date": "29/12/2026",
       "time": "00:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -453,8 +453,8 @@
       "estimatedEndTime": "2026-12-30T00:00:00.000Z",
       "date": "29/12/2026",
       "time": "00:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -509,8 +509,8 @@
       "estimatedEndTime": "2026-12-30T00:00:00.000Z",
       "date": "29/12/2026",
       "time": "00:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -588,8 +588,8 @@
       "estimatedEndTime": "2026-12-30T00:00:00.000Z",
       "date": "29/12/2026",
       "time": "00:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -1141,8 +1141,12 @@
           "name": "SD STREAM",
           "type": "sp",
           "resolverType": "sp",
-          "url": null,
-          "headers": {},
+          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE Monday Night RAW",
           "resolverKey": "playback_url",
@@ -1152,16 +1156,19 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Resolver HTTP 429"
+          "playable": true
         },
         {
           "index": 3,
           "name": "SD STREAM BK",
           "type": "sp",
           "resolverType": "sp",
-          "url": null,
-          "headers": {},
+          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=wwe%20vs%20wwe",
           "resolverKey": "playback_url",
@@ -1171,8 +1178,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Resolver HTTP 429"
+          "playable": true
         }
       ]
     },
@@ -4022,8 +4028,12 @@
           "name": "WWE SD",
           "type": "sp",
           "resolverType": "sp",
-          "url": null,
-          "headers": {},
+          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",
@@ -4033,8 +4043,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Resolver HTTP 429"
+          "playable": true
         },
         {
           "index": 3,
@@ -5124,8 +5133,12 @@
           "name": "PLAYZ TV HD",
           "type": "sp",
           "resolverType": "sp",
-          "url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",

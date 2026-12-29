@@ -1,144 +1,17 @@
 {
-  "updatedAt": "2026-12-29T02:05:30.768Z",
+  "updatedAt": "2026-12-29T02:10:32.349Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 153,
+  "playlistEntries": 149,
   "counts": {
-    "total": 96,
-    "live": 13,
+    "total": 95,
+    "live": 12,
     "upcoming": 72,
     "ended": 11,
     "unknown": 0
   },
-  "total": 85,
+  "total": 84,
   "events": [
-    {
-      "id": "evt_6dd7eac2da25",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "World Junior Ice Hockey Championships",
-      "teamA": "Slovakia U20",
-      "teamB": "USA U20",
-      "match": "Slovakia U20 vs USA U20",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/7961/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/39515/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-      "startTime": "2026-12-28T20:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-29T20:30:00.000Z",
-      "date": "28/12/2026",
-      "time": "20:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS - AQ",
-        "CT SPORTS CZ AQ",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_6dd7eac2da25/streams",
-      "startLocal": "2026-12-29 02:30",
-      "startLocalIso": "2026-12-29T02:30:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "02:30:00",
-      "endLocal": "2026-12-30 02:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-            "kid": "385ceb9714b75e0cef61254f80b31002",
-            "key": "18dce92a2891fee68d21ede5173230f8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "CT SPORTS CZ AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63542/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/DNNNA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_e8834e14751d",
       "category": "Hockey",

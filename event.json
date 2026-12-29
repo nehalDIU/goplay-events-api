@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T06:30:39.697Z",
+  "updatedAt": "2026-12-29T08:00:58.060Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 127,
+  "playlistEntries": 134,
   "counts": {
-    "total": 87,
-    "live": 2,
-    "upcoming": 72,
+    "total": 84,
+    "live": 3,
+    "upcoming": 68,
     "ended": 13,
     "unknown": 0
   },
-  "total": 74,
+  "total": 71,
   "events": [
     {
       "id": "evt_005c2a7c9693",
@@ -335,18 +335,20 @@
       "estimatedEndTime": "2026-12-30T08:00:00.000Z",
       "date": "29/12/2026",
       "time": "08:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "WILLOW - AQ",
         "FANCODE - AQ",
         "SKY CRICKET - AQ",
         "WILLOW S2 - AQ",
         "EUROSPORT EN AQ",
-        "TAPMAD - AQ",
         "A SPORTS HD",
+        "SD STREAM",
+        "FANCODE [IND]",
         "SD STREAM"
       ],
       "hasStreams": true,
@@ -359,6 +361,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
+            "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+            "key": "ef8a6564b358704c6f79fd2c3f97de8e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "FANCODE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -383,7 +408,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SKY CRICKET - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -403,16 +428,16 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c",
-            "kid": "2867fe3432bd578e4d6aa37110c9f0dd",
-            "key": "d6bc92f790832b9f0c836d35a12e362c",
+            "raw": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
+            "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+            "key": "ef8a6564b358704c6f79fd2c3f97de8e",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -426,7 +451,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -444,7 +469,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -462,7 +487,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "A SPORTS HD",
           "type": "direct",
           "resolverType": "direct",
@@ -480,7 +505,50 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -525,8 +593,18 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "WILLOW - AQ",
+        "WILLOW S2 - AQ",
+        "EUROSPORT EN AQ",
+        "TAPMAD - AQ",
+        "PTV SPORTS HD",
+        "TEN SPORTS HD",
+        "SandBrix - HD",
+        "FOX CRICKET FHD",
+        "SD STREAM"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5bbd6a62c008/streams",
       "startLocal": "2026-12-29 14:15",
@@ -537,13 +615,18 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SG9iYXJ0JTIwSHVycmljYW5lcyUyMHZzJTIwTWVsYm91cm5lJTIwU3RhcnM=",
+          "drm": {
+            "raw": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
+            "kid": "ff76a590837f6646fa150f3079b29c03",
+            "key": "baaba9f2a0840f84651126d249e0b342",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -552,50 +635,21 @@
             "customUa": false
           },
           "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_b5c63ffa614a",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bangladesh Federation Cup",
-      "teamA": "Bangladesh Police FC",
-      "teamB": "Arambagh Krira Sangha",
-      "match": "Bangladesh Police FC vs Arambagh Krira Sangha",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/241598/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/273720/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",
-      "startTime": "2026-12-29T08:30:00.000Z",
-      "endTime": "2026-12-29T10:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T10:50:00.000Z",
-      "date": "29/12/2026",
-      "time": "08:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_b5c63ffa614a/streams",
-      "startLocal": "2026-12-29 14:30",
-      "startLocalIso": "2026-12-29T14:30:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "14:30:00",
-      "endLocal": "2026-12-29 16:50",
-      "streams": [
+        },
         {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "index": 2,
+          "name": "WILLOW S2 - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmFuZ2xhZGVzaCUyMFBvbGljZSUyMEZDJTIwdnMlMjBBcmFtYmFnaCUyMEtyaXJhJTIwU2FuZ2hh",
+          "drm": {
+            "raw": "ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342",
+            "kid": "ff76a590837f6646fa150f3079b29c03",
+            "key": "baaba9f2a0840f84651126d249e0b342",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -604,50 +658,16 @@
             "customUa": false
           },
           "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_7e1179671ac8",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bangladesh Federation Cup",
-      "teamA": "City Club Dhaka",
-      "teamB": "Dhaka Wanderers Club",
-      "match": "City Club Dhaka vs Dhaka Wanderers Club",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1079783/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/375011/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",
-      "startTime": "2026-12-29T08:30:00.000Z",
-      "endTime": "2026-12-29T10:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T10:50:00.000Z",
-      "date": "29/12/2026",
-      "time": "08:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7e1179671ac8/streams",
-      "startLocal": "2026-12-29 14:30",
-      "startLocalIso": "2026-12-29T14:30:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "14:30:00",
-      "endLocal": "2026-12-29 16:50",
-      "streams": [
+        },
         {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "index": 3,
+          "name": "EUROSPORT EN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q2l0eSUyMENsdWIlMjBEaGFrYSUyMHZzJTIwRGhha2ElMjBXYW5kZXJlcnMlMjBDbHVi",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -656,50 +676,111 @@
             "customUa": false
           },
           "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_07319c0d4f9f",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Bangladesh Federation Cup",
-      "teamA": "Bashundhara Kings",
-      "teamB": "PWD SC",
-      "match": "Bashundhara Kings vs PWD SC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/264278/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/509474/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",
-      "startTime": "2026-12-29T08:30:00.000Z",
-      "endTime": "2026-12-29T10:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T10:50:00.000Z",
-      "date": "29/12/2026",
-      "time": "08:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_07319c0d4f9f/streams",
-      "startLocal": "2026-12-29 14:30",
-      "startLocalIso": "2026-12-29T14:30:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "14:30:00",
-      "endLocal": "2026-12-29 16:50",
-      "streams": [
+        },
         {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "index": 4,
+          "name": "TAPMAD - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmFzaHVuZGhhcmElMjBLaW5ncyUyMHZzJTIwUFdEJTIwU0M=",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "PTV SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "TEN SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "SandBrix - HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "FOX CRICKET FHD",
+          "type": "embed",
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://prodigyliquise.ddns.net/imifneoj-1097",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
+        },
+        {
+          "index": 9,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/IBBB.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -733,8 +814,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TNT SPORTS - AQ",
+        "HD SERVER"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_8b5b86111160/streams",
       "startLocal": "2026-12-29 14:45",
@@ -745,13 +829,39 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "TNT SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?",
           "headers": {},
+          "drm": {
+            "raw": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+            "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+            "key": "643e5474d9edd87c7d9091c8c97994ca",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel1.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWVsYm91cm5lJTIwVmljdG9yeSUyMHZzJTIwV2VsbGluZ3RvbiUyMFBob2VuaXg=",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -2794,12 +2904,8 @@
           "name": "WWE SD",
           "type": "sp",
           "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",
@@ -3917,12 +4023,8 @@
           "name": "PLAYZ TV HD",
           "type": "sp",
           "resolverType": "sp",
-          "url": "http://193.47.62.41/hls/KKKKf.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
           "resolverKey": "playback_url",

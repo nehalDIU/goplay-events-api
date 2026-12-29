@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T19:30:36.801Z
+#EXT-X-UPDATED: 2026-12-29T19:35:26.194Z
 
 #EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW -AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW -AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -252,6 +252,10 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798573223
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/KGGGA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
+#EXTINF:-1 tvg-id="evt_dbf2ab092680" tvg-name="[LIVE] Tottenham Hotspur vs Brighton & Hove Albion - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Tottenham Hotspur vs Brighton & Hove Albion - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://148.135.207.7:2082/live/00000/00000/91.ts
+
 #EXTINF:-1 tvg-id="evt_780a08ff3601" tvg-name="[LIVE] Hull City vs Leeds United - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Leeds United - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -277,6 +281,14 @@ https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=d05414737e69f0d
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798573223-0-0-fb21a2763e993bb30347bc1e8444e4d2&token=f24c8e9165204faa&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_780a08ff3601" tvg-name="[LIVE] Hull City vs Leeds United - BeIN Arabic" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Leeds United - BeIN Arabic
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://21iptv.s3.us-east-1.amazonaws.com/bein2/720p/manifest.m3u8
+
+#EXTINF:-1 tvg-id="evt_780a08ff3601" tvg-name="[LIVE] Hull City vs Leeds United - BEIN ARABIC HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Hull City vs Leeds United - BEIN ARABIC HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://148.135.207.7:2082/live/00000/00000/94.ts
 
 #EXTINF:-1 tvg-id="evt_603e4001f61d" tvg-name="[UPCOMING 2026-12-30 01:45] Middlesbrough vs Bolton Wanderers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 01:45] Middlesbrough vs Bolton Wanderers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

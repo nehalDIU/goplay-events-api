@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T16:00:42.241Z",
+  "updatedAt": "2026-12-29T16:25:24.135Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 174,
+  "playlistEntries": 176,
   "counts": {
     "total": 105,
     "live": 8,
@@ -749,7 +749,9 @@
         "WILLOW SPORTS",
         "WILLOW ALT",
         "SKY CRICKET - AQ",
-        "A SPORTS"
+        "A SPORTS",
+        "HOTSTAR HIN - IN",
+        "HOTSTAR ENG - IN"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7e81ece5b082/streams",
@@ -854,6 +856,58 @@
           "url": "https://live.msnetworks.net/a-sports/master.m3u8",
           "headers": {},
           "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "HOTSTAR HIN - IN",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0",
+            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
+          },
+          "drm": {
+            "raw": "30039b6e2c545c01aa84e649875c4977:7aa610c68000fe9ed97851d40a52abff,c2f0a204c6c353428954740d05d73c3d:6543b1984330109886d2864d06096590,a9cb8b39035a5393a4450f56c35b15a2:96f3585aab24109d64b74e9f0c6a5ed3,6a28a05d0f9a5e09987e4267eab5a947:38d9de645400fe2df985177aafb6a248,187e53dccc7c50f5b43306635bc93adb:72f9a4a4ff898de730991ae465d06388",
+            "kid": "30039b6e2c545c01aa84e649875c4977",
+            "key": "7aa610c68000fe9ed97851d40a52abff,c2f0a204c6c353428954740d05d73c3d:6543b1984330109886d2864d06096590,a9cb8b39035a5393a4450f56c35b15a2:96f3585aab24109d64b74e9f0c6a5ed3,6a28a05d0f9a5e09987e4267eab5a947:38d9de645400fe2df985177aafb6a248,187e53dccc7c50f5b43306635bc93adb:72f9a4a4ff898de730991ae465d06388",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "HOTSTAR ENG - IN",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda",
+            "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
+          },
+          "drm": {
+            "raw": "a415207154a154e59d6259f6c436937c:56c3bac0e95368220dd75b6312a4458c,252c89dc4b3956a0bb92063740fdbf0a:7f78443c0d44e2ee4e1113bba3a32e25,dbd441bf8f33570f8b99188e6f0dace5:4b7bfd46ffe9c4787baf7693c4802fb7,741063a722dc579bbc83cf968442f0e7:be83cc5e2f9cd5b58620e8ffb1ad00ce,66b9f83c28505d10b0b7154624b91258:eef259ed3a060abbf9dd0bffcd917f35",
+            "kid": "a415207154a154e59d6259f6c436937c",
+            "key": "56c3bac0e95368220dd75b6312a4458c,252c89dc4b3956a0bb92063740fdbf0a:7f78443c0d44e2ee4e1113bba3a32e25,dbd441bf8f33570f8b99188e6f0dace5:4b7bfd46ffe9c4787baf7693c4802fb7,741063a722dc579bbc83cf968442f0e7:be83cc5e2f9cd5b58620e8ffb1ad00ce,66b9f83c28505d10b0b7154624b91258:eef259ed3a060abbf9dd0bffcd917f35",
+            "type": "clearkey"
+          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

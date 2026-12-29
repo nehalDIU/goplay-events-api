@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T16:00:42.241Z
+#EXT-X-UPDATED: 2026-12-29T16:25:24.135Z
 
 #EXTINF:-1 tvg-id="evt_aeee0582c65f" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -146,6 +146,22 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7b
 #EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[LIVE] South Africa Women vs India Women - A SPORTS" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - A SPORTS
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[LIVE] South Africa Women vs India Women - HOTSTAR HIN - IN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - HOTSTAR HIN - IN
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=30039b6e2c545c01aa84e649875c4977:7aa610c68000fe9ed97851d40a52abff,c2f0a204c6c353428954740d05d73c3d:6543b1984330109886d2864d06096590,a9cb8b39035a5393a4450f56c35b15a2:96f3585aab24109d64b74e9f0c6a5ed3,6a28a05d0f9a5e09987e4267eab5a947:38d9de645400fe2df985177aafb6a248,187e53dccc7c50f5b43306635bc93adb:72f9a4a4ff898de730991ae465d06388
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0|Cookie=__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+
+#EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[LIVE] South Africa Women vs India Women - HOTSTAR ENG - IN" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - HOTSTAR ENG - IN
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTVLCOPT:http-cookie=__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a415207154a154e59d6259f6c436937c:56c3bac0e95368220dd75b6312a4458c,252c89dc4b3956a0bb92063740fdbf0a:7f78443c0d44e2ee4e1113bba3a32e25,dbd441bf8f33570f8b99188e6f0dace5:4b7bfd46ffe9c4787baf7693c4802fb7,741063a722dc579bbc83cf968442f0e7:be83cc5e2f9cd5b58620e8ffb1ad00ce,66b9f83c28505d10b0b7154624b91258:eef259ed3a060abbf9dd0bffcd917f35
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda|Cookie=__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
 #EXTINF:-1 tvg-id="evt_5958b7e508b9" tvg-name="[UPCOMING 2026-12-29 23:45] Fenerbahçe Tarfin vs Panathinaikos BC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 23:45] Fenerbahçe Tarfin vs Panathinaikos BC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

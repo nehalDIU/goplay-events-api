@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T12:50:30.186Z
+#EXT-X-UPDATED: 2026-12-29T12:55:28.660Z
 
 #EXTINF:-1 tvg-id="evt_ab681f762c50" tvg-name="[LIVE] South Africa vs England - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -70,6 +70,18 @@ https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251690_english_hls_69f042dc2964168_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
+#EXTINF:-1 tvg-id="evt_d1da5d954241" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f0eab2af8aef7ca9d50969c8cce98b2:66759453c19da234aeff0693b89e1c80
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lhrg177dup/out/v1/214cf8c8a58248768bf0d03e1772c05c/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_d1da5d954241" tvg-name="[LIVE] Darts - DAZN DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=99d26fcd528243ada10c9b2227f5dec8:fa5801e8511627b5f072d26c99dfa216
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/mpcqswo12l/out/v1/02b7224f5fc64fd58505f6f8c6ec158b/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_d1da5d954241" tvg-name="[LIVE] Darts - SPORT 1 DE AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -89,26 +101,39 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/EEEEAAAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_cb9d84177326" tvg-name="[UPCOMING 2026-12-29 18:55] United vs Khor Fakkan - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] United vs Khor Fakkan - HD SERVER
+#EXTINF:-1 tvg-id="evt_cb9d84177326" tvg-name="[LIVE] United vs Khor Fakkan - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] United vs Khor Fakkan - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel23.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_96322b6c67b0" tvg-name="[UPCOMING 2026-12-29 18:55] Al-Sharjah vs Al-Nasr Dubai - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] Al-Sharjah vs Al-Nasr Dubai - HD SERVER
+#EXTINF:-1 tvg-id="evt_cb9d84177326" tvg-name="[LIVE] United vs Khor Fakkan - HD STREAM [BK]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] United vs Khor Fakkan - HD STREAM [BK]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.zktsva.app/live/931452.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 tvg-id="evt_cb9d84177326" tvg-name="[LIVE] United vs Khor Fakkan - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] United vs Khor Fakkan - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.41/hls/DJJJAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_96322b6c67b0" tvg-name="[LIVE] Al-Sharjah vs Al-Nasr Dubai - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Sharjah vs Al-Nasr Dubai - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel10.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_96322b6c67b0" tvg-name="[UPCOMING 2026-12-29 18:55] Al-Sharjah vs Al-Nasr Dubai - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] Al-Sharjah vs Al-Nasr Dubai - SD STREAM
+#EXTINF:-1 tvg-id="evt_96322b6c67b0" tvg-name="[LIVE] Al-Sharjah vs Al-Nasr Dubai - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Sharjah vs Al-Nasr Dubai - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/DJJJAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_5d4630fde049" tvg-name="[UPCOMING 2026-12-29 18:55] Hatta vs Shabab Al-Ahli Dubai - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 18:55] Hatta vs Shabab Al-Ahli Dubai - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_5d4630fde049" tvg-name="[LIVE] Hatta vs Shabab Al-Ahli Dubai - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Hatta vs Shabab Al-Ahli Dubai - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -390,6 +415,10 @@ https://khala.futvivosk.com/global/nba5/index.m3u8?token=b5546b1c7de4275b0b76d69
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba4/index.m3u8?token=08df13b3c8c4581edbfb7261795761d184e54ba8-24-1798554609-1798500609|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_56e38a352541" tvg-name="[UPCOMING 2026-12-30 07:00] Chicago Blackhawks vs Vegas Golden Knights - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-30 07:00] Chicago Blackhawks vs Vegas Golden Knights - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_010588587675" tvg-name="[UPCOMING 2026-12-30 07:00] Calgary Flames vs San Jose Sharks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-30 07:00] Calgary Flames vs San Jose Sharks - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

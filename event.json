@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T12:50:30.186Z",
+  "updatedAt": "2026-12-29T12:55:28.660Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 162,
+  "playlistEntries": 167,
   "counts": {
     "total": 100,
-    "live": 3,
-    "upcoming": 92,
+    "live": 6,
+    "upcoming": 89,
     "ended": 5,
     "unknown": 0
   },
@@ -407,6 +407,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN EN AQ",
+        "DAZN DE AQ",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
         "PDC.TV [FHD]",
@@ -422,6 +424,52 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN EN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lhrg177dup/out/v1/214cf8c8a58248768bf0d03e1772c05c/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "9f0eab2af8aef7ca9d50969c8cce98b2:66759453c19da234aeff0693b89e1c80",
+            "kid": "9f0eab2af8aef7ca9d50969c8cce98b2",
+            "key": "66759453c19da234aeff0693b89e1c80",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "DAZN DE AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/mpcqswo12l/out/v1/02b7224f5fc64fd58505f6f8c6ec158b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "99d26fcd528243ada10c9b2227f5dec8:fa5801e8511627b5f072d26c99dfa216",
+            "kid": "99d26fcd528243ada10c9b2227f5dec8",
+            "key": "fa5801e8511627b5f072d26c99dfa216",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -444,7 +492,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -467,7 +515,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "PDC.TV [FHD]",
           "type": "embed",
           "resolverType": "embed",
@@ -486,7 +534,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-29/world-championships-day-16-morning-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 6,
           "name": "SD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -527,13 +575,15 @@
       "estimatedEndTime": "2026-12-29T15:15:00.000Z",
       "date": "29/12/2026",
       "time": "12:55:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "HD SERVER"
+        "HD SERVER",
+        "HD STREAM [BK]",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cb9d84177326/streams",
@@ -552,6 +602,49 @@
           "headers": {
             "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
             "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD STREAM [BK]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live2.zktsva.app/live/931452.m3u8",
+          "headers": {
+            "Referer": "https://gavang33.live",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.41/hls/DJJJAAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": null,
@@ -584,8 +677,8 @@
       "estimatedEndTime": "2026-12-29T15:15:00.000Z",
       "date": "29/12/2026",
       "time": "12:55:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -664,8 +757,8 @@
       "estimatedEndTime": "2026-12-29T15:15:00.000Z",
       "date": "29/12/2026",
       "time": "12:55:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -3526,8 +3619,26 @@
       "startLocalDate": "2026-12-30",
       "startLocalTime": "07:00:00",
       "endLocal": "2026-12-31 07:00",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q2hpY2FnbyUyMEJsYWNraGF3a3MlMjB2cyUyMFZlZ2FzJTIwR29sZGVuJTIwS25pZ2h0cw==",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
     },
     {
       "id": "evt_010588587675",

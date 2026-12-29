@@ -1,97 +1,17 @@
 {
-  "updatedAt": "2026-12-29T17:05:29.253Z",
+  "updatedAt": "2026-12-29T17:20:33.094Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 165,
+  "playlistEntries": 163,
   "counts": {
     "total": 104,
-    "live": 6,
+    "live": 5,
     "upcoming": 89,
-    "ended": 9,
+    "ended": 10,
     "unknown": 0
   },
-  "total": 95,
+  "total": 94,
   "events": [
-    {
-      "id": "evt_a9437acdf809",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Egyptian Premier League",
-      "teamA": "Wadi Degla",
-      "teamB": "Asyut Petroleum",
-      "match": "Wadi Degla vs Asyut Petroleum",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/43568/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/270807/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",
-      "startTime": "2026-12-29T15:00:00.000Z",
-      "endTime": "2026-12-29T17:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T17:20:00.000Z",
-      "date": "29/12/2026",
-      "time": "15:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SD STREAM",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a9437acdf809/streams",
-      "startLocal": "2026-12-29 21:00",
-      "startLocalIso": "2026-12-29T21:00:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "21:00:00",
-      "endLocal": "2026-12-29 23:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/HEEEEA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel15.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_8778854ba97a",
       "category": "Football",

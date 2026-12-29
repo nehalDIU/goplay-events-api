@@ -1,19 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T17:05:29.253Z
-
-#EXTINF:-1 tvg-id="evt_a9437acdf809" tvg-name="[LIVE] Wadi Degla vs Asyut Petroleum - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Wadi Degla vs Asyut Petroleum - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/HEEEEA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_a9437acdf809" tvg-name="[LIVE] Wadi Degla vs Asyut Petroleum - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Wadi Degla vs Asyut Petroleum - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel15.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-29T17:20:33.094Z
 
 #EXTINF:-1 tvg-id="evt_8778854ba97a" tvg-name="[LIVE] Al-Wahda FC vs Al-Jazira - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark" group-title="Live Events - Football", [LIVE] Al-Wahda FC vs Al-Jazira - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

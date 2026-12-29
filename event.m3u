@@ -1,18 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T16:30:40.542Z
-
-#EXTINF:-1 tvg-id="evt_aeee0582c65f" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="evt_aeee0582c65f" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.209.196.22:84/feed1001/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_aeee0582c65f" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+#EXT-X-UPDATED: 2026-12-29T16:50:36.290Z
 
 #EXTINF:-1 tvg-id="evt_b373841a7e42" tvg-name="[LIVE] Tala'ea El-Gaish vs Cleopatra FC - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark" group-title="Live Events - Football", [LIVE] Tala'ea El-Gaish vs Cleopatra FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

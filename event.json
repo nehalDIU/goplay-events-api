@@ -1,109 +1,17 @@
 {
-  "updatedAt": "2026-12-29T16:30:40.542Z",
+  "updatedAt": "2026-12-29T16:50:36.290Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 171,
+  "playlistEntries": 168,
   "counts": {
     "total": 105,
-    "live": 7,
+    "live": 6,
     "upcoming": 90,
-    "ended": 8,
+    "ended": 9,
     "unknown": 0
   },
-  "total": 97,
+  "total": 96,
   "events": [
-    {
-      "id": "evt_aeee0582c65f",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "D3 Trophy T20 2026",
-      "teamA": "D3 Trophy T20",
-      "teamB": "D3 Trophy T20",
-      "match": "D3 Trophy T20",
-      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLKEEOzge0W9rVFL-7Y-2Wr_LhVvSIsUyqLUXnbtMQA&s=10",
-      "eventLogo": "https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",
-      "startTime": "2026-12-29T12:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-30T12:30:00.000Z",
-      "date": "29/12/2026",
-      "time": "12:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "T SPORTS - AQ",
-        "T SPORTS FHD",
-        "T SPORTS HD"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_aeee0582c65f/streams",
-      "startLocal": "2026-12-29 18:30",
-      "startLocalIso": "2026-12-29T18:30:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "18:30:00",
-      "endLocal": "2026-12-30 18:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "T SPORTS - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "T SPORTS FHD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "T SPORTS HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_b373841a7e42",
       "category": "Football",

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T20:30:37.734Z",
+  "updatedAt": "2026-12-29T20:45:31.092Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 215,
+  "playlistEntries": 213,
   "counts": {
     "total": 95,
     "live": 25,
-    "upcoming": 58,
-    "ended": 12,
+    "upcoming": 57,
+    "ended": 13,
     "unknown": 0
   },
-  "total": 83,
+  "total": 82,
   "events": [
     {
       "id": "evt_0730418be1b1",
@@ -110,91 +110,6 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_5958b7e508b9",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "Euroleague",
-      "teamA": "Fenerbahçe Tarfin",
-      "teamB": "Panathinaikos BC",
-      "match": "Fenerbahçe Tarfin vs Panathinaikos BC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3514/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3508/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-      "startTime": "2026-12-29T17:45:00.000Z",
-      "endTime": "2026-12-29T20:45:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T20:45:00.000Z",
-      "date": "29/12/2026",
-      "time": "17:45:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "D SPORTS+ AQ",
-        "YAHOO SPORTS AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_5958b7e508b9/streams",
-      "startLocal": "2026-12-29 23:45",
-      "startLocalIso": "2026-12-29T23:45:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "23:45:00",
-      "endLocal": "2026-12-30 02:45",
-      "streams": [
-        {
-          "index": 1,
-          "name": "D SPORTS+ AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f",
-            "kid": "83f81c4cc1443991543de4e22eea7586",
-            "key": "ddfd7ca653d6f35543d8edb3c688e20f",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "YAHOO SPORTS AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20",
-            "kid": "d6b2a631aa11e559d6afff25aceb1a92",
-            "key": "46850a955085e407041827e8fa127f20",
-            "type": "clearkey"
-          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -3063,8 +2978,8 @@
       "estimatedEndTime": "2026-12-29T23:05:00.000Z",
       "date": "29/12/2026",
       "time": "20:45:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

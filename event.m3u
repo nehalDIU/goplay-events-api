@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T08:15:29.853Z
+#EXT-X-UPDATED: 2026-12-29T08:45:31.729Z
 
 #EXTINF:-1 tvg-id="evt_005c2a7c9693" tvg-name="[LIVE] Australia vs New Zealand - WILLOW" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark" group-title="Live Events - Cricket", [LIVE] Australia vs New Zealand - WILLOW
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -153,13 +153,13 @@ http://193.47.62.55/hls/IBBB.m3u8|Referer=http://www.fawanews.sc/&Origin=http://
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="evt_8b5b86111160" tvg-name="[UPCOMING 2026-12-29 14:45] Melbourne Victory vs Wellington Phoenix - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 14:45] Melbourne Victory vs Wellington Phoenix - TNT SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_8b5b86111160" tvg-name="[LIVE] Melbourne Victory vs Wellington Phoenix - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Melbourne Victory vs Wellington Phoenix - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?
 
-#EXTINF:-1 tvg-id="evt_8b5b86111160" tvg-name="[UPCOMING 2026-12-29 14:45] Melbourne Victory vs Wellington Phoenix - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-29 14:45] Melbourne Victory vs Wellington Phoenix - HD SERVER
+#EXTINF:-1 tvg-id="evt_8b5b86111160" tvg-name="[LIVE] Melbourne Victory vs Wellington Phoenix - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Melbourne Victory vs Wellington Phoenix - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls

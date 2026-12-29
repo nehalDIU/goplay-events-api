@@ -1,274 +1,17 @@
 {
-  "updatedAt": "2026-12-29T14:30:43.233Z",
+  "updatedAt": "2026-12-29T14:35:39.430Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 165,
   "counts": {
     "total": 99,
-    "live": 5,
-    "upcoming": 89,
+    "live": 4,
+    "upcoming": 90,
     "ended": 5,
     "unknown": 0
   },
   "total": 94,
   "events": [
-    {
-      "id": "evt_ab681f762c50",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "Basil D'Oliveira Trophy",
-      "teamA": "South Africa",
-      "teamB": "England",
-      "match": "South Africa vs England",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
-      "startTime": "2026-12-29T08:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-30T08:00:00.000Z",
-      "date": "29/12/2026",
-      "time": "08:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "WILLOW - AQ",
-        "FANCODE - AQ",
-        "SKY CRICKET - AQ",
-        "TAPMAD AQ",
-        "WILLOW S2 - AQ",
-        "EUROSPORT EN AQ",
-        "A SPORTS HD",
-        "SD STREAM",
-        "FANCODE [IND]",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_ab681f762c50/streams",
-      "startLocal": "2026-12-29 14:00",
-      "startLocalIso": "2026-12-29T14:00:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "14:00:00",
-      "endLocal": "2026-12-30 14:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "WILLOW - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
-            "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
-            "key": "ef8a6564b358704c6f79fd2c3f97de8e",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FANCODE - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-            "kid": "59410808ba6e9198106152d447b84b3b",
-            "key": "06cdafdbc983147a5e19f6f3fac21e47",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SKY CRICKET - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-          "headers": {
-            "User-Agent": "Mozilla"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "TAPMAD AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "headers": {
-            "Referer": "https://tapmad.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "WILLOW S2 - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
-            "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
-            "key": "ef8a6564b358704c6f79fd2c3f97de8e",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "EUROSPORT EN AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "A SPORTS HD",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 8,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/55666.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "FANCODE [IND]",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
-          "headers": {
-            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-            "Referer": "https://fancode.com/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 10,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/55666.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_aeee0582c65f",
       "category": "Cricket",
@@ -5669,6 +5412,263 @@
           "url": "https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi",
           "headers": {
             "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_0b8a91d4f85d",
+      "category": "Cricket",
+      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
+      "eventName": "Basil D'Oliveira Trophy",
+      "teamA": "South Africa",
+      "teamB": "England",
+      "match": "South Africa vs England",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/187747/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/187757/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",
+      "startTime": "2027-01-03T08:30:00.000Z",
+      "endTime": null,
+      "openEnded": true,
+      "endTimeSource": "open-ended-estimate",
+      "estimatedEndTime": "2027-01-04T08:30:00.000Z",
+      "date": "03/01/2027",
+      "time": "08:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "WILLOW - AQ",
+        "FANCODE - AQ",
+        "SKY CRICKET - AQ",
+        "TAPMAD AQ",
+        "WILLOW S2 - AQ",
+        "EUROSPORT EN AQ",
+        "A SPORTS HD",
+        "SD STREAM",
+        "FANCODE [IND]",
+        "SD STREAM"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_0b8a91d4f85d/streams",
+      "startLocal": "2027-01-03 14:30",
+      "startLocalIso": "2027-01-03T14:30:00",
+      "startLocalDate": "2027-01-03",
+      "startLocalTime": "14:30:00",
+      "endLocal": "2027-01-04 14:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
+            "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+            "key": "ef8a6564b358704c6f79fd2c3f97de8e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FANCODE - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "kid": "59410808ba6e9198106152d447b84b3b",
+            "key": "06cdafdbc983147a5e19f6f3fac21e47",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SKY CRICKET - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+          "headers": {
+            "User-Agent": "Mozilla"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "TAPMAD AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+          "headers": {
+            "Referer": "https://tapmad.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "WILLOW S2 - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e",
+            "kid": "551d644ba3f2a7337b1b6d3b742d8f3a",
+            "key": "ef8a6564b358704c6f79fd2c3f97de8e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "EUROSPORT EN AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "A SPORTS HD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
+          "name": "FANCODE [IND]",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8",
+          "headers": {
+            "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
+            "Referer": "https://fancode.com/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 10,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/55666.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": null,

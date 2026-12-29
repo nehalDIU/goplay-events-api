@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T15:45:32.431Z",
+  "updatedAt": "2026-12-29T16:00:42.241Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 173,
+  "playlistEntries": 174,
   "counts": {
     "total": 105,
-    "live": 7,
-    "upcoming": 91,
+    "live": 8,
+    "upcoming": 90,
     "ended": 7,
     "unknown": 0
   },
@@ -739,16 +739,17 @@
       "estimatedEndTime": "2026-12-30T16:00:00.000Z",
       "date": "29/12/2026",
       "time": "16:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
+      "status": "live",
+      "isLive": true,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "WILLOW -AQ",
         "WILLOW SPORTS",
+        "WILLOW ALT",
         "SKY CRICKET - AQ",
-        "A SPORTS",
-        "WILLOW ALT"
+        "A SPORTS"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_7e81ece5b082/streams",
@@ -760,6 +761,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "WILLOW -AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681",
+            "kid": "be6c318b606777398d364144d1242338",
+            "key": "5135a0da31b6eb9da57a52744164f681",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "WILLOW SPORTS",
           "type": "direct",
           "resolverType": "direct",
@@ -782,7 +806,30 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
+          "name": "WILLOW ALT",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681",
+            "kid": "be6c318b606777398d364144d1242338",
+            "key": "5135a0da31b6eb9da57a52744164f681",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "SKY CRICKET - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -800,38 +847,13 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 5,
           "name": "A SPORTS",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://live.msnetworks.net/a-sports/master.m3u8",
           "headers": {},
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "WILLOW ALT",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630",
-            "kid": "6aae9035faf4700825502bfc62710e91",
-            "key": "6a4bc098e43a930dee0dd1cd71fcb630",
-            "type": "clearkey"
-          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

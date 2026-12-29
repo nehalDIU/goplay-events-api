@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T19:50:46.325Z",
+  "updatedAt": "2026-12-29T19:55:38.138Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 212,
+  "playlistEntries": 213,
   "counts": {
     "total": 95,
     "live": 21,
@@ -3960,8 +3960,33 @@
       "startLocalDate": "2026-12-30",
       "startLocalTime": "06:00:00",
       "endLocal": "2026-12-31 06:00",
-      "streams": [],
-      "streamsError": "INTERNAL_ERROR - Unexpected server error"
+      "streams": [
+        {
+          "index": 1,
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+            "kid": "385ceb9714b75e0cef61254f80b31002",
+            "key": "18dce92a2891fee68d21ede5173230f8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
     },
     {
       "id": "evt_5f75bed8314e",

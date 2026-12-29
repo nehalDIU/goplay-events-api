@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T20:45:31.092Z
+#EXT-X-UPDATED: 2026-12-29T20:55:35.733Z
 
 #EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - DAZN EN AQ" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - DAZN EN AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -1045,11 +1045,10 @@ http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http:/
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #EXTINF:-1 tvg-id="evt_cfa3c3ecbc41" tvg-name="[UPCOMING 2027-01-03 14:30] India vs Zimbabwe - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-03 14:30] India vs Zimbabwe - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_cac362104e5c" tvg-name="[UPCOMING 2027-01-07 21:30] Akcel United Kabul vs Kandahar Warriors - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-07 21:30] Akcel United Kabul vs Kandahar Warriors - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T19:25:27.976Z",
+  "updatedAt": "2026-12-29T19:30:36.801Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 201,
+  "playlistEntries": 207,
   "counts": {
     "total": 96,
-    "live": 9,
-    "upcoming": 76,
+    "live": 12,
+    "upcoming": 73,
     "ended": 11,
     "unknown": 0
   },
@@ -1215,8 +1215,8 @@
       "estimatedEndTime": "2026-12-29T22:30:00.000Z",
       "date": "29/12/2026",
       "time": "19:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -1267,15 +1267,17 @@
       "estimatedEndTime": "2026-12-29T21:50:00.000Z",
       "date": "29/12/2026",
       "time": "19:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
+      "status": "live",
+      "isLive": true,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS AQ",
         "SKY SPORTS MIX DE AQ",
-        "PLAYZTV Live [FHD]"
+        "PlayZTV Live",
+        "HD STREAM",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_dbf2ab092680/streams",
@@ -1290,10 +1292,8 @@
           "name": "FUBO SPORTS AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd",
+          "headers": {},
           "drm": {
             "raw": "e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
             "kid": "e09a0900100e5ac77d4adb45a602a86b",
@@ -1337,13 +1337,13 @@
         },
         {
           "index": 3,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/pl/2026-12-29/tot-bha",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1352,7 +1352,51 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2026-12-29/tot-bha in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 4,
+          "name": "HD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798573223-0-0-264966a80d87b45eb50bba479bc0d2eb&token=f3eee8ada07476ff&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/KGGGA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -1374,14 +1418,17 @@
       "estimatedEndTime": "2026-12-29T21:50:00.000Z",
       "date": "29/12/2026",
       "time": "19:30:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
+      "status": "live",
+      "isLive": true,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FUBO SPORTS - AQ",
         "SKY TOP EVENT DE AQ",
-        "PlayZ TV Live"
+        "PlayZTV Live",
+        "HD SERVER",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_780a08ff3601/streams",
@@ -1393,6 +1440,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1btnyyt1sh/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "fe0866fb28eda8c1061d549ed39ae0c9:2e1d9ace10bb55055a74f8fd4c2fb6b7",
+            "kid": "fe0866fb28eda8c1061d549ed39ae0c9",
+            "key": "2e1d9ace10bb55055a74f8fd4c2fb6b7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "SKY TOP EVENT DE AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -1417,18 +1487,14 @@
           "playable": true
         },
         {
-          "index": 2,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "resolverType": "sp",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798573223-0-0-fb21a2763e993bb30347bc1e8444e4d2&token=f24c8e9165204faa&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
+          "index": 3,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SHVsbCUyMENpdHklMjB2cyUyMExlZWRzJTIwVW5pdGVk",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1436,7 +1502,54 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true
+          "playable": false,
+          "tag": "----no---",
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=d05414737e69f0d5de0720724b203aac&wsABSTime=1798613359",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
+        },
+        {
+          "index": 5,
+          "name": "SD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798573223-0-0-fb21a2763e993bb30347bc1e8444e4d2&token=f24c8e9165204faa&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },
@@ -2595,9 +2708,11 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "NBC SPORTS - AQ",
         "Sky PL DE - AQ",
         "Sky Top Event- AQ",
-        "SKY SPORTS PL - AQ"
+        "SKY SPORTS PL - AQ",
+        "HD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cfd44d689be3/streams",
@@ -2609,6 +2724,29 @@
       "streams": [
         {
           "index": 1,
+          "name": "NBC SPORTS - AQ",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
+            "kid": "36a385124dcdfb2f0969935065e03afa",
+            "key": "ccecd65514dff22eae493b975ccf9a9e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "Sky PL DE - AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2633,7 +2771,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "Sky Top Event- AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2658,12 +2796,34 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SKY SPORTS PL - AQ",
           "type": "direct",
           "resolverType": "direct",
           "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
           "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "HD STREAM",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558737_gqzm.m3u8?auth_key=1798573223-0-0-a78903ec0ca44d20e3aaa6c203eb2b48&token=9909198214c5e29c&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

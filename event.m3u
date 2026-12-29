@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T18:35:26.234Z
+#EXT-X-UPDATED: 2026-12-29T18:40:40.171Z
 
 #EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW -AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW -AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -44,14 +44,35 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.m
 #KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5|Cookie=__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5&User-Agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 
-#EXTINF:-1 tvg-id="evt_5958b7e508b9" tvg-name="[LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ FHD
+#EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - DAZN EN AQ" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - DAZN EN AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1ccb60d03408bb0c3f807c32780521d:16ebbebe038bed9c23061e83ccd81247
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nc3sxrc7dw/out/v1/5060bc4defb14e97b5f70ab0cd28e92c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - RTL+ AQ" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - RTL+ AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4417fc3f2895bb4f667e0f845ad4b42b:122bc79d8a56d32f9db010903e230589
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wboogj1kud/out/v1/59e8a7cb020d46858acbc8053bcf239d/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_0730418be1b1" tvg-name="[LIVE] JOTKO vs MURADOV - SD STREAM" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png" group-title="Live Events - Mixed Martial Arts", [LIVE] JOTKO vs MURADOV - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.41/hls/biii.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5958b7e508b9" tvg-name="[LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_5958b7e508b9" tvg-name="[LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - YAHOO SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - YAHOO SPORTS FHD
+#EXTINF:-1 tvg-id="evt_5958b7e508b9" tvg-name="[LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - YAHOO SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [LIVE] Fenerbahçe Tarfin vs Panathinaikos BC - YAHOO SPORTS AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
@@ -64,21 +85,33 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS FHD
+#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - TSN 3 SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - TSN 3 SPORTS FHD
+#EXTINF:-1 tvg-id="evt_56402c7b9177" tvg-name="[LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS 3 AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Switzerland U20 vs Czechia U20 - TSN SPORTS 3 AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel3.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD STREAM [BK]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - HD STREAM [BK]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.zktsva.app/live/303098.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

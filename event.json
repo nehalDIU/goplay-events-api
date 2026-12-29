@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T20:20:28.299Z",
+  "updatedAt": "2026-12-29T20:25:27.041Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 213,
+  "playlistEntries": 215,
   "counts": {
     "total": 95,
     "live": 24,
@@ -2677,14 +2677,16 @@
       "streamNames": [
         "FUBO SPORTS - AQ",
         "Sky PL DE - AQ",
+        "FUBO SPORTS FHD",
         "Sky Top Event- AQ",
-        "SKY SPORTS PL - AQ",
+        "USA TV FHD",
+        "PlayZ TV Live",
         "USA NETWORK HD",
         "BeIN Arabic HD",
         "BeIN Arabic SD",
         "HD STREAM",
         "BeIN Arabic",
-        "LOW SERVER"
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_cfd44d689be3/streams",
@@ -2699,12 +2701,14 @@
           "name": "FUBO SPORTS - AQ",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
-          "headers": {},
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
           "drm": {
-            "raw": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
-            "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
-            "key": "3e7d40c4b2ca331fe48bd65acae439d7",
+            "raw": "42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1",
+            "kid": "42f72c025dd53039244adc13b7e31dad",
+            "key": "a7bd941a19f6dd14f3004a623a6ad3a1",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -2744,6 +2748,29 @@
         },
         {
           "index": 3,
+          "name": "FUBO SPORTS FHD",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+            "key": "3e7d40c4b2ca331fe48bd65acae439d7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "Sky Top Event- AQ",
           "type": "direct",
           "resolverType": "direct",
@@ -2768,12 +2795,39 @@
           "playable": true
         },
         {
-          "index": 4,
-          "name": "SKY SPORTS PL - AQ",
+          "index": 5,
+          "name": "USA TV FHD",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https",
-          "headers": {},
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635",
+            "kid": "2528301d406f268338c28689c988c81a",
+            "key": "e99eef5ed70837235073405367690635",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "PlayZ TV Live",
+          "type": "direct",
+          "resolverType": "direct",
+          "url": "https://live.vivo155.com/live/hd-en-1-4558737.m3u8?txSecret=f80a30034865aceca3232a9c89b0385c&txTime=6B342791",
+          "headers": {
+            "Referer": "https://player.on7z.com/"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -2786,7 +2840,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 7,
           "name": "USA NETWORK HD",
           "type": "unknown",
           "resolverType": "unknown",
@@ -2805,7 +2859,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "BeIN Arabic HD",
           "type": "direct",
           "resolverType": "direct",
@@ -2823,7 +2877,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 9,
           "name": "BeIN Arabic SD",
           "type": "direct",
           "resolverType": "direct",
@@ -2841,7 +2895,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 10,
           "name": "HD STREAM",
           "type": "direct",
           "resolverType": "direct",
@@ -2863,7 +2917,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 11,
           "name": "BeIN Arabic",
           "type": "direct",
           "resolverType": "direct",
@@ -2881,11 +2935,11 @@
           "playable": true
         },
         {
-          "index": 10,
-          "name": "LOW SERVER",
+          "index": 12,
+          "name": "LOW QUALITY",
           "type": "direct",
           "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/KGGGAA.m3u8",
+          "url": "http://193.47.62.44/hls/KGGGAA.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
             "Referer": "http://www.fawanews.sc/",

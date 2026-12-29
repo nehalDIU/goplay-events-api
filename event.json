@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T22:15:29.214Z",
+  "updatedAt": "2026-12-29T22:20:33.603Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 154,
+  "playlistEntries": 152,
   "counts": {
     "total": 82,
-    "live": 9,
+    "live": 8,
     "upcoming": 57,
-    "ended": 16,
+    "ended": 17,
     "unknown": 0
   },
-  "total": 66,
+  "total": 65,
   "events": [
     {
       "id": "evt_0730418be1b1",
@@ -475,87 +475,6 @@
           "url": "https://chatgpt.hereisman.net/playlist/63598/load-playlist-multi?&.m3u8",
           "headers": {
             "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_a7fb71c7aed1",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Championship",
-      "teamA": "Birmingham City",
-      "teamB": "Cardiff City",
-      "match": "Birmingham City vs Cardiff City",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/9/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/61/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-      "startTime": "2026-12-29T20:00:00.000Z",
-      "endTime": "2026-12-29T22:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T22:20:00.000Z",
-      "date": "29/12/2026",
-      "time": "20:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PARAMOUNT+ - AQ",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_a7fb71c7aed1/streams",
-      "startLocal": "2026-12-30 02:00",
-      "startLocalIso": "2026-12-30T02:00:00",
-      "startLocalDate": "2026-12-30",
-      "startLocalTime": "02:00:00",
-      "endLocal": "2026-12-30 04:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PARAMOUNT+ - AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/br0p9osscz/out/v1/2424310b7fff48f7863c58b1851478c6/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "cfb8b6d5ced98afe9a52f059cf735e86:4cc241fe801e10a27a20c3326d6109d5",
-            "kid": "cfb8b6d5ced98afe9a52f059cf735e86",
-            "key": "4cc241fe801e10a27a20c3326d6109d5",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD SERVER",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel17.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": null,

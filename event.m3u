@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-29T02:25:24.209Z
+#EXT-X-UPDATED: 2026-12-29T02:30:44.290Z
 
 #EXTINF:-1 tvg-id="evt_a89f136a78ca" tvg-name="[LIVE] Carolina Hurricanes vs Tampa Bay Lightning - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Carolina Hurricanes vs Tampa Bay Lightning - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -295,21 +295,21 @@ https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8|Referer=
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ
+#EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[LIVE] Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - AQ
+#EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[LIVE] Vancouver Canucks vs Los Angeles Kings - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Vancouver Canucks vs Los Angeles Kings - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-29 08:30] Vancouver Canucks vs Los Angeles Kings - HD SERVER
+#EXTINF:-1 tvg-id="evt_9879800846e7" tvg-name="[LIVE] Vancouver Canucks vs Los Angeles Kings - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Vancouver Canucks vs Los Angeles Kings - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63589/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -450,6 +450,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_7e81ece5b082" tvg-name="[UPCOMING 2026-12-29 22:00] South Africa Women vs India Women - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-29 22:00] South Africa Women vs India Women - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_5958b7e508b9" tvg-name="[UPCOMING 2026-12-29 23:45] Fenerbahçe Tarfin vs Panathinaikos BC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-29 23:45] Fenerbahçe Tarfin vs Panathinaikos BC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -473,6 +477,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_27232cfc9a60" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_434db2c7581f" tvg-name="[UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 00:45] Casa Pia vs Famalicão - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -559,6 +567,12 @@ https://khala.futvivosk.com/global/disney4/index.m3u8?token=1d52585e54ca3ef21996
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/disney3/index.m3u8?token=d526803ac3d9db74f15de32aadd5495df2ad5fa5-fd-1798554630-1798500630|Referer=https://streamxhd1.com/live1.php?stream=disney3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5a2962d5ac86" tvg-name="[UPCOMING 2026-12-30 02:45] Benfica vs Sporting CP - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-30 02:45] Benfica vs Sporting CP - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsar
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/dsportsar/index.m3u8?token=5f13d12cbf9395c2c937ad03e2cdb6a5bd70006f-9a-1798554647-1798500647|Referer=https://streamxhd1.com/live1.php?stream=dsportsar&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_f48381d1ba46" tvg-name="[UPCOMING 2026-12-30 07:00] WWE NXT - HD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2026-12-30 07:00] WWE NXT - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls

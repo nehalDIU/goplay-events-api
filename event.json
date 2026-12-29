@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T16:25:24.135Z",
+  "updatedAt": "2026-12-29T16:30:40.542Z",
   "source": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 176,
+  "playlistEntries": 171,
   "counts": {
     "total": 105,
-    "live": 8,
+    "live": 7,
     "upcoming": 90,
-    "ended": 7,
+    "ended": 8,
     "unknown": 0
   },
-  "total": 98,
+  "total": 97,
   "events": [
     {
       "id": "evt_aeee0582c65f",
@@ -91,180 +91,6 @@
           "resolverType": "direct",
           "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
           "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_d1da5d954241",
-      "category": "Darts",
-      "categoryLogo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-      "eventName": "Darts Live - WM",
-      "teamA": "Darts",
-      "teamB": "Darts",
-      "match": "Darts",
-      "teamAFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-      "teamBFlag": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-      "eventLogo": "https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",
-      "startTime": "2026-12-29T12:45:00.000Z",
-      "endTime": "2026-12-29T16:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-29T16:30:00.000Z",
-      "date": "29/12/2026",
-      "time": "12:45:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "DAZN EN AQ",
-        "DAZN DE AQ",
-        "SPORT 1 DE AQ",
-        "NOVA SPORT CZ AQ",
-        "PDC.TV [FHD]",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/evt_d1da5d954241/streams",
-      "startLocal": "2026-12-29 18:45",
-      "startLocalIso": "2026-12-29T18:45:00",
-      "startLocalDate": "2026-12-29",
-      "startLocalTime": "18:45:00",
-      "endLocal": "2026-12-29 22:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "DAZN EN AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lhrg177dup/out/v1/214cf8c8a58248768bf0d03e1772c05c/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "9f0eab2af8aef7ca9d50969c8cce98b2:66759453c19da234aeff0693b89e1c80",
-            "kid": "9f0eab2af8aef7ca9d50969c8cce98b2",
-            "key": "66759453c19da234aeff0693b89e1c80",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "DAZN DE AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/mpcqswo12l/out/v1/02b7224f5fc64fd58505f6f8c6ec158b/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "99d26fcd528243ada10c9b2227f5dec8:fa5801e8511627b5f072d26c99dfa216",
-            "kid": "99d26fcd528243ada10c9b2227f5dec8",
-            "key": "fa5801e8511627b5f072d26c99dfa216",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SPORT 1 DE AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
-            "kid": "98f2ab49605f0469a4b97de40277fca0",
-            "key": "7ed06b6908edc372f2cb8ef2df2615d0",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": true,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "NOVA SPORT CZ AQ",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "PDC.TV [FHD]",
-          "type": "embed",
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/darts/2026-12-29/world-championships-day-16-morning-session",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-29/world-championships-day-16-morning-session in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 6,
-          "name": "SD STREAM",
-          "type": "direct",
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -871,15 +697,15 @@
           "name": "HOTSTAR HIN - IN",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=d8d916af49719d8592b7c16faf70258ed63bb66793de2804c69dd37958cdd1a6",
           "headers": {
-            "Cookie": "__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0",
+            "Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=d8d916af49719d8592b7c16faf70258ed63bb66793de2804c69dd37958cdd1a6",
             "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
           },
           "drm": {
-            "raw": "30039b6e2c545c01aa84e649875c4977:7aa610c68000fe9ed97851d40a52abff,c2f0a204c6c353428954740d05d73c3d:6543b1984330109886d2864d06096590,a9cb8b39035a5393a4450f56c35b15a2:96f3585aab24109d64b74e9f0c6a5ed3,6a28a05d0f9a5e09987e4267eab5a947:38d9de645400fe2df985177aafb6a248,187e53dccc7c50f5b43306635bc93adb:72f9a4a4ff898de730991ae465d06388",
-            "kid": "30039b6e2c545c01aa84e649875c4977",
-            "key": "7aa610c68000fe9ed97851d40a52abff,c2f0a204c6c353428954740d05d73c3d:6543b1984330109886d2864d06096590,a9cb8b39035a5393a4450f56c35b15a2:96f3585aab24109d64b74e9f0c6a5ed3,6a28a05d0f9a5e09987e4267eab5a947:38d9de645400fe2df985177aafb6a248,187e53dccc7c50f5b43306635bc93adb:72f9a4a4ff898de730991ae465d06388",
+            "raw": "a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f",
+            "kid": "a1ce6b9514f35174bda80ddd425bfd88",
+            "key": "5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -897,15 +723,15 @@
           "name": "HOTSTAR ENG - IN",
           "type": "direct",
           "resolverType": "direct",
-          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda",
+          "url": "https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5",
           "headers": {
-            "Cookie": "__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda",
+            "Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5",
             "User-Agent": "JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1"
           },
           "drm": {
-            "raw": "a415207154a154e59d6259f6c436937c:56c3bac0e95368220dd75b6312a4458c,252c89dc4b3956a0bb92063740fdbf0a:7f78443c0d44e2ee4e1113bba3a32e25,dbd441bf8f33570f8b99188e6f0dace5:4b7bfd46ffe9c4787baf7693c4802fb7,741063a722dc579bbc83cf968442f0e7:be83cc5e2f9cd5b58620e8ffb1ad00ce,66b9f83c28505d10b0b7154624b91258:eef259ed3a060abbf9dd0bffcd917f35",
-            "kid": "a415207154a154e59d6259f6c436937c",
-            "key": "56c3bac0e95368220dd75b6312a4458c,252c89dc4b3956a0bb92063740fdbf0a:7f78443c0d44e2ee4e1113bba3a32e25,dbd441bf8f33570f8b99188e6f0dace5:4b7bfd46ffe9c4787baf7693c4802fb7,741063a722dc579bbc83cf968442f0e7:be83cc5e2f9cd5b58620e8ffb1ad00ce,66b9f83c28505d10b0b7154624b91258:eef259ed3a060abbf9dd0bffcd917f35",
+            "raw": "45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
+            "kid": "45825561f4ef516691a9e16d1d35dd1d",
+            "key": "3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba",
             "type": "clearkey"
           },
           "resolverUrl": null,

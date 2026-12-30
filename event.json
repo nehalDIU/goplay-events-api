@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T20:15:40.778Z",
+  "updatedAt": "2026-12-30T20:20:49.689Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 170,
+  "playlistEntries": 173,
   "counts": {
     "total": 61,
     "live": 20,
@@ -1922,8 +1922,13 @@
       "isLive": true,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "HD SERVER",
+        "SPORT TV 1",
+        "HD STREAM [BK[",
+        "SD STREAM"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_98a4a3b52c58/streams",
       "startLocal": "2026-12-31 02:15",
@@ -1934,78 +1939,16 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RXN0b3JpbCUyMFByYWlhJTIwdnMlMjBGQyUyMEFsdmVyY2E=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_70f67accfabb",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Premier League",
-      "teamA": "Ipswich Town",
-      "teamB": "Chelsea",
-      "match": "Ipswich Town vs Chelsea",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTime": "2026-12-30T20:15:00.000Z",
-      "endTime": "2026-12-30T22:35:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-30T22:35:00.000Z",
-      "date": "30/12/2026",
-      "time": "20:15:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "FUBO SPORTS - AQ",
-        "SKY SPORT - AQ",
-        "STAN SPORTS FHD",
-        "MYCO BD - AQ",
-        "HD SERVER",
-        "LOW SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_70f67accfabb/streams",
-      "startLocal": "2026-12-31 02:15",
-      "startLocalIso": "2026-12-31T02:15:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "02:15:00",
-      "endLocal": "2026-12-31 04:35",
-      "streams": [
-        {
-          "index": 1,
-          "name": "FUBO SPORTS - AQ",
+          "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb",
-            "kid": "88276cdc89f2c4905d92e2d3d56daa16",
-            "key": "022ba2a0798a747a746999b0420382eb",
-            "type": "clearkey"
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel8.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
           },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -2018,31 +1961,35 @@
         },
         {
           "index": 2,
-          "name": "SKY SPORT - AQ",
-          "type": "direct",
-          "scheme": 1,
-          "resolverType": "direct",
-          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "name": "SPORT TV 1",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
+          "resolverUrl": "https://asiria.is/sporttv1.php",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://asiria.is/sporttv1.php in a WebView (Resolver HTTP 404)"
         },
         {
           "index": 3,
-          "name": "STAN SPORTS FHD",
+          "name": "HD STREAM [BK[",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://dovomin.cyou/web718?x=.m3u8",
-          "headers": {},
+          "url": "https://live2.zktsva.app/live/301263.m3u8",
+          "headers": {
+            "Referer": "https://gavang33.live",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -2056,57 +2003,15 @@
         },
         {
           "index": 4,
-          "name": "MYCO BD - AQ",
+          "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO10/hls/index.m3u8",
+          "url": "http://193.47.62.41/hls/ooooA.m3u8",
           "headers": {
-            "Referer": "https://myco.io/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63702/load-playlist",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "LOW SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/UUUUDDD.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
             "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": null,
@@ -2141,8 +2046,8 @@
       "time": "20:15:00",
       "status": "live",
       "isLive": true,
-      "isHot": false,
-      "priority": -1,
+      "isHot": true,
+      "priority": 1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS - AQ",
@@ -2152,6 +2057,7 @@
         "MYCO BD - AQ",
         "PlayZTV Live",
         "BeIN Arabic HD",
+        "HD SERVER",
         "LOW SERVER"
       ],
       "hasStreams": true,
@@ -2310,11 +2216,198 @@
         },
         {
           "index": 8,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
           "url": "http://193.47.62.50/hls/UUUUDD.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_70f67accfabb",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Premier League",
+      "teamA": "Ipswich Town",
+      "teamB": "Chelsea",
+      "match": "Ipswich Town vs Chelsea",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/32/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/38/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTime": "2026-12-30T20:15:00.000Z",
+      "endTime": "2026-12-30T22:35:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-30T22:35:00.000Z",
+      "date": "30/12/2026",
+      "time": "20:15:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": true,
+      "priority": 1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "FUBO SPORTS - AQ",
+        "SKY SPORT - AQ",
+        "STAN SPORTS FHD",
+        "MYCO BD - AQ",
+        "HD SERVER",
+        "LOW SERVER"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_70f67accfabb/streams",
+      "startLocal": "2026-12-31 02:15",
+      "startLocalIso": "2026-12-31T02:15:00",
+      "startLocalDate": "2026-12-31",
+      "startLocalTime": "02:15:00",
+      "endLocal": "2026-12-31 04:35",
+      "streams": [
+        {
+          "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb",
+            "kid": "88276cdc89f2c4905d92e2d3d56daa16",
+            "key": "022ba2a0798a747a746999b0420382eb",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SKY SPORT - AQ",
+          "type": "direct",
+          "scheme": 1,
+          "resolverType": "direct",
+          "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "STAN SPORTS FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://dovomin.cyou/web718?x=.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "MYCO BD - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO10/hls/index.m3u8",
+          "headers": {
+            "Referer": "https://myco.io/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63702/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/UUUUDDD.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
             "Referer": "http://www.fawanews.sc/",

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T22:25:22.827Z",
+  "updatedAt": "2026-12-30T22:30:33.985Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 176,
+  "playlistEntries": 175,
   "counts": {
-    "total": 73,
+    "total": 72,
     "live": 9,
-    "upcoming": 64,
+    "upcoming": 63,
     "ended": 0,
     "unknown": 0
   },
-  "total": 73,
+  "total": 72,
   "events": [
     {
       "id": "evt_561176db941b",
@@ -269,65 +269,6 @@
             "key": "18dce92a2891fee68d21ede5173230f8",
             "type": "clearkey"
           },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_23e28dda86cd",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "Euroleague",
-      "teamA": "Virtus Bologna",
-      "teamB": "EA7 Emporio Armani Milano",
-      "match": "Virtus Bologna vs EA7 Emporio Armani Milano",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/5621/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3580/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-      "startTime": "2026-12-30T19:30:00.000Z",
-      "endTime": "2026-12-30T22:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-30T22:30:00.000Z",
-      "date": "30/12/2026",
-      "time": "19:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_23e28dda86cd/streams",
-      "startLocal": "2026-12-31 01:30",
-      "startLocalIso": "2026-12-31T01:30:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "01:30:00",
-      "endLocal": "2026-12-31 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/D888AA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -1362,8 +1303,8 @@
       "estimatedEndTime": "2026-12-31T22:30:00.000Z",
       "date": "30/12/2026",
       "time": "22:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

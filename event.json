@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:30:40.831Z",
+  "updatedAt": "2026-12-30T14:35:25.025Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 151,
@@ -172,12 +172,12 @@
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/makkz6jtvf/out/v1/30c92491963d4647a4c7771bd4356968/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8lcwohawn1/out/v1/23da64e6323c460dbb5596506c1bf521/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "87834ab43ce8792e9b4dddd20d8c2c04:0929c683fc7479098ef2fc67b227d078",
-            "kid": "87834ab43ce8792e9b4dddd20d8c2c04",
-            "key": "0929c683fc7479098ef2fc67b227d078",
+            "raw": "f923ecf6c156a55f6a1b743125087e31:9d756ce558618cf90fc804f91a40bfd0",
+            "kid": "f923ecf6c156a55f6a1b743125087e31",
+            "key": "9d756ce558618cf90fc804f91a40bfd0",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -196,12 +196,12 @@
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wdsuxcviqy/out/v1/29884726812e4165a4f0835e76ec679b/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y3vc0is0aw/out/v1/bc2ee3f39ac84392bcb5d54a7df2b483/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "063b570960ab411f2b1bad1d26920cab:019bb7dedd75df049b3326b19992f074",
-            "kid": "063b570960ab411f2b1bad1d26920cab",
-            "key": "019bb7dedd75df049b3326b19992f074",
+            "raw": "8813f526147148d9bc94ad8c2455c196:ba4f52b1e25577a0635f5ca13148dce6",
+            "kid": "8813f526147148d9bc94ad8c2455c196",
+            "key": "ba4f52b1e25577a0635f5ca13148dce6",
             "type": "clearkey"
           },
           "resolverUrl": null,

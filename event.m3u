@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T21:15:32.442Z
+#EXT-X-UPDATED: 2026-12-30T21:20:26.753Z
 
 #EXTINF:-1 tvg-id="evt_561176db941b" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -399,11 +399,39 @@ https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/UUUUDD.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
+#EXTINF:-1 tvg-id="evt_70f67accfabb" tvg-name="[LIVE] Ipswich Town vs Chelsea - PEACOCK TV FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Chelsea - PEACOCK TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c25e6558bbb03e456c707c132e48f68a:84bba512d64f837d4efb5dbe5d6f87c2
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u501scj9j0/out/v1/75696a24b71a48c892a2bc22b5118715/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_70f67accfabb" tvg-name="[LIVE] Ipswich Town vs Chelsea - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Chelsea - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_70f67accfabb" tvg-name="[LIVE] Ipswich Town vs Chelsea - SKY SPORTS (DE/EN)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Chelsea - SKY SPORTS (DE/EN)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_70f67accfabb" tvg-name="[LIVE] Ipswich Town vs Chelsea - DAZN SPORTS (ES)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Chelsea - DAZN SPORTS (ES)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a5ac571d4908dc45013330368d23acf2:c15c8a8725eea8b2f31860cfd6f152ce
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/quu8blm2wr/out/v1/d9248fbe404a447d93adedf05bce000b/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_70f67accfabb" tvg-name="[LIVE] Ipswich Town vs Chelsea - CAZE TV FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Chelsea - CAZE TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_70f67accfabb" tvg-name="[LIVE] Ipswich Town vs Chelsea - SKY SPORT - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Ipswich Town vs Chelsea - SKY SPORT - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -467,15 +495,39 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba1/index.m3u8?token=ff4d63eb83600d1a993cb9aa9677f68f7cfb1e25-d5-1798704014-1798650014|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_f0dc86eeebb0" tvg-name="[UPCOMING 2026-12-31 06:00] Detroit Pistons vs New Orleans Pelicans - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 06:00] Detroit Pistons vs New Orleans Pelicans - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_bca3498473b8" tvg-name="[UPCOMING 2026-12-31 06:00] Florida Panthers vs Buffalo Sabres - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 06:00] Florida Panthers vs Buffalo Sabres - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_d1b504bf6861" tvg-name="[UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_d1b504bf6861" tvg-name="[UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_d1b504bf6861" tvg-name="[UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba2/index.m3u8?token=bb4df86587e85813a001dff923faed8176889005-36-1798704015-1798650015|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d1b504bf6861" tvg-name="[UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660930-0-0-4c7d370056806b8ccf620a77f93b3c56|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e85609bbbb34" tvg-name="[UPCOMING 2026-12-31 06:30] Utah Utes vs Miami Hurricanes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-31 06:30] Utah Utes vs Miami Hurricanes - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -527,17 +579,35 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba3/index.m3u8?token=fb0799a1c7f50bf39362fa40a375569eb68978ad-1c-1798704016-1798650016|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_58143a797067" tvg-name="[UPCOMING 2026-12-31 07:00] Chicago Bulls vs Boston Celtics - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 07:00] Chicago Bulls vs Boston Celtics - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660918-0-0-fe93e040031b5bad0a6be13fb14f0279|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_3f9f1a17ae32" tvg-name="[UPCOMING 2026-12-31 08:00] Utah Jazz vs New York Knicks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 08:00] Utah Jazz vs New York Knicks - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba5/index.m3u8?token=f78acc91e1348a05dd66a4461fe072f012fc03dc-0c-1798704018-1798650018|Referer=https://streamxhd1.com/live1.php?stream=nba5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_3f9f1a17ae32" tvg-name="[UPCOMING 2026-12-31 08:00] Utah Jazz vs New York Knicks - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 08:00] Utah Jazz vs New York Knicks - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_e6c4b1fdba27" tvg-name="[UPCOMING 2026-12-31 08:00] Phoenix Suns vs Philadelphia 76ers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 08:00] Phoenix Suns vs Philadelphia 76ers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba4/index.m3u8?token=aa2d4719bad3897654a05714dc3d92e88bb64ff9-a6-1798704017-1798650017|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_e6c4b1fdba27" tvg-name="[UPCOMING 2026-12-31 08:00] Phoenix Suns vs Philadelphia 76ers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 08:00] Phoenix Suns vs Philadelphia 76ers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_95aa5e13602f" tvg-name="[UPCOMING 2026-12-31 08:30] Vancouver Canucks vs Seattle Kraken - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 08:30] Vancouver Canucks vs Seattle Kraken - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -548,6 +618,12 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/nba6/index.m3u8?token=36b6d631febad2bbf529becb2011da1eed3f501f-33-1798704019-1798650019|Referer=https://streamxhd1.com/live1.php?stream=nba6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5a5e9f3f3cb4" tvg-name="[UPCOMING 2026-12-31 09:00] Golden State Warriors vs Houston Rockets - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 09:00] Golden State Warriors vs Houston Rockets - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e6b8b281aa61" tvg-name="[UPCOMING 2026-12-31 09:00] Los Angeles Kings vs Toronto Maple Leafs - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 09:00] Los Angeles Kings vs Toronto Maple Leafs - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

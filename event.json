@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T18:00:38.000Z",
+  "updatedAt": "2026-12-30T18:05:37.071Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 139,
+  "playlistEntries": 140,
   "counts": {
     "total": 64,
     "live": 3,
@@ -43,7 +43,7 @@
         "A SPORTS",
         "HOTSTAR EN AQ (IND)",
         "HOTSTAR HIN AQ (IND)",
-        "JIO"
+        "DD SPORTS"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_8542137d9e3d/streams",
@@ -203,13 +203,20 @@
         },
         {
           "index": 8,
-          "name": "JIO",
+          "name": "DD SPORTS",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b",
-          "headers": {},
-          "drm": null,
+          "url": "https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_Sports_MOB/WDVLive/index.mpd",
+          "headers": {
+            "Cookie": "__hdnea__=st=1798599848~exp=1798621448~acl=/*~hmac=6131936c02daa0ca5e1fbb04d0396388cb92e9071173dedf44cc7d18dfb32f07"
+          },
+          "drm": {
+            "raw": "38ffc6b4d0a65a3cbc933d2f2242a23e:9a35f59afa5d3f268db53e529f163115,bd4ad3d5f8a253ac8923b0a152d7a7aa:ea6502e3b7c7da870fe8cfa0479eca74,e4531f8b623353d799e2f694803b8dbf:6aab02998da26cd8e7d54684510b3766,4aa21219b26b5a01ae97d511e658f3cf:114c6b595dcf04802b91f7dde076bb5a,866bbf32e5845409ba0a2b54fb6ffa78:222d88a2b94956cec3713febba3269b5",
+            "kid": "38ffc6b4d0a65a3cbc933d2f2242a23e",
+            "key": "9a35f59afa5d3f268db53e529f163115,bd4ad3d5f8a253ac8923b0a152d7a7aa:ea6502e3b7c7da870fe8cfa0479eca74,e4531f8b623353d799e2f694803b8dbf:6aab02998da26cd8e7d54684510b3766,4aa21219b26b5a01ae97d511e658f3cf:114c6b595dcf04802b91f7dde076bb5a,866bbf32e5845409ba0a2b54fb6ffa78:222d88a2b94956cec3713febba3269b5",
+            "type": "clearkey"
+          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -482,8 +489,12 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/D888.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmF5ZXJuJTIwTSVDMyVCQ25jaGVuJTIwdnMlMjBCZSVDNSU5RmlrdGElQzUlOUYlMjBKSw==",
           "resolverKey": null,
@@ -624,8 +635,12 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.41/hls/D888AA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VmlydHVzJTIwQm9sb2duYSUyMHZzJTIwRUE3JTIwRW1wb3JpbyUyMEFybWFuaSUyME1pbGFubw==",
           "resolverKey": null,

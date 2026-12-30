@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T21:25:20.249Z
+#EXT-X-UPDATED: 2026-12-30T21:30:36.699Z
 
 #EXTINF:-1 tvg-id="evt_561176db941b" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -701,11 +701,23 @@ http://193.47.62.55/hls/IBBB.m3u8|Referer=http://www.fawanews.sc/&Origin=http://
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_6433fb95c97a" tvg-name="[UPCOMING 2026-12-31 17:00] Felgueiras vs CF Estrela Amadora - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 17:00] Felgueiras vs CF Estrela Amadora - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_b4d9ea07022c" tvg-name="[UPCOMING 2026-12-31 19:10] Al-Ettifaq vs Al-Fayha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 19:10] Al-Ettifaq vs Al-Fayha - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_526083efd801" tvg-name="[UPCOMING 2026-12-31 19:10] Al-Ettifaq vs Al-Fayha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 19:10] Al-Ettifaq vs Al-Fayha - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_ec3b97db2aed" tvg-name="[UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -719,7 +731,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_de0748668709" tvg-name="[UPCOMING 2027-01-01 10:00] Auckland FC vs Adelaide United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 10:00] Auckland FC vs Adelaide United - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_a564b459dbb5" tvg-name="[UPCOMING 2027-01-01 14:00] Western Sydney Wanderers vs Macarthur FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 14:00] Western Sydney Wanderers vs Macarthur FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

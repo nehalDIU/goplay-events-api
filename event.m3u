@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T21:10:26.110Z
+#EXT-X-UPDATED: 2026-12-30T21:15:32.442Z
 
 #EXTINF:-1 tvg-id="evt_561176db941b" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -621,6 +621,10 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/IBBB.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_68e4d22bc1fa" tvg-name="[UPCOMING 2026-12-31 14:15] Adelaide Strikers vs Melbourne Stars - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2026-12-31 14:15] Adelaide Strikers vs Melbourne Stars - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_b4d9ea07022c" tvg-name="[UPCOMING 2026-12-31 19:10] Al-Ettifaq vs Al-Fayha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 19:10] Al-Ettifaq vs Al-Fayha - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -636,6 +640,14 @@ https://playztv.pages.dev/sss/index.m3u8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_f62d455c60fc" tvg-name="[UPCOMING 2027-01-01 07:15] Cincinnati Bengals vs Baltimore Ravens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-01 07:15] Cincinnati Bengals vs Baltimore Ravens - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_6612c5402150" tvg-name="[UPCOMING 2027-01-01 14:15] Brisbane Heat vs Hobart Hurricanes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 14:15] Brisbane Heat vs Hobart Hurricanes - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

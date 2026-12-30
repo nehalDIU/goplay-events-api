@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T19:10:26.048Z",
+  "updatedAt": "2026-12-30T19:15:26.208Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 139,
+  "playlistEntries": 138,
   "counts": {
     "total": 65,
     "live": 7,
@@ -2337,7 +2337,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "url": null,
           "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Qm9zdG9uJTIwQnJ1aW5zJTIwdnMlMjBFZG1vbnRvbiUyME9pbGVycw==",
@@ -2348,7 +2348,8 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true
+          "playable": false,
+          "error": "This operation was aborted"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:30:33.750Z",
+  "updatedAt": "2026-12-30T17:35:22.874Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 144,
@@ -573,10 +573,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=083eda05ab5b5d924f2f45877299d5bf40ae4680-0e-1798684218-1798630218",
+          "url": "http://193.47.62.41/hls/FOOOA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=dsportsplus",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QW5hZG9sdSUyMEVmZXMlMjB2cyUyMEJhciVDMyVBN2ElMjBCYXNrZXQ=",

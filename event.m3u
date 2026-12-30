@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T19:30:37.680Z
+#EXT-X-UPDATED: 2026-12-30T19:35:22.868Z
 
 #EXTINF:-1 tvg-id="evt_561176db941b" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -60,10 +60,23 @@ http://193.47.62.41/hls/D888AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.license_key=4e7e43bf9b8d08b84f9f4bd0e5fb1441:d0a649a7c6289044e747d0c93a22d774
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cqxvfyz0q9/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
 
+#EXTINF:-1 tvg-id="evt_3fef54163852" tvg-name="[LIVE] Newcastle United vs Nottingham Forest - SKY SPORT PL - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Nottingham Forest - SKY SPORT PL - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1/575f67f6b552422dba30742c7f965bcb/cenc.mpd
+
 #EXTINF:-1 tvg-id="evt_3fef54163852" tvg-name="[LIVE] Newcastle United vs Nottingham Forest - MYCO BD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Nottingham Forest - MYCO BD - AQ
 #EXTVLCOPT:http-referrer=https://myco.io/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://ml-pull-rtmp-pk1.myco.io/EPLBONGO8/hls/index.m3u8|Referer=https://myco.io/
+
+#EXTINF:-1 tvg-id="evt_3fef54163852" tvg-name="[LIVE] Newcastle United vs Nottingham Forest - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Newcastle United vs Nottingham Forest - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/UUUUD.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_1363664a5f3f" tvg-name="[LIVE] Fulham vs Arsenal - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Arsenal - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -76,15 +89,26 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi?|Referer=https://gooz.aapmains.net
 
+#EXTINF:-1 tvg-id="evt_1363664a5f3f" tvg-name="[LIVE] Fulham vs Arsenal - MYCO BD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Arsenal - MYCO BD - AQ
+#EXTVLCOPT:http-referrer=https://myco.io/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO6/hls/index.m3u8|Referer=https://myco.io/
+
 #EXTINF:-1 tvg-id="evt_1363664a5f3f" tvg-name="[LIVE] Fulham vs Arsenal - PEACOCK HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Arsenal - PEACOCK HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi?|Referer=https://gooz.aapmains.net
 
-#EXTINF:-1 tvg-id="evt_1363664a5f3f" tvg-name="[LIVE] Fulham vs Arsenal - MYCO BD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Arsenal - MYCO BD - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
+#EXTINF:-1 tvg-id="evt_1363664a5f3f" tvg-name="[LIVE] Fulham vs Arsenal - ARABIC HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Arsenal - ARABIC HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO6/hls/index.m3u8|Referer=https://myco.io/
+https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
+
+#EXTINF:-1 tvg-id="evt_1363664a5f3f" tvg-name="[LIVE] Fulham vs Arsenal - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Fulham vs Arsenal - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/GGGGAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_db7a9a3cda56" tvg-name="[LIVE] Crystal Palace vs Bournemouth - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Crystal Palace vs Bournemouth - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -118,6 +142,10 @@ https://chatgpt.hereisman.net/playlist/63697/load-playlist-multi?|Referer=https:
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8|Referer=https://myco.io/
 
+#EXTINF:-1 tvg-id="evt_415a390ff1d2" tvg-name="[LIVE] Manchester United vs Sunderland - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Sunderland - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://21iptv.s3.us-east-1.amazonaws.com/bein4/720p/manifest.m3u8
+
 #EXTINF:-1 tvg-id="evt_415a390ff1d2" tvg-name="[LIVE] Manchester United vs Sunderland - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Manchester United vs Sunderland - LOW SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -140,7 +168,7 @@ https://ml-pull-rtmp-pk1.myco.io/EPLBONGO4/hls/index.m3u8|Referer=https://myco.i
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=dsportsplus
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=d3c98c12821b6ed966c74ac37bd1383f19a4a52c-ec-1798684219-1798630219|Referer=https://streamxhd1.com/live1.php?stream=dsportsplus&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=68fd27943972bf2d4c08ca07c312f4f51e93d98b-08-1798704020-1798650020|Referer=https://streamxhd1.com/live1.php?stream=dsportsplus&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_347ad5860f31" tvg-name="[UPCOMING 2026-12-31 01:45] Aberdeen vs Motherwell - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Aberdeen vs Motherwell - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -171,14 +199,16 @@ http://193.47.62.41/hls/MDDDAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 http://193.47.62.41/hls/MDDDA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5af12fc76f0d" tvg-name="[UPCOMING 2026-12-31 01:45] Rangers vs Dundee FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Rangers vs Dundee FC - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401878292
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://edge2.candyshop.st/live3/tv401878292/index.m3u8?st=EsOjxCrR2sPzEKpRkhornw&e=1798669809|Referer=https://xstream.st/livetv.php?stream=tv401878292&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_0b4208b54418" tvg-name="[UPCOMING 2026-12-31 01:45] Dundee United vs Celtic - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Dundee United vs Celtic - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401878295
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=44f57f9a6c3d950f80fa4af3c5c9f8f0c8478d14-5f-1798684215-1798630215|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://candyshop.st/live3/tv401878295/index.m3u8?st=9KWz4Z5Z3S-XNv9YLqHztA&e=1798669807|Referer=https://xstream.st/livetv.php?stream=tv401878295&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5556f7118bdb" tvg-name="[UPCOMING 2026-12-31 02:00] Kentucky Wildcats vs Penn State Nittany Lions - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-31 02:00] Kentucky Wildcats vs Penn State Nittany Lions - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -265,7 +295,7 @@ http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http:/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba1/index.m3u8?token=6b6cc6d54e27296eac47fb2749220754866f3d71-fd-1798684214-1798630214|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba1/index.m3u8?token=ff4d63eb83600d1a993cb9aa9677f68f7cfb1e25-d5-1798704014-1798650014|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_bca3498473b8" tvg-name="[UPCOMING 2026-12-31 06:00] Florida Panthers vs Buffalo Sabres - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 06:00] Florida Panthers vs Buffalo Sabres - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -275,13 +305,13 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba2/index.m3u8?token=e5f92d9d7b9c1d6f6df812ae4c993a6fa879db50-79-1798684214-1798630214|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba2/index.m3u8?token=bb4df86587e85813a001dff923faed8176889005-36-1798704015-1798650015|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e85609bbbb34" tvg-name="[UPCOMING 2026-12-31 06:30] Utah Utes vs Miami Hurricanes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-31 06:30] Utah Utes vs Miami Hurricanes - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn4
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/espn4/index.m3u8?token=d8c7a41680a8cbe4afa52b99d4128388014d387c-cc-1798684231-1798630231|Referer=https://streamxhd1.com/live1.php?stream=espn4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/espn4/index.m3u8?token=12fa9cf46b9182f34f22651e80aaf0be34caef99-03-1798704033-1798650033|Referer=https://streamxhd1.com/live1.php?stream=espn4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ed94a3e9c9c8" tvg-name="[UPCOMING 2026-12-31 06:30] Boston Bruins vs Edmonton Oilers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 06:30] Boston Bruins vs Edmonton Oilers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -319,19 +349,19 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba3/index.m3u8?token=44f57f9a6c3d950f80fa4af3c5c9f8f0c8478d14-5f-1798684215-1798630215|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba3/index.m3u8?token=fb0799a1c7f50bf39362fa40a375569eb68978ad-1c-1798704016-1798650016|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3f9f1a17ae32" tvg-name="[UPCOMING 2026-12-31 08:00] Utah Jazz vs New York Knicks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 08:00] Utah Jazz vs New York Knicks - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba5/index.m3u8?token=380c33e5e714093e392d1b0d9273815c500a8dd5-c3-1798684217-1798630217|Referer=https://streamxhd1.com/live1.php?stream=nba5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba5/index.m3u8?token=f78acc91e1348a05dd66a4461fe072f012fc03dc-0c-1798704018-1798650018|Referer=https://streamxhd1.com/live1.php?stream=nba5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e6c4b1fdba27" tvg-name="[UPCOMING 2026-12-31 08:00] Phoenix Suns vs Philadelphia 76ers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 08:00] Phoenix Suns vs Philadelphia 76ers - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba4/index.m3u8?token=fb3f32eef9dd5ef22239944450875043b5a06f9c-a4-1798684216-1798630216|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba4/index.m3u8?token=aa2d4719bad3897654a05714dc3d92e88bb64ff9-a6-1798704017-1798650017|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_95aa5e13602f" tvg-name="[UPCOMING 2026-12-31 08:30] Vancouver Canucks vs Seattle Kraken - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 08:30] Vancouver Canucks vs Seattle Kraken - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -341,7 +371,7 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/nba6/index.m3u8?token=4c008ded64e6f0679e892bd86c48bc839222b264-a5-1798684218-1798630218|Referer=https://streamxhd1.com/live1.php?stream=nba6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://khala.futvivosk.com/global/nba6/index.m3u8?token=36b6d631febad2bbf529becb2011da1eed3f501f-33-1798704019-1798650019|Referer=https://streamxhd1.com/live1.php?stream=nba6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_e6b8b281aa61" tvg-name="[UPCOMING 2026-12-31 09:00] Los Angeles Kings vs Toronto Maple Leafs - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 09:00] Los Angeles Kings vs Toronto Maple Leafs - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

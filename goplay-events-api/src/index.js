@@ -10,7 +10,7 @@
 
 // Live PlayZ upstream discovered from the app's Firebase Remote Config
 // (the previous create-image-ai.fun host is blocked by Cloudflare with HTTP 403).
-const UPSTREAM_BASE = "https://adsaddaa.shop/";
+const UPSTREAM_BASE = "https://india-bs.shop/";
 const UPSTREAM_UA = "okhttp/4.12.0";
 
 // Reversed from libnative-lib.so (Px.app) for this APK signing certificate.

@@ -1,16 +1,16 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T11:55:21.902Z
+#EXT-X-UPDATED: 2026-12-30T12:00:38.735Z
 
-#EXTINF:-1 tvg-id="evt_20f5ff23643a" tvg-name="[UPCOMING 2026-12-30 18:00] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-30 18:00] D3 Trophy T20 - T SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_20f5ff23643a" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="evt_20f5ff23643a" tvg-name="[UPCOMING 2026-12-30 18:00] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-30 18:00] D3 Trophy T20 - T SPORTS FHD
+#EXTINF:-1 tvg-id="evt_20f5ff23643a" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://103.209.196.22:84/feed1001/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_20f5ff23643a" tvg-name="[UPCOMING 2026-12-30 18:00] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2026-12-30 18:00] D3 Trophy T20 - T SPORTS HD
+#EXTINF:-1 tvg-id="evt_20f5ff23643a" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 

@@ -30,16 +30,24 @@ jobs:
           node-version: "20"
 
       - name: Scrape events and build event.json + event.m3u
+        id: sync
         run: node scripts/sync-events.mjs
 
-      - name: Commit event.json and event.m3u if changed
+      - name: Commit event.json and event.m3u (every successful run)
         run: |
-          if [ -z "$(git status --porcelain -- event.json event.m3u)" ]; then
-            echo "event.json and event.m3u unchanged; nothing to commit"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add event.json event.m3u
+          if git diff --cached --quiet -- event.json event.m3u; then
+            echo "event.json and event.m3u unchanged; nothing to commit"
+            exit 0
+          fi
           git commit -m "chore: update event.json and event.m3u [skip ci]"
           git push
+
+      - name: Publish snapshot to Cloudflare KV when content changed
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          EVENTS_KV_NAMESPACE_ID: ${{ secrets.EVENTS_KV_NAMESPACE_ID }}
+        run: node scripts/push-events-kv.mjs

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T16:10:26.155Z",
+  "updatedAt": "2026-12-30T16:15:26.126Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 146,
+  "playlistEntries": 151,
   "counts": {
     "total": 68,
     "live": 6,
@@ -472,7 +472,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "HD SERVER",
-        "HD STREAM [BK["
+        "HD STREAM [BK[",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_5a289f25fcce/streams",
@@ -525,6 +526,30 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.41/hls/JJ777AA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },
@@ -796,8 +821,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS AQ",
+        "ESPN SPORTS EN/ES AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_c948dcb584da/streams",
       "startLocal": "2026-12-30 22:30",
@@ -808,17 +836,45 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://sportsbite.org/selfhost/cdn/s-4594c5795994f0123d6f.m3u8?cdn=1",
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
           "headers": {
-            "Referer": "https://sportsbite.org",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QXVidXJuJTIwVGlnZXJzJTIwdnMlMjBMb3Vpc3ZpbGxlJTIwQ2FyZGluYWxz",
+          "drm": {
+            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+            "kid": "d3250252765347a0c2603c6cb4869f8c",
+            "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "ESPN SPORTS EN/ES AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11",
+            "kid": "64298075107c9dba8cef67bff7e76e2e",
+            "key": "087d3e03b2e5647230078b6dcf078a11",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1014,8 +1070,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS AQ",
+        "TSN SPORTS 5 AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_37a4554c443b/streams",
       "startLocal": "2026-12-31 01:00",
@@ -1026,14 +1085,47 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Tm9yd2F5JTIwVTIwJTIwdnMlMjBMYXR2aWElMjBVMjA=",
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "kid": "14eeabf30c14b7fbf3008c03099ce011",
+            "key": "17d2ac8dbc5429bd70af3433aa12158d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "TSN SPORTS 5 AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+            "kid": "385ceb9714b75e0cef61254f80b31002",
+            "key": "18dce92a2891fee68d21ede5173230f8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1777,8 +1869,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS AQ",
+        "ESPN DEPORTES AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_5556f7118bdb/streams",
       "startLocal": "2026-12-31 02:00",
@@ -1789,14 +1884,45 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+            "kid": "d3250252765347a0c2603c6cb4869f8c",
+            "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "ESPN DEPORTES AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=S2VudHVja3klMjBXaWxkY2F0cyUyMHZzJTIwUGVubiUyMFN0YXRlJTIwTml0dGFueSUyMExpb25z",
+          "drm": {
+            "raw": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+            "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -2046,8 +2172,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS AQ",
+        "TSN SPORTS 5 AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_71ae6cc3fed7/streams",
       "startLocal": "2026-12-31 04:30",
@@ -2058,14 +2187,47 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=R2VybWFueSUyMFUyMCUyMHZzJTIwU2xvdmFraWElMjBVMjA=",
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "kid": "14eeabf30c14b7fbf3008c03099ce011",
+            "key": "17d2ac8dbc5429bd70af3433aa12158d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "TSN SPORTS 5 AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+            "kid": "385ceb9714b75e0cef61254f80b31002",
+            "key": "18dce92a2891fee68d21ede5173230f8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

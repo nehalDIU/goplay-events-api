@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T18:35:23.668Z
+#EXT-X-UPDATED: 2026-12-30T18:40:27.736Z
 
 #EXTINF:-1 tvg-id="evt_8542137d9e3d" tvg-name="[LIVE] South Africa Women vs India Women - WILLOW AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark" group-title="Live Events - Cricket", [LIVE] South Africa Women vs India Women - WILLOW AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -131,20 +131,32 @@ https://khala.futvivosk.com:443/disney5/mono.m3u8?token=5e124d93d6ba167a408160d3
 https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=d3c98c12821b6ed966c74ac37bd1383f19a4a52c-ec-1798684219-1798630219|Referer=https://streamxhd1.com/live1.php?stream=dsportsplus&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_347ad5860f31" tvg-name="[UPCOMING 2026-12-31 01:45] Aberdeen vs Motherwell - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Aberdeen vs Motherwell - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/MDDD.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_b952ceb8e187" tvg-name="[UPCOMING 2026-12-31 01:45] Kilmarnock vs Falkirk FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Kilmarnock vs Falkirk FC - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/MDDDAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_a183c46c4251" tvg-name="[UPCOMING 2026-12-31 01:45] St. Johnstone vs Heart of Midlothian - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] St. Johnstone vs Heart of Midlothian - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/MDDDAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_d8f36edb2f82" tvg-name="[UPCOMING 2026-12-31 01:45] Hibernian vs St. Mirren - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Hibernian vs St. Mirren - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+http://193.47.62.41/hls/MDDDA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_5af12fc76f0d" tvg-name="[UPCOMING 2026-12-31 01:45] Rangers vs Dundee FC - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 01:45] Rangers vs Dundee FC - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

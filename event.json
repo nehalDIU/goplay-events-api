@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T20:10:32.394Z",
+  "updatedAt": "2026-12-30T20:15:40.778Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 167,
+  "playlistEntries": 170,
   "counts": {
     "total": 61,
-    "live": 17,
-    "upcoming": 44,
+    "live": 20,
+    "upcoming": 41,
     "ended": 0,
     "unknown": 0
   },
@@ -1918,8 +1918,8 @@
       "estimatedEndTime": "2026-12-30T22:35:00.000Z",
       "date": "30/12/2026",
       "time": "20:15:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": null,
@@ -1971,8 +1971,8 @@
       "estimatedEndTime": "2026-12-30T22:35:00.000Z",
       "date": "30/12/2026",
       "time": "20:15:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -1980,6 +1980,7 @@
         "FUBO SPORTS - AQ",
         "SKY SPORT - AQ",
         "STAN SPORTS FHD",
+        "MYCO BD - AQ",
         "HD SERVER",
         "LOW SERVER"
       ],
@@ -2055,6 +2056,27 @@
         },
         {
           "index": 4,
+          "name": "MYCO BD - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO10/hls/index.m3u8",
+          "headers": {
+            "Referer": "https://myco.io/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -2075,7 +2097,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,
@@ -2117,8 +2139,8 @@
       "estimatedEndTime": "2026-12-30T22:35:00.000Z",
       "date": "30/12/2026",
       "time": "20:15:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -2127,7 +2149,9 @@
         "FUBO SPORTS FHD",
         "SKY SPORTS PL - AQ",
         "STAN SPORTS FHD",
+        "MYCO BD - AQ",
         "PlayZTV Live",
+        "BeIN Arabic HD",
         "LOW SERVER"
       ],
       "hasStreams": true,
@@ -2226,6 +2250,27 @@
         },
         {
           "index": 5,
+          "name": "MYCO BD - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8",
+          "headers": {
+            "Referer": "https://myco.io/"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -2245,7 +2290,26 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 6,
+          "index": 7,
+          "name": "BeIN Arabic HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://21iptv.s3.us-east-1.amazonaws.com/bein2/720p/manifest.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,

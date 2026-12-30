@@ -27,6 +27,14 @@ const TTL_CHANNELS = 300_000;
 const TTL_STATIC = 300_000;
 const STALE_FALLBACK_MS = 30 * 60_000;
 
+// Events snapshot published by GitHub Actions to Cloudflare KV.
+// Event endpoints read KV on every request (no memory/edge cache) and respond
+// with Cache-Control: no-store; live upstream is only a fallback when KV is
+// missing/empty/unreachable.
+const KV_SNAPSHOT_KEY = "events:snapshot";
+const KV_META_KEY = "events:meta";
+const SNAPSHOT_STALE_MS = 15 * 60_000;
+
 // PlayZ's own app never marks an event as ended unless upstream supplies
 // end_date/end_time. To mirror that while still expiring zombie entries,
 // open-ended events stay live for up to 24 hours after their start.
@@ -1013,6 +1021,237 @@ async function loadStreamsFile(path, ctx) {
 }
 
 /* -------------------------------------------------------------------------- */
+/*  GitHub Actions snapshot (Cloudflare KV)                                   */
+/* -------------------------------------------------------------------------- */
+
+function parseIsoMs(value) {
+  if (value === null || value === undefined || value === "") return null;
+  const ms = Date.parse(String(value));
+  return Number.isFinite(ms) ? ms : null;
+}
+
+function isPlainObject(value) {
+  return Boolean(value) && typeof value === "object" && !Array.isArray(value);
+}
+
+async function readKvSnapshot(env) {
+  const kv = env && env.EVENTS_KV;
+  if (!kv || typeof kv.get !== "function") {
+    return { ok: false, exists: false, reason: "EVENTS_KV binding is not configured" };
+  }
+  let rawSnapshot;
+  let rawMeta;
+  try {
+    [rawSnapshot, rawMeta] = await Promise.all([kv.get(KV_SNAPSHOT_KEY), kv.get(KV_META_KEY)]);
+  } catch (err) {
+    return {
+      ok: false,
+      exists: false,
+      reason: `KV read failed: ${String((err && err.message) || err)}`,
+    };
+  }
+  if (rawSnapshot === null || rawSnapshot === undefined || rawSnapshot === "") {
+    return { ok: false, exists: false, reason: "KV snapshot missing" };
+  }
+  let snapshot;
+  try {
+    snapshot = typeof rawSnapshot === "string" ? JSON.parse(rawSnapshot) : rawSnapshot;
+  } catch (err) {
+    return {
+      ok: false,
+      exists: true,
+      reason: `KV snapshot is not valid JSON: ${String((err && err.message) || err)}`,
+    };
+  }
+  if (!isPlainObject(snapshot) || !Array.isArray(snapshot.events)) {
+    return { ok: false, exists: true, reason: "KV snapshot has an invalid shape" };
+  }
+  let meta = null;
+  if (rawMeta !== null && rawMeta !== undefined && rawMeta !== "") {
+    try {
+      const parsed = typeof rawMeta === "string" ? JSON.parse(rawMeta) : rawMeta;
+      if (isPlainObject(parsed)) meta = parsed;
+    } catch (_) {
+      meta = null;
+    }
+  }
+  return { ok: true, exists: true, snapshot, meta };
+}
+
+function snapshotStreamsOf(ev) {
+  return Array.isArray(ev && ev.streams)
+    ? ev.streams.filter((s) => s && typeof s === "object")
+    : [];
+}
+
+function snapshotEventToBase(ev) {
+  if (!isPlainObject(ev)) return null;
+  const id = ev.id === null || ev.id === undefined ? "" : String(ev.id);
+  if (!id) return null;
+  const startMs = parseIsoMs(ev.startTime);
+  const endMs = parseIsoMs(ev.endTime);
+  const estimatedEndMs =
+    parseIsoMs(ev.estimatedEndTime) ??
+    (startMs !== null ? endMs ?? startMs + OPEN_ENDED_DURATION_MS : endMs);
+  const openEnded =
+    ev.openEnded !== undefined ? Boolean(ev.openEnded) : startMs !== null && endMs === null;
+  const teamA = String(ev.teamA ?? "").trim();
+  const teamB = String(ev.teamB ?? "").trim();
+  const streams = snapshotStreamsOf(ev);
+  const streamNames = Array.isArray(ev.streamNames)
+    ? ev.streamNames.map((x) => String(x).trim()).filter(Boolean)
+    : [];
+  const fallbackMatch = teamA === teamB ? teamA : `${teamA} vs ${teamB}`;
+  return {
+    id,
+    visible: true,
+    category: String(ev.category ?? "Other").trim() || "Other",
+    categoryLogo: ev.categoryLogo ?? null,
+    eventName: String(ev.eventName ?? "").trim(),
+    teamA,
+    teamB,
+    match: String(ev.match ?? "").trim() || fallbackMatch,
+    teamAFlag: ev.teamAFlag ?? null,
+    teamBFlag: ev.teamBFlag ?? null,
+    eventLogo: ev.eventLogo ?? null,
+    startMs,
+    endMs,
+    openEnded,
+    estimatedEndMs,
+    startTime: ev.startTime ?? isoOrNull(startMs),
+    endTime: ev.endTime !== undefined ? ev.endTime : isoOrNull(endMs),
+    estimatedEndTime: ev.estimatedEndTime ?? isoOrNull(estimatedEndMs),
+    endTimeSource:
+      ev.endTimeSource || (endMs !== null ? "upstream" : openEnded ? "open-ended-estimate" : null),
+    date: ev.date ?? null,
+    time: ev.time ?? null,
+    isHot: Boolean(ev.isHot),
+    priority: Number.isFinite(ev.priority) ? ev.priority : -1,
+    strokeColor: ev.strokeColor ?? null,
+    streamNames,
+    hasStreams: ev.hasStreams !== undefined ? Boolean(ev.hasStreams) : streams.length > 0,
+    streamsPath: ev.streamsPath || null,
+    snapshotStreams: streams,
+  };
+}
+
+function snapshotMetaFor(source, now) {
+  if (!source || source.mode !== "kv") return null;
+  const info = source.snapshot || {};
+  const updatedAt = info.updatedAt || null;
+  const updatedAtMs = parseIsoMs(updatedAt);
+  const ageMs = updatedAtMs !== null ? Math.max(0, now - updatedAtMs) : null;
+  const snapshot = {
+    updatedAt,
+    sha: info.sha || null,
+    ageMs,
+  };
+  if (ageMs !== null && ageMs > SNAPSHOT_STALE_MS) {
+    snapshot.stale = true;
+    snapshot.warning = `KV snapshot is older than ${Math.round(
+      SNAPSHOT_STALE_MS / 60_000
+    )} minutes (last published ${updatedAt})`;
+  }
+  return snapshot;
+}
+
+function eventsSourceMeta(source, now) {
+  if (source.mode === "kv") {
+    const snapshot = snapshotMetaFor(source, now);
+    const meta = {
+      cache: { layer: "kv", dataAgeMs: snapshot ? snapshot.ageMs : null },
+      snapshot,
+    };
+    if (snapshot && snapshot.warning) meta.warning = snapshot.warning;
+    return meta;
+  }
+  const meta = {
+    cache: {
+      layer: source.cacheLayer,
+      dataAgeMs: source.storedAt ? Math.max(0, now - source.storedAt) : 0,
+    },
+    fallback: {
+      active: true,
+      source: "upstream",
+      reason: source.fallbackReason || "KV snapshot unavailable",
+    },
+  };
+  if (source.warning) meta.warning = source.warning;
+  return meta;
+}
+
+async function loadEventsSource(env, ctx) {
+  const read = await readKvSnapshot(env);
+  if (read.ok) {
+    const bases = [];
+    const seen = new Set();
+    for (const ev of read.snapshot.events) {
+      const base = snapshotEventToBase(ev);
+      if (!base || seen.has(base.id)) continue;
+      seen.add(base.id);
+      bases.push(base);
+    }
+    if (bases.length) {
+      const meta = read.meta || {};
+      return {
+        value: bases,
+        mode: "kv",
+        cacheLayer: "kv",
+        storedAt: null,
+        snapshot: {
+          updatedAt: String(meta.updatedAt || read.snapshot.updatedAt || "") || null,
+          sha: meta.sha ? String(meta.sha) : null,
+        },
+        warning: null,
+      };
+    }
+    read.reason = "KV snapshot contains no valid events";
+  }
+  const res = await loadEventsBase(ctx);
+  return {
+    value: res.value,
+    mode: "upstream",
+    cacheLayer: res.cache,
+    storedAt: res.storedAt,
+    warning: res.warning || null,
+    fallbackReason: read.reason || "KV snapshot unavailable",
+  };
+}
+
+async function inspectKvSnapshot(env, now) {
+  const info = {
+    configured: Boolean(env && env.EVENTS_KV),
+    exists: false,
+    valid: false,
+    events: 0,
+    updatedAt: null,
+    sha: null,
+    ageMs: null,
+  };
+  const read = await readKvSnapshot(env);
+  if (!read.ok) {
+    info.exists = Boolean(read.exists);
+    info.error = read.reason || "KV snapshot unavailable";
+    return info;
+  }
+  const meta = read.meta || {};
+  const updatedAt = String(meta.updatedAt || read.snapshot.updatedAt || "") || null;
+  const updatedAtMs = parseIsoMs(updatedAt);
+  const ageMs = updatedAtMs !== null ? Math.max(0, now - updatedAtMs) : null;
+  info.exists = true;
+  info.events = Array.isArray(read.snapshot.events) ? read.snapshot.events.length : 0;
+  info.valid = info.events > 0;
+  info.updatedAt = updatedAt;
+  info.sha = meta.sha ? String(meta.sha) : null;
+  info.ageMs = ageMs;
+  if (ageMs !== null && ageMs > SNAPSHOT_STALE_MS) {
+    info.stale = true;
+    info.warning = `KV snapshot is older than ${Math.round(SNAPSHOT_STALE_MS / 60_000)} minutes`;
+  }
+  return info;
+}
+
+/* -------------------------------------------------------------------------- */
 /*  Presenters                                                                */
 /* -------------------------------------------------------------------------- */
 
@@ -1153,8 +1392,8 @@ async function handleEvents(request, env, ctx, url, forcedStatus = null) {
   const limit = asIntParam(p.get("limit"), "limit", { min: 1, max: 500, defaultValue: 100 });
   const offset = asIntParam(p.get("offset"), "offset", { min: 0, max: 100_000, defaultValue: 0 });
 
-  const eventsRes = await loadEventsBase(ctx);
-  const allVisible = (eventsRes.value || []).filter((e) => e.visible);
+  const source = await loadEventsSource(env, ctx);
+  const allVisible = (source.value || []).filter((e) => e.visible);
   const now = Date.now();
 
   // Global counts (all visible events)
@@ -1192,27 +1431,6 @@ async function handleEvents(request, env, ctx, url, forcedStatus = null) {
   const totalFiltered = filtered.length;
   const page = filtered.slice(offset, offset + limit);
 
-  // Content-deterministic fingerprint across isolates/PoPs (exclude storedAt).
-  let fp = `${tz || ""}|${statusParam}|${totalFiltered}|${offset}|${limit}|${categoryParams.join(",")}|${q}|${dateFilter || ""}|${hotOnly}`;
-  for (const ev of page) {
-    fp += `|${ev.id}:${ev.status}:${ev.hasStreams ? 1 : 0}:${ev.streamNames.length}:${ev.isHot ? 1 : 0}:${ev.priority}`;
-  }
-  const etag = `W/"${fnv1aHex(fp)}-${page.length}"`;
-  const cacheControl = "public, max-age=30, stale-while-revalidate=30";
-  const ifNoneMatch = request.headers.get("If-None-Match");
-  if (ifNoneMatch && ifNoneMatch.trim() === etag) {
-    return new Response(null, {
-      status: 304,
-      headers: {
-        ETag: etag,
-        "Cache-Control": cacheControl,
-        "Access-Control-Allow-Origin": "*",
-        "Access-Control-Allow-Methods": "GET, OPTIONS",
-        "Access-Control-Allow-Headers": "Content-Type, Accept, Cache-Control, X-API-Key, If-None-Match",
-      },
-    });
-  }
-
   return ok(page, {
     apiVersion: API_VERSION,
     timezone: tz || "UTC",
@@ -1229,9 +1447,8 @@ async function handleEvents(request, env, ctx, url, forcedStatus = null) {
       hot: hotOnly || null,
     },
     pagination: { total: totalFiltered, returned: page.length, limit, offset },
-    cache: { layer: eventsRes.cache, dataAgeMs: Math.max(0, now - eventsRes.storedAt) },
-    ...(eventsRes.warning ? { warning: eventsRes.warning } : {}),
-  }, 200, { "Cache-Control": cacheControl, ETag: etag });
+    ...eventsSourceMeta(source, now),
+  }, 200, { "Cache-Control": "no-store" });
 }
 
 async function handleEventDetail(request, env, ctx, url, id) {
@@ -1239,8 +1456,8 @@ async function handleEventDetail(request, env, ctx, url, id) {
   const tzParam = url.searchParams.get("tz");
   const tz = tzParam ? String(tzParam).trim() : null;
   if (tz && !isValidTimeZone(tz)) throw new ApiError(400, "INVALID_PARAM", `Invalid IANA timezone: ${tz}`);
-  const eventsRes = await loadEventsBase(ctx);
-  const base = findVisibleEventById(eventsRes.value, id);
+  const source = await loadEventsSource(env, ctx);
+  const base = findVisibleEventById(source.value, id);
   if (!base) throw new ApiError(404, "EVENT_NOT_FOUND", `Event '${id}' not found`);
   const now = Date.now();
   return ok(publicEvent(base, now, url.origin, tz), {
@@ -1248,8 +1465,8 @@ async function handleEventDetail(request, env, ctx, url, id) {
     timezone: tz || "UTC",
     sourceTimezone: "UTC",
     now: new Date(now).toISOString(),
-    cache: { layer: eventsRes.cache, dataAgeMs: Math.max(0, now - eventsRes.storedAt) },
-  });
+    ...eventsSourceMeta(source, now),
+  }, 200, { "Cache-Control": "no-store" });
 }
 
 async function respondStreams(request, env, ctx, url, streamsPath, extraMeta = {}) {
@@ -1284,12 +1501,71 @@ async function respondStreams(request, env, ctx, url, streamsPath, extraMeta = {
   }, 200, { "Cache-Control": "no-store" });
 }
 
+function snapshotStreamToInternal(s, fallbackIndex) {
+  const type = s && s.type ? String(s.type) : "unavailable";
+  const resolverUrl = s && s.resolverUrl ? String(s.resolverUrl) : null;
+  const resolverKey = s && s.resolverKey ? String(s.resolverKey) : null;
+  const resolverMethod = s && s.resolverMethod ? String(s.resolverMethod) : null;
+  let tokenApi = null;
+  if (resolverUrl && (type === "sp" || type === "embed" || type === "resolver")) {
+    tokenApi = { api: resolverUrl, type };
+    if (resolverKey) tokenApi.link_key = resolverKey;
+    if (resolverMethod) tokenApi.request_type = resolverMethod;
+  }
+  const out = {
+    index: Number.isFinite(s && s.index) ? s.index : fallbackIndex,
+    name: String((s && s.name) ?? "Stream").trim() || "Stream",
+    type,
+    scheme: s && s.scheme !== undefined ? s.scheme : null,
+    url: s && s.url ? String(s.url) : null,
+    headers: isPlainObject(s && s.headers) ? s.headers : {},
+    drm: (s && s.drm) ?? null,
+    tokenApi,
+    resolverUrl,
+    resolverKey,
+    resolverMethod,
+    flags: (s && s.flags) ?? null,
+  };
+  if (s && s.audio !== undefined) out.audio = s.audio;
+  if (s && s.tag !== undefined) out.tag = s.tag;
+  return out;
+}
+
+async function respondSnapshotStreams(request, env, ctx, url, base, source, extraMeta = {}) {
+  const resolve = parseBoolParam(url.searchParams.get("resolve"), false);
+  const now = Date.now();
+  const snapshotStreams = Array.isArray(base.snapshotStreams) ? base.snapshotStreams : [];
+  const items = snapshotStreams.map((s, i) => snapshotStreamToInternal(s, i + 1));
+  const data = items.map((s, i) => publicStream(s, i + 1));
+  if (resolve) {
+    const resolved = await Promise.all(items.map((s) => resolveStream(s)));
+    resolved.forEach((r, i) => {
+      data[i].resolved = r;
+      if (r && r.ok) {
+        // Fresh live resolution wins over the URL captured at sync time.
+        data[i].url = r.url;
+        data[i].headers = r.headers || {};
+        data[i].isResolved = true;
+      }
+      // On live-resolution failure the snapshot's resolved URL (data[i].url) stays.
+    });
+  }
+  return ok(data, {
+    apiVersion: API_VERSION,
+    now: new Date(now).toISOString(),
+    returned: data.length,
+    resolved: resolve,
+    ...eventsSourceMeta(source, now),
+    ...extraMeta,
+  }, 200, { "Cache-Control": "no-store" });
+}
+
 async function handleEventStreams(request, env, ctx, url, id) {
   getAuthChecked(request, env, url);
-  const eventsRes = await loadEventsBase(ctx);
-  const base = findVisibleEventById(eventsRes.value, id);
+  const source = await loadEventsSource(env, ctx);
+  const base = findVisibleEventById(source.value, id);
   if (!base) throw new ApiError(404, "EVENT_NOT_FOUND", `Event '${id}' not found`);
-  return await respondStreams(request, env, ctx, url, base.streamsPath, {
+  const eventMeta = {
     event: {
       id: base.id,
       category: base.category,
@@ -1299,6 +1575,18 @@ async function handleEventStreams(request, env, ctx, url, id) {
       endTime: base.estimatedEndTime,
       status: computeEventStatus(base, Date.now()),
     },
+  };
+  if (source.mode === "kv") {
+    return await respondSnapshotStreams(request, env, ctx, url, base, source, eventMeta);
+  }
+  return await respondStreams(request, env, ctx, url, base.streamsPath, {
+    ...eventMeta,
+    fallback: {
+      active: true,
+      source: "upstream",
+      reason: source.fallbackReason || "KV snapshot unavailable",
+    },
+    ...(source.warning ? { warning: source.warning } : {}),
   });
 }
 
@@ -1513,13 +1801,23 @@ async function handleHealth(request, env, ctx, url) {
     upstreamBase: UPSTREAM_BASE,
   };
   if (deep) {
+    const now = Date.now();
+    const snapshot = await inspectKvSnapshot(env, now);
+    health.snapshot = snapshot;
+    health.eventsSource = snapshot.valid ? "kv-snapshot" : "upstream-live";
     try {
       const res = await loadEventsBase(ctx);
       const visible = (res.value || []).filter((e) => e.visible);
       health.upstream = { reachable: true, visibleEvents: visible.length, cache: res.cache };
     } catch (err) {
       return jsonResponse(
-        { ...health, success: false, status: "degraded", error: { code: "UPSTREAM_UNREACHABLE", message: String((err && err.message) || err) } },
+        {
+          ...health,
+          success: false,
+          status: "degraded",
+          upstream: { reachable: false },
+          error: { code: "UPSTREAM_UNREACHABLE", message: String((err && err.message) || err) },
+        },
         503
       );
     }
@@ -1532,7 +1830,7 @@ function apiIndex(origin) {
     name: "GoGoPlay Events API",
     version: API_VERSION,
     description:
-      "Real-time sports events API backed by the PlayZ TV upstream (decrypted + normalized). All upstream date/time values are interpreted as UTC.",
+      "Sports events API for GoGoPlay. Events endpoints are served from the GitHub Actions-maintained Cloudflare KV snapshot (active events only) with live PlayZ TV upstream fallback; sports/TV/highlights stay live upstream. All upstream date/time values are interpreted as UTC.",
     baseUrl: `${origin}/api/${API_VERSION}`,
     endpoints: [
       { method: "GET", path: `/api/${API_VERSION}/events`, description: "List visible events. Query: status=all|live|upcoming|ended|active (comma list allowed), category, date, from, to, q, hot, tz, limit, offset. Default status=all." },
@@ -1554,6 +1852,8 @@ function apiIndex(origin) {
     notes: [
       "All times in upstream data are UTC (since date/time are naive strings). Use ?tz=Asia/Dhaka on events endpoints for Dhaka local fields, or convert ISO-8601 startTime in your Android app.",
       "Event status is computed at request time as upcoming/live/ended using end_date/end_time when present, otherwise a category-based duration estimate (estimatedEndTime).",
+      "Events endpoints read the active-only Cloudflare KV snapshot on every request with Cache-Control: no-store; meta.cache.layer='kv' and meta.snapshot={updatedAt,sha,ageMs}. If KV is missing/empty/unreachable they fall back to live upstream and meta.fallback is set.",
+      "Event streams come from the snapshot; ?resolve=1 re-resolves sp/embed/resolver streams live and keeps the snapshot's resolved URL if live resolution fails.",
       "Auth: set an API_KEY secret on the Worker to require X-API-Key (currently open if not configured).",
     ],
   };

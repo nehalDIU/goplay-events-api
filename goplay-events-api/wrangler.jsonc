@@ -6,5 +6,11 @@
   "observability": {
     "enabled": true,
     "head_sampling_rate": 1
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "EVENTS_KV",
+      "id": "4782e849ee2645ffb379a39c7fe7e017"
+    }
+  ]
 }

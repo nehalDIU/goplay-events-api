@@ -19,7 +19,7 @@
 import fs from "node:fs";
 
 const BASE = (
-  process.env.EVENTS_API_BASE || "https://goplay-events-api.nehaldiu.workers.dev"
+  process.env.EVENTS_API_BASE || "https://events.nehal.bond"
 ).replace(/\/+$/, "");
 
 function fail(msg) {
@@ -103,6 +103,15 @@ if (!healthOk) {
 /* -------------------------------------------------------------------------- */
 /* Live events                                                                */
 /* -------------------------------------------------------------------------- */
+
+const snapshot = health.body?.data?.snapshot || null;
+if (snapshot) {
+  lines.push(
+    `- Snapshot: exists=${snapshot.exists} updatedAt=${snapshot.updatedAt || "n/a"} sha=${
+      snapshot.sha ? String(snapshot.sha).slice(0, 12) : "n/a"
+    } ageMs=${snapshot.ageMs ?? "n/a"}${snapshot.warning ? " **WARNING: stale snapshot**" : ""}`
+  );
+}
 
 const live = await getJson("/api/v1/events/live?tz=Asia/Dhaka");
 const liveOk =

@@ -3,11 +3,14 @@
 Connect the **GoGoPlay** Android app to the deployed Cloudflare Worker:
 
 ```text
-Base URL: https://goplay-events-api.nehaldiu.workers.dev
+Base URL: https://events.nehal.bond
+(also works: https://goplay-events-api.nehaldiu.workers.dev)
 ```
 
 The Worker already handles the PlayZ encryption/decryption, UTC timestamp conversion, live status
-calculation, caching and stream normalization. GoGoPlay only talks plain HTTPS JSON.
+calculation, snapshot serving and stream normalization. GoGoPlay only talks plain HTTPS JSON.
+Event endpoints are KV-snapshot driven (`Cache-Control: no-store`); other endpoints use the live
+upstream with Worker caching.
 
 ---
 
@@ -100,8 +103,9 @@ GET /api/v1/events?status=active&tz=Asia/Dhaka&date=2026-12-17&limit=500
 
 ### Polling in real time
 
-The API has no push/websocket; poll while the screen is visible. The Worker caches upstream for
-15 seconds, so 30–60s polling is cheap and safe.
+The API has no push/websocket; poll while the screen is visible. Event endpoints are served from
+the GitHub Actions-maintained KV snapshot (updated every 5 minutes, no HTTP/Worker cache), so
+30–60s polling is cheap and safe; status transitions are still computed at request time.
 
 ```kotlin
 class LiveEventsActivity : AppCompatActivity() {
@@ -146,9 +150,12 @@ class LiveEventsActivity : AppCompatActivity() {
 Notes:
 
 - The Worker recomputes `status` on every request, so an event becomes `live` as soon as its
-  `startTime` passes, even if the cached list is a few seconds old.
-- If you need the event list to refresh when the upstream adds an event, 15s is the fastest the
-  Worker sees upstream changes; polling every 30–60s is ideal.
+  `startTime` passes, even between snapshot updates.
+- The KV snapshot is refreshed by GitHub Actions every 5 minutes (KV propagation up to ~60s), so
+  new upstream events can take a few minutes to appear; polling every 30–60s is ideal.
+- Responses carry `meta.snapshot = { updatedAt, sha, ageMs }` (and `warning` if older than 15
+  minutes). Values are served stale until the next successful sync; `meta.fallback.active = true`
+  means KV was unavailable and the Worker used live upstream.
 - Call `cancelAll()` in `onStop()`/`onDestroy()` to avoid leaks.
 
 ---
@@ -166,8 +173,11 @@ eventsApi.getStreams(event.id) { result ->
 }
 ```
 
-The call hits `GET /api/v1/events/{id}/streams` (streams are cached by the Worker for only 30s,
-so tokens stay fresh). Each `StreamItem` has:
+The call hits `GET /api/v1/events/{id}/streams`, which returns the streams captured in the KV
+snapshot (resolved URLs + headers), with `Cache-Control: no-store`. Add `?resolve=1` to ask the
+Worker to re-resolve `sp`/`embed`/`resolver` streams live at request time; if that fails the
+snapshot's resolved URL is kept as fallback. The Android client keeps preferring
+`resolved.url` when `resolved.ok` is true and otherwise uses top-level `url`. Each `StreamItem` has:
 
 | Field | Use |
 |---|---|
@@ -496,4 +506,4 @@ used for `counts`/`cache`.
 | ClearKey stream won't play in ExoPlayer | Use Shaka Player in a WebView or a ClearKey-capable Media3 setup; or pick a non-DRM stream. |
 | Wrong time shown | Use `startTime` (UTC ISO) and convert to local, or pass `tz=Asia/Dhaka` and use `startLocal`. |
 | 401 UNAUTHORIZED | An `API_KEY` secret is configured on the Worker; pass the same key to `GoGoPlayEventsClient(apiKey = "...")`. |
-| 503 on `/health?deep=1` | Upstream `adsaddaa.shop` is unreachable/changed; check Worker logs and the upstream host. |
+| 503 on `/health?deep=1` | Upstream `india-bs.shop` is unreachable/changed (or KV snapshot missing and upstream down); check Worker logs and the upstream host. |

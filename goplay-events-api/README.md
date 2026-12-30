@@ -7,12 +7,21 @@ and resolves stream entries on demand.
 
 | | |
 |---|---|
-| **Live base URL** | `https://goplay-events-api.nehaldiu.workers.dev` |
+| **Live base URL** | `https://events.nehal.bond` (also `https://goplay-events-api.nehaldiu.workers.dev`) |
 | **Worker name** | `goplay-events-api` |
 | **Cloudflare account** | `Nehaldiu@gmail.com's Account` (`aa99ddc40153ab1ceab9f2b9f26b2c85`) |
-| **Upstream** | `https://adsaddaa.shop/` (`User-Agent: okhttp/4.12.0`) |
+| **Events source** | Cloudflare KV snapshot `EVENTS_KV` (`goplay-events-kv`: `events:snapshot` + `events:meta`), written by GitHub Actions every 5 min only on content change; live upstream is fallback |
+| **Upstream (fallback / non-event endpoints)** | `https://india-bs.shop/` (`User-Agent: okhttp/4.12.0`) |
 | **Auth** | Open by default. Optional `API_KEY` secret â†’ `X-API-Key` header |
 | **Source** | `src/index.js` (ES module Worker, zero npm dependencies) |
+
+**Events endpoints** (`/api/v1/events`, `/events/live`, `/events/upcoming`, `/events/active`,
+`/events/{id}`, `/events/{id}/streams`) are served from the active-only Cloudflare KV snapshot:
+every request reads KV directly (no Worker memory/Cache API layer), sends `Cache-Control: no-store`,
+and includes `meta.cache.layer = "kv"` + `meta.snapshot = { updatedAt, sha, ageMs }` (plus a
+`warning` when older than 15 minutes). If the KV snapshot is missing/empty/unreachable, the Worker
+falls back to the live upstream (`meta.fallback.active = true`). Other endpoints (`/sports`,
+`/tv/*`, `/highlights`, `/categories`, `/channels/*/streams`) remain live-upstream with caching.
 
 > Live snapshot check at **2026-12-20 16:07 UTC (22:07 Dhaka)**: 106 visible events
 > (24 live, 55 upcoming, 27 ended), 39 visible sports categories, 110 visible TV categories,
@@ -127,12 +136,21 @@ Base path: `https://goplay-events-api.nehaldiu.workers.dev/api/v1`
   "counts": { "total": 74, "live": 5, "upcoming": 52, "ended": 17, "unknown": 0 },
   "filters": { "status": "active", "category": null, "date": null, "from": null, "to": null, "q": null, "hot": null },
   "pagination": { "total": 57, "returned": 57, "limit": 500, "offset": 0 },
-  "cache": { "layer": "memory", "dataAgeMs": 147 }
+  "cache": { "layer": "kv", "dataAgeMs": 42310 },
+  "snapshot": {
+    "updatedAt": "2026-12-30T10:30:00.000Z",
+    "sha": "9228d8dcfa2b...",
+    "ageMs": 42310
+  }
 }
 ```
 
-`counts` is global across all visible events (no filters applied), so the app can show badge
-counts; `pagination.total` is the count after filters.
+`counts` is global across all visible events in the source (no filters applied), so the app can
+show badge counts; `pagination.total` is the count after filters. When KV is unavailable and the
+Worker falls back to live upstream, `meta` instead contains `cache.layer` (`memory`/`miss`/...)
+and `fallback: { active: true, source: "upstream", reason }`; `meta.snapshot` is absent. When
+`meta.snapshot.ageMs > 15 minutes`, `meta.snapshot.stale = true` and both `meta.snapshot.warning`
+and `meta.warning` are set.
 
 ### 2.2 Event object
 
@@ -191,9 +209,13 @@ Important details:
 
 ### 2.3 `GET /events/{id}/streams`
 
-Returns normalized streams from the event's encrypted `pro/...txt` file.
+Returns the event's streams from the Cloudflare KV snapshot (the snapshot stores resolved stream
+metadata captured by the GitHub Actions sync; fallback live upstream mode reads the encrypted
+`pro/...txt` file directly).
 
-Query: `resolve=1` (optional) â†’ resolves `sp`/`embed` `tokenApi` entries server-side.
+Query: `resolve=1` (optional) â†’ re-resolves `sp`/`embed`/`resolver` streams live at request
+time. If live resolution fails, the snapshot's last resolved URL (top-level `url`) is kept as
+fallback and `resolved.ok = false` reports the live error.
 
 ```json
 {
@@ -291,43 +313,69 @@ Other stream fields:
 ## 3. Architecture / real-time workflow
 
 ```
-GoGoPlay Android app
-        â”‚  HTTPS GET (JSON, CORS *)
-        â–¼
-Cloudflare Worker  goplay-events-api.nehaldiu.workers.dev
-        â”‚
-        â”œâ”€ edge/memory cache (events 15s, streams 30s, static lists 5min)
-        â”‚
-        â–¼  HTTPS GET, User-Agent: okhttp/4.12.0, cache-busted
-https://adsaddaa.shop/{events.txt | event_cats.txt | sports.txt |
-                           categories.txt | highlights.txt |
-                           pro/*.txt | channels/*.txt | prohighighlts/*.txt}
-        â”‚  encrypted text/plain (current interceptor-wrapped format or classic
-        â”‚  Base64 transform, both AES-128-CBC with certificate-derived key)
-        â–¼
+GitHub Actions (every 5 minutes)
+  scripts/sync-events.mjs (local Worker code, no KV binding -> live upstream)
+    ├─ upstream unavailable/no active events -> job FAILS, files & KV untouched
+    └─ success -> rewrite event.json + event.m3u (fresh timestamps)
+                  canonical hash (updatedAt excluded)
+                    ├─ == KV events:meta.sha (and snapshot matches) -> skip KV
+                    └─ different / missing -> PUT events:snapshot + events:meta (2 retries)
+                  commit + push event.json + event.m3u every run
+                              │
+                              ▼
+Cloudflare KV namespace goplay-events-kv
+  events:snapshot = event.json payload (active events only, resolved streams)
+  events:meta     = { sha, updatedAt, pushedAt, total, counts, ... }
+                              │
+GoGoPlay Android app          │
+        │  HTTPS GET (JSON, CORS *)  Cache-Control: no-store for events
+        ▼
+Cloudflare Worker  events.nehal.bond  (goplay-events-api)
+        ├─ /api/v1/events* + /events/{id}/streams
+        │    └─ read KV on EVERY request (no memory/edge cache); status/counts
+        │       computed at request time; streams from snapshot metadata;
+        │       ?resolve=1 re-resolves live, snapshot URL fallback on error
+        │       └─ KV missing/empty/unreachable -> live upstream fallback
+        └─ /sports, /tv/*, /highlights, /categories, /channels/*/streams
+             └─ live upstream with memory/edge cache (unchanged)
+                              │
+                              ▼  HTTPS GET, User-Agent: okhttp/4.12.0, cache-busted
+https://india-bs.shop/{events.txt | event_cats.txt | sports.txt |
+                       categories.txt | highlights.txt |
+                       pro/*.txt | channels/*.txt | prohighighlts/*.txt}
+        │  encrypted text/plain (current interceptor-wrapped format or classic
+        │  Base64 transform, both AES-128-CBC with certificate-derived key)
+        ▼
 Worker decrypts with Web Crypto (same Px.app algorithm), parses JSON,
-normalizes field names, converts naive UTC date/time â†’ ISO-8601 UTC,
+normalizes field names, converts naive UTC date/time -> ISO-8601 UTC,
 computes upcoming/live/ended status, and returns clean JSON
-        â”‚
-        â””â”€ streams: parses `url|headers`, ClearKey `kid:key`, tokenApi sp/embed
+        └─ streams: parses `url|headers`, ClearKey `kid:key`, tokenApi sp/embed
 ```
 
 Real-time behavior:
 
-- There is no push/websocket upstream; the Worker polls the upstream `.txt` files on demand.
-- `events.txt` is cached for **15 seconds** in isolate memory + Cloudflare Cache API, so the
-  upstream is hit at most about once per 15s per cache location regardless of how many devices
-  poll the Worker. Status (`live`/`upcoming`/`ended`) is recomputed on every request from
-  `startTime`/`estimatedEndTime` and current server time, so an event becomes `live` immediately
-  when its kickoff passes.
-- Stream files (`pro/...`) are cached for **30 seconds**; static lists (`sports.txt`,
-  `categories.txt`, `highlights.txt`, `event_cats.txt`, `channels/*.txt`) for **5 minutes**.
-- If the upstream fails, the Worker serves the last in-memory copy for up to 30 minutes (marked
-  `meta.cache.layer = "stale-memory"` and `meta.warning`), otherwise returns an error.
+- **Events endpoints run from the KV snapshot** produced by GitHub Actions every 5 minutes.
+  There is no push/websocket and no Worker/edge/client cache for these endpoints: each request
+  reads KV directly and sends `Cache-Control: no-store`. Status (`live`/`upcoming`/`ended`) is
+  recomputed on every request from `startTime`/`estimatedEndTime`, so kickoff/end transitions are
+  accurate between syncs. KV propagation is up to ~60 seconds.
+- KV is updated only when real snapshot content changes (`updatedAt` excluded from the canonical
+  SHA-256 hash stored in `events:meta.sha`). The snapshot is **active-only** (live + upcoming);
+  ended-event history is not retained. If the snapshot is old, it is still served with
+  `meta.snapshot.ageMs` and a `warning` once older than 15 minutes.
+- If the KV snapshot is missing/empty/unreachable, event endpoints fall back to live upstream:
+  `events.txt` is cached for **15 seconds** in isolate memory + Cloudflare Cache API; stream files
+  (`pro/...`) for **30 seconds**; static lists for **5 minutes**; on upstream failure the last
+  in-memory copy is served for up to 30 minutes (`meta.cache.layer = "stale-memory"` and
+  `meta.warning`). `meta.fallback.active = true` indicates fallback mode.
+- Streams for events come from the snapshot metadata (already-resolved URLs + headers). With
+  `?resolve=1`, the Worker reconstructs the `tokenApi` resolver metadata and re-resolves live; if
+  that fails it keeps the snapshot URL. Non-event streams (`/channels/*/streams`,
+  `/highlights/*/streams`) stay live-upstream and cached 30 seconds.
 - Recommended app polling: **30s** for `/events/live` and **60s** for `/events/active` while the
-  screen is visible. No need to poll faster; the Worker edge cache smooths it.
-- Public responses are sent with `Cache-Control: public, max-age=10, stale-while-revalidate=20`
-  for events, `no-store` for streams (resolved URLs can be IP-bound), 60s for sports/categories.
+  screen is visible.
+- Response headers for events/streams are `Cache-Control: no-store` (no ETag/304); other endpoints
+  stay cached (`public, max-age=60...`, `/categories` 300s).
 
 ### Encryption (already implemented in the Worker)
 
@@ -401,16 +449,18 @@ cd D:\Poject\@REA\goplay-events-api
 node test/run-local.mjs
 ```
 
-Redeploy with Wrangler (needs `wrangler login`):
+Redeploy with Wrangler (needs `wrangler login` for account `aa99ddc40153ab1ceab9f2b9f26b2c85`):
 
 ```powershell
 cd D:\Poject\@REA\goplay-events-api
 npx wrangler deploy
 ```
 
-Or upload through Cloudflare MCP (`workers_legacy_scripts_update` with
-`main_module: "index.js"`, `compatibility_date: "2026-12-01"`), then call
-`workers_legacy_scripts_subdomain_create` with `enabled: true` (already done for this Worker).
+Or upload through Cloudflare MCP (`workers_legacy_scripts_content_update` with
+`main_module: "index.js"`), then ensure the KV binding exists via
+`workers_legacy_scripts_scriptAndVersionSettings_edit` with
+`{ type: "kv_namespace", name: "EVENTS_KV", namespace_id: "4782e849ee2645ffb379a39c7fe7e017" }`
+(currently configured on the live Worker).
 
 ---
 

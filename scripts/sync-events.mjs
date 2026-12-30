@@ -9,10 +9,16 @@
  * Runs inside the GitHub Actions automation every 5 minutes (and can be run
  * locally). No Cloudflare deployment is needed.
  *
- * If the upstream feed is unavailable, both files are left unchanged and the
- * script exits 0 with a DEGRADED report so the workflow doesn't fail.
+ * On every successful run both files are regenerated with a fresh timestamp
+ * and committed by the workflow. The canonical snapshot hash (SHA-256 of
+ * event.json with `updatedAt` set to null) is emitted as a step output so
+ * scripts/push-events-kv.mjs can decide whether Cloudflare KV needs updating.
+ *
+ * If the upstream feed is unavailable or returns no active events, neither
+ * file is written and the script exits non-zero so the workflow fails visibly.
  */
 
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -30,7 +36,7 @@ const JSON_FILE = path.join(ROOT, "event.json");
 const M3U_FILE = path.join(ROOT, "event.m3u");
 const API_URL =
   process.env.EVENTS_API_URL ||
-  "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500";
+  "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500";
 const STREAM_CONCURRENCY = Math.max(
   1,
   Number.parseInt(process.env.EVENT_STREAM_CONCURRENCY || "4", 10) || 4
@@ -64,6 +70,7 @@ async function callWorker(apiPath) {
     headers: { Accept: "application/json" },
   });
   // env.DEBUG exposes the root error message (e.g. upstream HTTP 403).
+  // No EVENTS_KV binding is passed here: the scraper must read live upstream.
   const res = await worker.fetch(req, { DEBUG: "1" }, { waitUntil: () => {} });
   const text = await res.text();
   let json = null;
@@ -99,6 +106,7 @@ function normalizeStream(s) {
     index: Number.isFinite(s.index) ? s.index : null,
     name: String(s.name ?? "Stream").trim() || "Stream",
     type: s.type ?? null,
+    scheme: s.scheme ?? null,
     resolverType: resolved?.resolverType ?? null,
     url,
     headers,
@@ -156,6 +164,33 @@ try {
   prevJson = null;
 }
 
+function failRun(reason) {
+  const prevEvents = prevJson?.total ?? 0;
+  const prevEntries = prevM3uText ? countM3uEntries(prevM3uText) : 0;
+
+  writeSummary(
+    [
+      "## Update event.json + event.m3u",
+      `- Time: ${now}`,
+      "- Status: **FAILED - upstream events feed unavailable**",
+      `- Reason: \`${reason}\``,
+      `- event.json: unchanged${
+        prevJson?.updatedAt
+          ? ` (last updated ${prevJson.updatedAt}, ${prevEvents} events)`
+          : " (not yet populated)"
+      }`,
+      `- event.m3u: unchanged${
+        prevM3uText && prevEntries > 0
+          ? ` (${prevEntries} entries)`
+          : " (not yet populated)"
+      }`,
+      "- Cloudflare KV: skipped (no new snapshot)",
+    ].join("\n")
+  );
+  writeOutput(["changed=false", "healthy=false", "failed=true"]);
+  process.exit(1);
+}
+
 /* -------------------------------------------------------------------------- */
 /* Fetch events                                                               */
 /* -------------------------------------------------------------------------- */
@@ -179,37 +214,30 @@ if (!success) {
     result.error ||
     [err.code, err.message, err.details].filter(Boolean).join(" - ") ||
     "HTTP " + result.status;
-  const prevEvents = prevJson?.total ?? 0;
-  const prevEntries = prevM3uText ? countM3uEntries(prevM3uText) : 0;
-
-  writeSummary(
-    [
-      "## Update event.json + event.m3u",
-      `- Time: ${now}`,
-      "- Status: **DEGRADED - upstream events feed unavailable**",
-      `- Reason: \`${reason}\``,
-      `- event.json: unchanged${
-        prevJson?.updatedAt
-          ? ` (last updated ${prevJson.updatedAt}, ${prevEvents} events)`
-          : " (not yet populated)"
-      }`,
-      `- event.m3u: unchanged${
-        prevM3uText && prevEntries > 0
-          ? ` (${prevEntries} entries)`
-          : " (not yet populated)"
-      }`,
-    ].join("\n")
-  );
-  writeOutput(["changed=false", "healthy=false"]);
-  process.exit(0);
+  failRun(reason);
 }
 
 /* -------------------------------------------------------------------------- */
 /* Resolve streams + write JSON + M3U                                         */
 /* -------------------------------------------------------------------------- */
 
+// Active-only snapshot (live + upcoming); never persist ended-event history.
 const rawEvents = result.json.data;
-const streamResults = await mapLimit(rawEvents, STREAM_CONCURRENCY, async (ev) => {
+const activeEvents = rawEvents.filter(
+  (ev) => ev && (ev.status === "live" || ev.status === "upcoming")
+);
+if (activeEvents.length !== rawEvents.length) {
+  console.log(
+    `active-only filter dropped ${rawEvents.length - activeEvents.length} non-active event(s)`
+  );
+}
+if (!activeEvents.length) {
+  failRun(
+    `Upstream returned no active events (received ${rawEvents.length} non-active event(s))`
+  );
+}
+
+const streamResults = await mapLimit(activeEvents, STREAM_CONCURRENCY, async (ev) => {
   try {
     return await fetchEventStreams(ev);
   } catch (err) {
@@ -219,7 +247,7 @@ const streamResults = await mapLimit(rawEvents, STREAM_CONCURRENCY, async (ev) =
 
 let streamErrors = 0;
 const apiOrigin = new URL(API_URL).origin;
-const events = rawEvents.map((ev, i) => {
+const events = activeEvents.map((ev, i) => {
   const res = streamResults[i] || { streams: [], error: "missing stream result" };
   if (res.error) streamErrors++;
   const streamsEndpoint =
@@ -234,7 +262,14 @@ const events = rawEvents.map((ev, i) => {
   };
 });
 
-const counts = result.json.meta?.counts || {};
+// Counts recomputed from the active-only events actually included in the snapshot.
+const counts = { total: events.length, live: 0, upcoming: 0, ended: 0, unknown: 0 };
+for (const ev of events) {
+  const st = ev.status;
+  if (st in counts) counts[st]++;
+  else counts.unknown++;
+}
+
 const totalStreams = events.reduce((n, ev) => n + ev.streams.length, 0);
 const playableStreams = events.reduce(
   (n, ev) => n + ev.streams.filter((s) => s.playable).length,
@@ -259,8 +294,13 @@ const output = {
 
 const comparableJson = (obj) =>
   obj ? JSON.stringify({ ...obj, updatedAt: null }) : null;
-const jsonChanged = !prevJson || comparableJson(prevJson) !== comparableJson(output);
 
+// Canonical snapshot hash: excludes only the volatile top-level updatedAt.
+// scripts/push-events-kv.mjs computes the exact same hash from event.json.
+const canonicalJson = JSON.stringify({ ...output, updatedAt: null });
+const snapshotSha = crypto.createHash("sha256").update(canonicalJson).digest("hex");
+
+const jsonChanged = !prevJson || comparableJson(prevJson) !== comparableJson(output);
 const normalizeM3u = (text) =>
   stripM3uTimestamp(String(text || ""))
     .replace(/\r\n/g, "\n")
@@ -268,25 +308,30 @@ const normalizeM3u = (text) =>
 const m3uChanged =
   prevM3uText === null || normalizeM3u(prevM3uText) !== normalizeM3u(m3uText);
 
-if (jsonChanged) {
-  fs.writeFileSync(JSON_FILE, JSON.stringify(output, null, 2) + "\n");
-  console.log(`event.json updated: ${events.length} events, ${playableStreams} playable streams`);
-} else {
-  console.log(`event.json unchanged: ${events.length} events, ${playableStreams} playable streams`);
-}
-
-if (m3uChanged) {
-  fs.writeFileSync(M3U_FILE, m3uText);
-  console.log(`event.m3u updated: ${playlistEntries} entries`);
-} else {
-  console.log(`event.m3u unchanged: ${playlistEntries} entries`);
-}
+// Always regenerate both files with the fresh timestamps (committed every run).
+fs.writeFileSync(JSON_FILE, JSON.stringify(output, null, 2) + "\n");
+fs.writeFileSync(M3U_FILE, m3uText);
+console.log(
+  `event.json written: ${events.length} events, ${playableStreams} playable streams (content ${
+    jsonChanged ? "changed" : "unchanged"
+  })`
+);
+console.log(
+  `event.m3u written: ${playlistEntries} entries (content ${
+    m3uChanged ? "changed" : "unchanged"
+  })`
+);
+console.log(`snapshot sha256: ${snapshotSha}`);
 
 writeOutput([
   `changed=${jsonChanged || m3uChanged}`,
   "healthy=true",
+  "failed=false",
+  `sha=${snapshotSha}`,
   `events=${events.length}`,
   `playlist_entries=${playlistEntries}`,
+  `json_changed=${jsonChanged}`,
+  `m3u_changed=${m3uChanged}`,
 ]);
 
 writeSummary(
@@ -294,11 +339,14 @@ writeSummary(
     "## Update event.json + event.m3u",
     `- Time: ${now}`,
     "- Status: **OK**",
-    `- Events: **${events.length}** (counts: \`${JSON.stringify(counts)}\`)`,
+    `- Events: **${events.length}** active (counts: \`${JSON.stringify(counts)}\`)`,
     `- Streams: **${playableStreams} playable** / ${totalStreams} total across ${eventsWithPlayable} events${
       streamErrors ? `, ${streamErrors} stream file(s) failed` : ""
     }`,
-    `- event.json: ${jsonChanged ? "**updated**" : "unchanged"}`,
-    `- event.m3u: ${m3uChanged ? `**updated** (${playlistEntries} entries)` : `unchanged (${playlistEntries} entries)`}`,
+    `- Snapshot hash: \`${snapshotSha}\``,
+    `- event.json: **written** (content ${jsonChanged ? "changed" : "unchanged"})`,
+    `- event.m3u: **written** (${playlistEntries} entries, content ${
+      m3uChanged ? "changed" : "unchanged"
+    })`,
   ].join("\n")
 );

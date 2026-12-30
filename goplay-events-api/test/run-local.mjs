@@ -112,12 +112,11 @@ section("Events filters / shortcuts / timezone");
   console.log("active sample:", JSON.stringify({ match: first.match, startTime: first.startTime, startLocal: first.startLocal, startLocalDate: first.startLocalDate, status: first.status }));
   assert(first.startLocal && first.startLocalDate, "tz local fields present");
 
-  const etag = active.res.headers.get("ETag");
-  assert(etag && etag.startsWith('W/"'), "ETag present on events/active");
-  const notMod = await call("/api/v1/events/active?tz=Asia/Dhaka&limit=500", {
-    headers: { "If-None-Match": etag },
-  });
-  assert(notMod.res.status === 304 && notMod.text === "", "If-None-Match -> 304 Not Modified");
+  assert(
+    active.res.headers.get("cache-control") === "no-store",
+    "events/active served with Cache-Control: no-store"
+  );
+  assert(active.res.headers.get("etag") === null, "events/active has no ETag (no client cache)");
 
   const football = await call("/api/v1/events?status=active&category=Football&tz=Asia/Dhaka&limit=500");
   assert(football.json.data.every((e) => e.category === "Football" && e.status !== "ended"), "category + active filter");

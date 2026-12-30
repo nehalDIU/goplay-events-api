@@ -4,8 +4,12 @@ Public workspace for the **GoGoPlay Events API** (Cloudflare Worker) and the **P
 scraper/helper** (`playz_live.py`). A GitHub Actions automation scrapes the active PlayZ TV
 events (live + upcoming) every 5 minutes and publishes:
 
-- [`event.json`](event.json) — all active events with resolved stream metadata
-- [`event.m3u`](event.m3u) — a ready-to-play IPTV M3U playlist of those events/streams
+- [`event.json`](event.json) — all active events with resolved stream metadata (committed every run)
+- [`event.m3u`](event.m3u) — a ready-to-play IPTV M3U playlist of those events/streams (committed every run)
+- **Cloudflare KV snapshot** (`goplay-events-kv`: `events:snapshot` + `events:meta`) — updated only
+  when the canonical snapshot content changes (`updatedAt` excluded). The Worker serves the
+  `events.nehal.bond` events API from this KV snapshot (no cache, `Cache-Control: no-store`), with
+  live `india-bs.shop` upstream only as a fallback when KV is missing/empty/unreachable.
 
 | Project | What it is |
 |---|---|
@@ -31,8 +35,10 @@ events (live + upcoming) every 5 minutes and publishes:
 │   ├── package.json
 │   └── wrangler.jsonc
 ├── playz_live.py                             # PlayZ TV Python helper
-├── scripts/sync-events.mjs                   # Scraper: writes event.json + event.m3u
+├── scripts/sync-events.mjs                   # Scraper: writes event.json + event.m3u + canonical hash
+├── scripts/push-events-kv.mjs                # Publishes snapshot to Cloudflare KV only when content changed
 ├── scripts/lib/m3u.mjs                       # M3U generator/helpers
+├── docs/EVENTS_KV_SNAPSHOT_PLAN.md           # Architecture + locked decisions for the KV snapshot pipeline
 └── README.md
 ```
 
@@ -116,12 +122,13 @@ playable streams are included.
 - This repository is public, so the stream URLs/headers written to `event.json` and
   `event.m3u` are publicly readable.
 
-**Events API endpoints** (full reference in [`goplay-events-api/README.md`](goplay-events-api/README.md)):
+**Events API endpoints** (full reference in [`goplay-events-api/README.md`](goplay-events-api/README.md)).
+Custom domain: `https://events.nehal.bond` (also `https://goplay-events-api.nehaldiu.workers.dev`):
 
 ```powershell
-curl.exe "https://goplay-events-api.nehaldiu.workers.dev/health?deep=1"
-curl.exe "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/live?tz=Asia/Dhaka"
-curl.exe "https://goplay-events-api.nehaldiu.workers.dev/api/v1/events/active?tz=Asia/Dhaka&limit=500"
+curl.exe "https://events.nehal.bond/health?deep=1"
+curl.exe "https://events.nehal.bond/api/v1/events/live?tz=Asia/Dhaka"
+curl.exe "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500"
 ```
 
 **PlayZ helper**
@@ -142,15 +149,22 @@ Workflow: `.github/workflows/events-automation.yml`
 - **What it does:**
   1. Runs `node scripts/sync-events.mjs`.
   2. The script imports the Worker's decrypt/normalize code locally
-     (`goplay-events-api/src/index.js`), fetches `/api/v1/events/active?tz=Asia/Dhaka&limit=500`
-     and gets the live + upcoming events. **No Cloudflare deployment is needed.**
-  3. For every event with streams, it fetches `/api/v1/events/{id}/streams?resolve=1`
-     (bounded concurrency) to resolve playable stream URLs.
-  4. It writes `event.json` (events + stream metadata) and generates `event.m3u`
-     (playable playlist). If either file changed, the workflow commits & pushes both
-     (`chore: update event.json and event.m3u [skip ci]`). If nothing changed, no commit is made.
-  5. If the upstream feed is unavailable, the run stays green and reports **DEGRADED**;
-     `event.json` and `event.m3u` keep their last good data until upstream recovers.
+     (`goplay-events-api/src/index.js`, **without** an `EVENTS_KV` binding), fetches
+     `/api/v1/events/active?tz=Asia/Dhaka&limit=500`, keeps only live + upcoming events
+     (active-only snapshot), and resolves streams via `/api/v1/events/{id}/streams?resolve=1`.
+  3. It **always** rewrites `event.json` + `event.m3u` with a fresh timestamp and emits a
+     canonical snapshot hash (SHA-256 of `event.json` with `updatedAt` set to `null`).
+  4. The workflow commits and pushes both files on every successful run
+     (`chore: update event.json and event.m3u [skip ci]`) — even when only the timestamp changed.
+  5. Then `node scripts/push-events-kv.mjs` compares that hash with Cloudflare KV's
+     `events:meta.sha` (and verifies `events:snapshot` matches). If equal, KV is skipped; if
+     different/missing/inconsistent, it PUTs `events:snapshot` + `events:meta` (2 retries on
+     failure, then the job fails).
+  6. If the upstream feed is unavailable or returns no active events, `sync-events.mjs` exits
+     non-zero: the run fails (red) and neither `event.json`/`event.m3u` nor KV is changed.
+- **Required GitHub Actions secrets** (set on the repo):
+  `CLOUDFLARE_API_TOKEN` (scoped **Account → Workers KV Storage: Edit**),
+  `CLOUDFLARE_ACCOUNT_ID`, `EVENTS_KV_NAMESPACE_ID` (`goplay-events-kv`).
 - **Tuning (optional):** `EVENT_STREAM_CONCURRENCY` controls how many events resolve streams
   in parallel (default `4`).
 
@@ -180,7 +194,8 @@ with 60 days of no activity. To force a run on time, use a free
 Alternative (repository dispatch): `POST https://api.github.com/repos/nehalDIU/goplay-events-api/dispatches`
 with body `{"event_type":"cron-refresh"}` and the same headers.
 
-> **Upstream notice:** PlayZ TV's current live upstream is `https://adsaddaa.shop/`
-> (discovered from the app's Firebase Remote Config); the older `create-image-ai.fun` host is
-> blocked by Cloudflare with HTTP 403. The Worker supports both the current interceptor-wrapped
-> `.txt` payloads and the classic payload format still used by `event_cats.txt`.
+> **Upstream notice:** PlayZ TV's current live upstream is `https://india-bs.shop/`
+> (used by the Worker and the GitHub Actions sync as the fallback/source); older hosts
+> (`adsaddaa.shop`, `create-image-ai.fun`) are dead or blocked. The Worker supports both the
+> current interceptor-wrapped `.txt` payloads and the classic payload format still used by
+> `event_cats.txt`.

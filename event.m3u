@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T21:45:27.825Z
+#EXT-X-UPDATED: 2026-12-30T21:50:31.418Z
 
 #EXTINF:-1 tvg-id="evt_561176db941b" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -611,7 +611,7 @@ https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
 
 #EXTINF:-1 tvg-id="evt_46fcf5be5229" tvg-name="[UPCOMING 2027-01-02 07:00] SmackDown - PLAYZ TV HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2027-01-02 07:00] SmackDown - PLAYZ TV HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://pz.ekkktb.workers.dev/?q=WWE vs wwe
 
 #EXTINF:-1 tvg-id="evt_12a779236826" tvg-name="[UPCOMING 2027-01-02 10:00] Wellington Phoenix vs Newcastle Jets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 10:00] Wellington Phoenix vs Newcastle Jets - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -744,17 +744,9 @@ http://193.47.62.44/hls/55666.m3u8|Referer=http://www.fawanews.sc/&Origin=http:/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
 
-#EXTINF:-1 tvg-id="evt_e069275927c7" tvg-name="[UPCOMING 2027-01-05 07:00] WWE RAW - SD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2027-01-05 07:00] WWE RAW - SD STREAM
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
-
 #EXTINF:-1 tvg-id="evt_32263a432e64" tvg-name="[UPCOMING 2027-01-06 07:00] WWE NXT - HD STREAM" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2027-01-06 07:00] WWE NXT - HD STREAM
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-
-#EXTINF:-1 tvg-id="evt_32263a432e64" tvg-name="[UPCOMING 2027-01-06 07:00] WWE NXT - WWE SD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2027-01-06 07:00] WWE NXT - WWE SD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_32263a432e64" tvg-name="[UPCOMING 2027-01-06 07:00] WWE NXT - NXT HD" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg" group-title="Live Events - WWE", [UPCOMING 2027-01-06 07:00] WWE NXT - NXT HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls

@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T22:40:42.953Z",
+  "updatedAt": "2026-12-30T22:45:28.719Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 152,
+  "playlistEntries": 151,
   "counts": {
-    "total": 69,
-    "live": 6,
+    "total": 68,
+    "live": 5,
     "upcoming": 63,
     "ended": 0,
     "unknown": 0
   },
-  "total": 69,
+  "total": 68,
   "events": [
     {
       "id": "evt_561176db941b",
@@ -270,62 +270,6 @@
             "type": "clearkey"
           },
           "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_5a656ffd581a",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "Euroleague",
-      "teamA": "Paris Basketball",
-      "teamB": "KK Crvena Zvezda Meridianbet",
-      "match": "Paris Basketball vs KK Crvena Zvezda Meridianbet",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/295374/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/57183/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
-      "startTime": "2026-12-30T19:45:00.000Z",
-      "endTime": "2026-12-30T22:45:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-30T22:45:00.000Z",
-      "date": "30/12/2026",
-      "time": "19:45:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_5a656ffd581a/streams",
-      "startLocal": "2026-12-31 01:45",
-      "startLocalIso": "2026-12-31T01:45:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "01:45:00",
-      "endLocal": "2026-12-31 04:45",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=68fd27943972bf2d4c08ca07c312f4f51e93d98b-08-1798704020-1798650020",
-          "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=dsportsplus",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGFyaXMlMjBCYXNrZXRiYWxsJTIwdnMlMjBLSyUyMENydmVuYSUyMFp2ZXpkYSUyME1lcmlkaWFuYmV0",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

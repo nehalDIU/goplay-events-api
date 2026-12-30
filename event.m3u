@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-30T23:34:00.229Z
+#EXT-X-UPDATED: 2026-12-30T23:35:24.225Z
 
 #EXTINF:-1 tvg-id="evt_37a4554c443b" tvg-name="[LIVE] Norway U20 vs Latvia U20 - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Norway U20 vs Latvia U20 - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -61,8 +61,10 @@ http://193.47.62.59/hls/QAQAQAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 https://live1080.nyxelledgepipeline.com/live/channel29.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_bca3498473b8" tvg-name="[UPCOMING 2026-12-31 06:00] Florida Panthers vs Buffalo Sabres - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 06:00] Florida Panthers vs Buffalo Sabres - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401893031
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://edge1.candyshop.st/live3/tv401893031/index.m3u8?st=kKfqYePyBZDKryVOgXivJw&e=1798684206|Referer=https://xstream.st/livetv.php?stream=tv401893031&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_d1b504bf6861" tvg-name="[UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2026-12-31 06:30] Toronto Raptors vs Washington Wizards - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

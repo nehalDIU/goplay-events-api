@@ -23,11 +23,13 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
 
-      - name: Set up Node.js 20
+      - name: Set up Node.js 22
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Scrape events and build event.json + event.m3u
         id: sync
@@ -43,7 +45,23 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update event.json and event.m3u [skip ci]"
-          git push
+          # A run queued behind another can start on an older commit; replay
+          # our snapshot commit on top of the latest main before pushing.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git checkout --theirs event.json event.m3u
+              git add event.json event.m3u
+              GIT_EDITOR=true git rebase --continue
+            fi
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} rejected; retrying"
+            sleep 2
+          done
+          echo "failed to push event.json/event.m3u after 3 attempts" >&2
+          exit 1
 
       - name: Publish snapshot to Cloudflare KV when content changed
         env:

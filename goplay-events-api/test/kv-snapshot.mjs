@@ -252,6 +252,11 @@ section("KV snapshot: events list + meta");
 
   const missing = await call("/api/v1/events/evt_missing", env);
   assert(missing.res.status === 404 && missing.json.error.code === "EVENT_NOT_FOUND", "unknown event 404 (no upstream fallback)");
+  assert(missing.res.headers.get("cache-control") === "no-store", "event 404 also no-store");
+  const missingStreams = await call("/api/v1/events/evt_missing/streams", env);
+  assert(missingStreams.res.status === 404 && missingStreams.res.headers.get("cache-control") === "no-store", "streams 404 no-store");
+  const badParam = await call("/api/v1/events/active?limit=abc", env);
+  assert(badParam.res.status === 400 && badParam.res.headers.get("cache-control") === "no-store", "event 400 no-store");
 }
 
 section("KV snapshot: streams (metadata + resolve fallback)");

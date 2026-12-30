@@ -92,14 +92,15 @@ function ok(data, meta = {}, status = 200, extraHeaders = {}) {
   );
 }
 
-function fail(status, code, message, details) {
+function fail(status, code, message, details, extraHeaders = {}) {
   return jsonResponse(
     {
       success: false,
       generatedAt: new Date().toISOString(),
       error: { code, message, ...(details ? { details } : {}) },
     },
-    status
+    status,
+    extraHeaders
   );
 }
 
@@ -1915,6 +1916,9 @@ export default {
   async fetch(request, env = {}, ctx = {}) {
     const method = request.method.toUpperCase();
     const url = new URL(request.url);
+    // Events snapshot endpoints must never be cached, including error/404 responses.
+    const isEventsPath = new RegExp(`^/api/${API_VERSION}/events(?:/|$)`).test(url.pathname);
+    const eventErrorHeaders = isEventsPath ? { "Cache-Control": "no-store" } : {};
 
     if (method === "OPTIONS") {
       return new Response(null, {
@@ -1929,7 +1933,7 @@ export default {
       });
     }
     if (!["GET", "HEAD"].includes(method)) {
-      return fail(405, "METHOD_NOT_ALLOWED", "Only GET and OPTIONS are supported");
+      return fail(405, "METHOD_NOT_ALLOWED", "Only GET and OPTIONS are supported", undefined, eventErrorHeaders);
     }
 
     // Provide ctx.waitUntil fallback for local invocations.
@@ -1943,10 +1947,16 @@ export default {
       return res;
     } catch (err) {
       if (err instanceof ApiError) {
-        return fail(err.status, err.code, err.message, err.details);
+        return fail(err.status, err.code, err.message, err.details, eventErrorHeaders);
       }
       console.error("Unhandled error", err && err.stack ? err.stack : err);
-      return fail(500, "INTERNAL_ERROR", "Unexpected server error", env && env.DEBUG ? String((err && err.message) || err) : undefined);
+      return fail(
+        500,
+        "INTERNAL_ERROR",
+        "Unexpected server error",
+        env && env.DEBUG ? String((err && err.message) || err) : undefined,
+        eventErrorHeaders
+      );
     }
   },
 };

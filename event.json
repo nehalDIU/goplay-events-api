@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:00:37.292Z",
+  "updatedAt": "2026-12-31T02:05:21.462Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 144,
@@ -2380,8 +2380,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://khala.futvivosk.com/global/espn5/mono.m3u8?token=e2175b505755c2dbdda757861862c34e60994546-6d-1798727416-1798673416",
+          "headers": {
+            "Referer": "https://streamxhd1.com/live1.php?stream=espn5",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q2luY2lubmF0aSUyMEJlbmdhbHMlMjB2cyUyMEJhbHRpbW9yZSUyMFJhdmVucw==",
           "resolverKey": null,
@@ -4220,8 +4223,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=e122ed2b7d9b2c7cf3a16e5faad3d6c25c92bd67-36-1798727409-1798673409",
+          "headers": {
+            "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=SW5kaWElMjB2cyUyMFppbWJhYndl",
           "resolverKey": null,

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T22:15:22.052Z",
+  "updatedAt": "2026-12-31T22:20:21.297Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 190,
+  "playlistEntries": 191,
   "counts": {
     "total": 88,
     "live": 8,
@@ -1129,6 +1129,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "TSN",
         "ESPN SPORTS HD",
         "ESPN DEPORTES HD"
       ],
@@ -1142,6 +1143,30 @@
       "streams": [
         {
           "index": 1,
+          "name": "TSN",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
+            "kid": "85f340146e46533b39d1415d90746352",
+            "key": "448aafcc613ddfd448f14d9275eda19b",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "ESPN SPORTS HD",
           "type": "direct",
           "scheme": 0,
@@ -1167,7 +1192,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "ESPN DEPORTES HD",
           "type": "direct",
           "scheme": 0,

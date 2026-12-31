@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T15:05:17.084Z",
+  "updatedAt": "2026-12-31T15:10:27.670Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 155,
   "counts": {
     "total": 97,
-    "live": 2,
-    "upcoming": 95,
+    "live": 3,
+    "upcoming": 94,
     "ended": 0,
     "unknown": 0
   },
@@ -207,8 +207,8 @@
       "estimatedEndTime": "2026-12-31T17:30:00.000Z",
       "date": "31/12/2026",
       "time": "15:10:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -230,10 +230,9 @@
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel2.flv",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?",
           "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+            "Referer": "https://xlz.domainkqt.cc/"
           },
           "drm": null,
           "resolverUrl": null,

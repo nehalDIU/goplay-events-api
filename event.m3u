@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T15:05:17.084Z
+#EXT-X-UPDATED: 2026-12-31T15:10:27.670Z
 
 #EXTINF:-1 tvg-id="evt_da8a40122bb7" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -27,13 +27,12 @@ http://193.47.62.41/hls/F777AAAQAQQQ.m3u8|Referer=http://www.fawanews.sc/&Origin
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel15.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false
+#EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[LIVE] Al-Kholood vs Al-Hazem - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Kholood vs Al-Hazem - HD SERVER
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel2.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/
 
-#EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - HD STREAM [BK[
+#EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[LIVE] Al-Kholood vs Al-Hazem - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Kholood vs Al-Hazem - HD STREAM [BK[
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://gavang33.live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

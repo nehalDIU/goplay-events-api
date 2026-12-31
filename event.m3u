@@ -1,37 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T20:25:17.829Z
-
-#EXTINF:-1 tvg-id="evt_22da8bd6132d" tvg-name="[LIVE] Nebraska Cornhuskers vs Florida Gators - ESPN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Nebraska Cornhuskers vs Florida Gators - ESPN SPORTS HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_22da8bd6132d" tvg-name="[LIVE] Nebraska Cornhuskers vs Florida Gators - ESPN DEPORTES HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Nebraska Cornhuskers vs Florida Gators - ESPN DEPORTES HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_22da8bd6132d" tvg-name="[LIVE] Nebraska Cornhuskers vs Florida Gators - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Nebraska Cornhuskers vs Florida Gators - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63750/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_22da8bd6132d" tvg-name="[LIVE] Nebraska Cornhuskers vs Florida Gators - SERVER 2 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Nebraska Cornhuskers vs Florida Gators - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63751/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_22da8bd6132d" tvg-name="[LIVE] Nebraska Cornhuskers vs Florida Gators - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Nebraska Cornhuskers vs Florida Gators - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.59/hls/J888.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+#EXT-X-UPDATED: 2026-12-31T20:30:33.596Z
 
 #EXTINF:-1 tvg-id="evt_c6f1061c206a" tvg-name="[LIVE] Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -353,24 +322,24 @@ https://live-ng.kinescopecdn.net/b05df00e-4cfe-42fa-97d4-63b60da0ca92/master.m3u
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63770/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[LIVE] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[LIVE] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Finland U20 vs Slovakia U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - HD SERVER
+#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[LIVE] Finland U20 vs Slovakia U20 - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Finland U20 vs Slovakia U20 - HD SERVER
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63779/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 02:30] Finland U20 vs Slovakia U20 - SD STREAM
+#EXTINF:-1 tvg-id="evt_701c314ecd8e" tvg-name="[LIVE] Finland U20 vs Slovakia U20 - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Finland U20 vs Slovakia U20 - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc

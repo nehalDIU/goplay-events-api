@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:25:37.056Z",
+  "updatedAt": "2026-12-31T19:30:31.463Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 168,
@@ -387,9 +387,6 @@
         "HD SERVER",
         "1 STREAM (EN)",
         "PLAYZTV Live [FHD]",
-        "LOW QUALITY",
-        "ESPN",
-        "SERVER 3",
         "SERVER 4 EN"
       ],
       "hasStreams": true,
@@ -507,69 +504,6 @@
         },
         {
           "index": 6,
-          "name": "LOW QUALITY",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live-ng.kinescopecdn.net/7b808676-7b2d-47aa-8a93-a5c724ecceb3/master.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "ESPN",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://clappr.embedme.cfd/clappr/espn-401893038?source=2",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://clappr.embedme.cfd/clappr/espn-401893038?source=2 in a WebView (Resolver HTTP 403)"
-        },
-        {
-          "index": 8,
-          "name": "SERVER 3",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://sports4u.st/api/events/columbus-blue-jackets-vs-washington-capitals-2026-12-31/watch?lang=en",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://sports4u.st/api/events/columbus-blue-jackets-vs-washington-capitals-2026-12-31/watch?lang=en in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 9,
           "name": "SERVER 4 EN",
           "type": "embed",
           "scheme": 0,

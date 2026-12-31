@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T07:55:22.307Z",
+  "updatedAt": "2026-12-31T08:00:35.236Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 112,
+  "playlistEntries": 113,
   "counts": {
     "total": 49,
-    "live": 1,
-    "upcoming": 48,
+    "live": 2,
+    "upcoming": 47,
     "ended": 0,
     "unknown": 0
   },
@@ -125,13 +125,15 @@
       "estimatedEndTime": "2026-12-31T10:20:00.000Z",
       "date": "31/12/2026",
       "time": "08:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "TNT SPORTS - AQ"
+        "TNT SPORTS EN AQ",
+        "SPORTDIGITAL DE AQ",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_4582d8db1b3c/streams",
@@ -143,7 +145,7 @@
       "streams": [
         {
           "index": 1,
-          "name": "TNT SPORTS - AQ",
+          "name": "TNT SPORTS EN AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
@@ -155,6 +157,53 @@
             "key": "d02feac8a999bd06bf4059bf33411749",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SPORTDIGITAL DE AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+            "kid": "0ad4080cdff8c60b1233b22087f0b340",
+            "key": "285f129c5eca01dd08a5d5a14ad801c8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/JJJJA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -191,8 +240,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "WILLOW - AQ",
-        "WILLOW S2 - AQ",
+        "WILLOW SPORTS - AQ",
         "EUROSPORT EN AQ",
         "TAPMAD - AQ",
         "PTV SPORTS HD",
@@ -211,16 +259,16 @@
       "streams": [
         {
           "index": 1,
-          "name": "WILLOW - AQ",
+          "name": "WILLOW SPORTS - AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9",
-            "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
-            "key": "e9f52066542deab0ed9c5fa3a94d1bc9",
+            "raw": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
+            "kid": "290e09c837da78d5cd961978d390515c",
+            "key": "b748836c71e6a4ca68ef5b5652db6247",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -235,30 +283,6 @@
         },
         {
           "index": 2,
-          "name": "WILLOW S2 - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9",
-            "kid": "ccc70ca9d3515c4d4328cc818c29e9f2",
-            "key": "e9f52066542deab0ed9c5fa3a94d1bc9",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "scheme": 0,
@@ -277,7 +301,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 3,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "scheme": 0,
@@ -298,7 +322,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 4,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "scheme": 0,
@@ -317,7 +341,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 5,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "scheme": 0,
@@ -336,7 +360,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 6,
           "name": "SandBrix - HD",
           "type": "direct",
           "scheme": 0,
@@ -355,7 +379,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 7,
           "name": "FOX CRICKET FHD",
           "type": "embed",
           "scheme": 0,
@@ -375,7 +399,7 @@
           "error": "Embed page could not be extracted server-side; open https://prodigyliquise.ddns.net/imifneoj-1097 in a WebView (Resolver HTTP 502)"
         },
         {
-          "index": 9,
+          "index": 8,
           "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,

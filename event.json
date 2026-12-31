@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:10:42.993Z",
+  "updatedAt": "2026-12-31T19:15:23.323Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 180,
@@ -1152,6 +1152,7 @@
         "PREMIER SPORTS - AQ",
         "PlayZTV Live",
         "SPORTCAST - AQ",
+        "THE SPOT - MTN (EN)",
         "HD SERVER",
         "PLAYZTV Live [FHD]",
         "SERVER 1 HD",
@@ -1236,6 +1237,26 @@
         },
         {
           "index": 4,
+          "name": "THE SPOT - MTN (EN)",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-31/mtl-tb?player=bitmovin",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/mtl-tb?player=bitmovin in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1256,7 +1277,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "scheme": 0,
@@ -1276,7 +1297,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/mtl-tb in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "SERVER 1 HD",
           "type": "direct",
           "scheme": 0,
@@ -1297,7 +1318,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,
@@ -1320,7 +1341,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "SERVER 1 HD",
           "type": "direct",
           "scheme": 0,
@@ -1341,7 +1362,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,

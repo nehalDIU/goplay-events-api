@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T04:55:23.357Z",
+  "updatedAt": "2026-12-31T05:00:41.663Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 130,
+  "playlistEntries": 126,
   "counts": {
-    "total": 61,
-    "live": 10,
+    "total": 59,
+    "live": 8,
     "upcoming": 51,
     "ended": 0,
     "unknown": 0
   },
-  "total": 61,
+  "total": 59,
   "events": [
     {
       "id": "evt_37a4554c443b",
@@ -500,216 +500,6 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-30/edm-bos in a WebView (Resolver response did not contain 'playback_url')"
-        }
-      ]
-    },
-    {
-      "id": "evt_3f9f1a17ae32",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "NBA",
-      "teamA": "Utah Jazz",
-      "teamB": "New York Knicks",
-      "match": "Utah Jazz vs New York Knicks",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3434/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3421/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "startTime": "2026-12-31T02:00:00.000Z",
-      "endTime": "2026-12-31T05:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-31T05:00:00.000Z",
-      "date": "31/12/2026",
-      "time": "02:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_3f9f1a17ae32/streams",
-      "startLocal": "2026-12-31 08:00",
-      "startLocalIso": "2026-12-31T08:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "08:00:00",
-      "endLocal": "2026-12-31 11:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VXRhaCUyMEphenolMjB2cyUyME5ldyUyMFlvcmslMjBLbmlja3M=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nba/2026-12-30/ny-utah",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "tag": "----no---",
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2026-12-30/ny-utah in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
-    {
-      "id": "evt_e6c4b1fdba27",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "NBA",
-      "teamA": "Phoenix Suns",
-      "teamB": "Philadelphia 76ers",
-      "match": "Phoenix Suns vs Philadelphia 76ers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3416/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3420/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "startTime": "2026-12-31T02:00:00.000Z",
-      "endTime": "2026-12-31T05:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-31T05:00:00.000Z",
-      "date": "31/12/2026",
-      "time": "02:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_e6c4b1fdba27/streams",
-      "startLocal": "2026-12-31 08:00",
-      "startLocalIso": "2026-12-31T08:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "08:00:00",
-      "endLocal": "2026-12-31 11:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGhvZW5peCUyMFN1bnMlMjB2cyUyMFBoaWxhZGVscGhpYSUyMDc2ZXJz",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nba/2026-12-30/phi-phx",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "tag": "----no---",
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2026-12-30/phi-phx in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
         }
       ]
     },

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T18:00:38.061Z
+#EXT-X-UPDATED: 2026-12-31T18:05:22.402Z
 
 #EXTINF:-1 tvg-id="evt_1d58516fd28f" tvg-name="[LIVE] Al-Ittihad vs Al-Taawoun - FOX Deportes" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad vs Al-Taawoun - FOX Deportes
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -31,6 +31,12 @@ https://live1080.nyxelledgepipeline.com/live/channel18.flv|Referer=https://xlz.d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/J888A.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_c6f1061c206a" tvg-name="[LIVE] Charlotte Hornets vs San Antonio Spurs - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Charlotte Hornets vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel25.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_ed9f2808d2e5" tvg-name="[LIVE] Latvia U20 vs Switzerland U20 - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -58,8 +64,9 @@ http://193.47.62.55/hls/J888AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http
 https://chatgpt.hereisman.net/playlist/63748/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_82119c16290f" tvg-name="[UPCOMING 2027-01-01 01:00] Columbus Blue Jackets vs Washington Capitals - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 01:00] Columbus Blue Jackets vs Washington Capitals - PlayZ TV Live
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+https://chatgpt.hereisman.net/playlist/63757/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0
 
 #EXTINF:-1 tvg-id="evt_75d38ee7c803" tvg-name="[UPCOMING 2027-01-01 01:00] Ottawa Senators vs Pittsburgh Penguins - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 01:00] Ottawa Senators vs Pittsburgh Penguins - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

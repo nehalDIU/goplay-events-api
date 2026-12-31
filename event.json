@@ -1,194 +1,17 @@
 {
-  "updatedAt": "2026-12-31T19:15:23.323Z",
+  "updatedAt": "2026-12-31T19:20:25.357Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 180,
+  "playlistEntries": 168,
   "counts": {
-    "total": 97,
-    "live": 7,
-    "upcoming": 90,
+    "total": 90,
+    "live": 6,
+    "upcoming": 84,
     "ended": 0,
     "unknown": 0
   },
-  "total": 97,
+  "total": 90,
   "events": [
-    {
-      "id": "evt_1d58516fd28f",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al-Ittihad",
-      "teamB": "Al-Taawoun",
-      "match": "Al-Ittihad vs Al-Taawoun",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34315/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/56021/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2026-12-31T17:00:00.000Z",
-      "endTime": "2026-12-31T19:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-31T19:20:00.000Z",
-      "date": "31/12/2026",
-      "time": "17:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "DAZN SPORTS - AQ",
-        "FOX Deportes",
-        "FOX SOCCER+ HD",
-        "TAPMAD - AQ",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_1d58516fd28f/streams",
-      "startLocal": "2026-12-31 23:00",
-      "startLocalIso": "2026-12-31T23:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "23:00:00",
-      "endLocal": "2027-01-01 01:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "DAZN SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/txeqcabf8x/out/v1/92e464b8d85f4909a0fb036b4d6f09b1/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "ebba618c9afd4dc7939ea1e010f7e30a:a9dc79b0fa8a78b826796c59b3532159",
-            "kid": "ebba618c9afd4dc7939ea1e010f7e30a",
-            "key": "a9dc79b0fa8a78b826796c59b3532159",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FOX Deportes",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "kid": "d1a163914db8ffad2c3e94f979896a0d",
-            "key": "9728800a3959aafdd5b0bcfbf3768811",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "FOX SOCCER+ HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f",
-            "kid": "f8fdf8031d531408db74b2d53586a6c6",
-            "key": "a096cfe8d70581cbd649a0fb9e5c6c9f",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "TAPMAD - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel18.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.59/hls/J888A.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_c6f1061c206a",
       "category": "Basketball",
@@ -562,9 +385,13 @@
         "PlayZTV Live",
         "SPORTCAST - AQ",
         "HD SERVER",
+        "1 STREAM (EN)",
         "PLAYZTV Live [FHD]",
         "SERVER 1 HD",
-        "LOW QUALITY"
+        "LOW QUALITY",
+        "ESPN",
+        "SERVER 3",
+        "SERVER 4 EN"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_82119c16290f/streams",
@@ -640,6 +467,26 @@
         },
         {
           "index": 4,
+          "name": "1 STREAM (EN)",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-31/wsh-cbj_540p",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/wsh-cbj_540p in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 5,
           "name": "PLAYZTV Live [FHD]",
           "type": "embed",
           "scheme": 0,
@@ -659,7 +506,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/wsh-cbj in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "SERVER 1 HD",
           "type": "direct",
           "scheme": 0,
@@ -677,11 +524,10 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,
@@ -701,8 +547,67 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "ESPN",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://clappr.embedme.cfd/clappr/espn-401893038?source=2",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://clappr.embedme.cfd/clappr/espn-401893038?source=2 in a WebView (Resolver HTTP 403)"
+        },
+        {
+          "index": 9,
+          "name": "SERVER 3",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://sports4u.st/api/events/columbus-blue-jackets-vs-washington-capitals-2026-12-31/watch?lang=en",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://sports4u.st/api/events/columbus-blue-jackets-vs-washington-capitals-2026-12-31/watch?lang=en in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 10,
+          "name": "SERVER 4 EN",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://sports4u.st/api/embed/event/columbus-blue-jackets-vs-washington-capitals-2026-12-31?server=0&player=bitmovin",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://sports4u.st/api/embed/event/columbus-blue-jackets-vs-washington-capitals-2026-12-31?server=0&player=bitmovin in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -4586,59 +4491,6 @@
       ]
     },
     {
-      "id": "evt_534a88c35780-2",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Ligue 1",
-      "teamA": "Stade Brestois",
-      "teamB": "Olympique de Marseille",
-      "match": "Stade Brestois vs Olympique de Marseille",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1715/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1641/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTime": "2027-01-02T16:00:00.000Z",
-      "endTime": "2027-01-02T18:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T18:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "16:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_534a88c35780-2/streams",
-      "startLocal": "2027-01-02 22:00",
-      "startLocalIso": "2027-01-02T22:00:00",
-      "startLocalDate": "2027-01-02",
-      "startLocalTime": "22:00:00",
-      "endLocal": "2027-01-03 00:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U3RhZGUlMjBCcmVzdG9pcyUyMHZzJTIwT2x5bXBpcXVlJTIwZGUlMjBNYXJzZWlsbGU=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
       "id": "evt_ea14396964f6",
       "category": "Football",
       "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
@@ -5063,59 +4915,6 @@
       ]
     },
     {
-      "id": "evt_60c8611f1610",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Ligue 1",
-      "teamA": "Lorient",
-      "teamB": "AJ Auxerre",
-      "match": "Lorient vs AJ Auxerre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTime": "2027-01-02T20:00:00.000Z",
-      "endTime": "2027-01-02T22:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T22:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_60c8611f1610/streams",
-      "startLocal": "2027-01-03 02:00",
-      "startLocalIso": "2027-01-03T02:00:00",
-      "startLocalDate": "2027-01-03",
-      "startLocalTime": "02:00:00",
-      "endLocal": "2027-01-03 04:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TG9yaWVudCUyMHZzJTIwQUolMjBBdXhlcnJl",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
       "id": "evt_0324bbcff12b",
       "category": "Football",
       "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
@@ -5194,221 +4993,6 @@
       "streamNames": [],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_73620a75dea1/streams",
-      "startLocal": "2027-01-03 02:00",
-      "startLocalIso": "2027-01-03T02:00:00",
-      "startLocalDate": "2027-01-03",
-      "startLocalTime": "02:00:00",
-      "endLocal": "2027-01-03 04:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://webcast-origin.b-cdn.net/bcdn_token=YoKec62W3Pn22wHTbx4oyO4ex7_7cZ8EUY59YHNO72c&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798736528/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
-          "headers": {
-            "Referer": "https://slapstreams.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VG91bG91c2UlMjB2cyUyMEFuZ2Vycw==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_dc81aab708e9-2",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Ligue 1",
-      "teamA": "AS Monaco",
-      "teamB": "OGC Nice",
-      "match": "AS Monaco vs OGC Nice",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1653/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1661/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTime": "2027-01-02T20:00:00.000Z",
-      "endTime": "2027-01-02T22:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T22:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_dc81aab708e9-2/streams",
-      "startLocal": "2027-01-03 02:00",
-      "startLocalIso": "2027-01-03T02:00:00",
-      "startLocalDate": "2027-01-03",
-      "startLocalTime": "02:00:00",
-      "endLocal": "2027-01-03 04:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QVMlMjBNb25hY28lMjB2cyUyME9HQyUyME5pY2U=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_60c8611f1610-2",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Ligue 1",
-      "teamA": "Lorient",
-      "teamB": "AJ Auxerre",
-      "match": "Lorient vs AJ Auxerre",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1656/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1646/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTime": "2027-01-02T20:00:00.000Z",
-      "endTime": "2027-01-02T22:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T22:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_60c8611f1610-2/streams",
-      "startLocal": "2027-01-03 02:00",
-      "startLocalIso": "2027-01-03T02:00:00",
-      "startLocalDate": "2027-01-03",
-      "startLocalTime": "02:00:00",
-      "endLocal": "2027-01-03 04:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TG9yaWVudCUyMHZzJTIwQUolMjBBdXhlcnJl",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_0324bbcff12b-2",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Ligue 1",
-      "teamA": "Troyes",
-      "teamB": "Stade Rennais",
-      "match": "Troyes vs Stade Rennais",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1652/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1658/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTime": "2027-01-02T20:00:00.000Z",
-      "endTime": "2027-01-02T22:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T22:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_0324bbcff12b-2/streams",
-      "startLocal": "2027-01-03 02:00",
-      "startLocalIso": "2027-01-03T02:00:00",
-      "startLocalDate": "2027-01-03",
-      "startLocalTime": "02:00:00",
-      "endLocal": "2027-01-03 04:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VHJveWVzJTIwdnMlMjBTdGFkZSUyMFJlbm5haXM=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_73620a75dea1-2",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Ligue 1",
-      "teamA": "Toulouse",
-      "teamB": "Angers",
-      "match": "Toulouse vs Angers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/1681/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/1684/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",
-      "startTime": "2027-01-02T20:00:00.000Z",
-      "endTime": "2027-01-02T22:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T22:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_73620a75dea1-2/streams",
       "startLocal": "2027-01-03 02:00",
       "startLocalIso": "2027-01-03T02:00:00",
       "startLocalDate": "2027-01-03",

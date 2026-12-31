@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T09:40:25.736Z
+#EXT-X-UPDATED: 2026-12-31T09:45:27.252Z
 
 #EXTINF:-1 tvg-id="evt_b4d0032bf44b" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -162,8 +162,10 @@ https://playztv.pages.dev/sss/index.m3u8
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_58dc0864080b" tvg-name="[UPCOMING 2027-01-01 07:00] New Orleans Pelicans vs Los Angeles Lakers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-01 07:00] New Orleans Pelicans vs Los Angeles Lakers - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba7
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/65774651200491328_1_2125664094760981552/playlist.m3u8?sign=f5df983d3e0680d43a50e2306a67aa1a&t=1798682557|http-referer=https://sportslivenow.top/
+https://khala.futvivosk.com/global/nba7/mono.m3u8?token=8abd0fe038392cbbf325ab6d2332ca94ea7b329e-96-1798727413-1798673413|Referer=https://streamxhd1.com/live1.php?stream=nba7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_6e23185d5f1d" tvg-name="[UPCOMING 2027-01-01 07:00] Oklahoma City Thunder vs Miami Heat - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-01 07:00] Oklahoma City Thunder vs Miami Heat - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -186,8 +188,10 @@ https://khala.futvivosk.com/global/espn5/mono.m3u8?token=e2175b505755c2dbdda7578
 https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[UPCOMING 2027-01-01 08:00] Phoenix Suns vs New York Knicks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-01 08:00] Phoenix Suns vs New York Knicks - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba9
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-en.aisports.cc/moviebox/7559764431144996672_1_2294223625345553456/playlist.m3u8?sign=50c5aa7e3ccf2cfd29d86cc1b3e3214d&t=1798682560|http-referer=https://sportslivenow.top/
+https://khala.futvivosk.com/global/nba9/mono.m3u8?token=13276b2ec022ee1e298e41692ee16917089f281e-87-1798727414-1798673414|Referer=https://streamxhd1.com/live1.php?stream=nba9&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_fbf579369c56" tvg-name="[UPCOMING 2027-01-01 08:00] Dallas Stars vs New York Rangers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-01 08:00] Dallas Stars vs New York Rangers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

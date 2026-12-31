@@ -1,673 +1,17 @@
 {
-  "updatedAt": "2026-12-31T06:05:22.390Z",
+  "updatedAt": "2026-12-31T06:10:27.391Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 124,
+  "playlistEntries": 113,
   "counts": {
-    "total": 58,
-    "live": 7,
-    "upcoming": 51,
+    "total": 49,
+    "live": 0,
+    "upcoming": 49,
     "ended": 0,
     "unknown": 0
   },
-  "total": 58,
+  "total": 49,
   "events": [
-    {
-      "id": "evt_37a4554c443b",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "World Junior Ice Hockey Championships",
-      "teamA": "Norway U20",
-      "teamB": "Latvia U20",
-      "match": "Norway U20 vs Latvia U20",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/43406/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/39516/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-      "startTime": "2026-12-30T19:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-31T19:00:00.000Z",
-      "date": "30/12/2026",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS AQ",
-        "TSN SPORTS 5 AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_37a4554c443b/streams",
-      "startLocal": "2026-12-31 01:00",
-      "startLocalIso": "2026-12-31T01:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2027-01-01 01:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-            "kid": "14eeabf30c14b7fbf3008c03099ce011",
-            "key": "17d2ac8dbc5429bd70af3433aa12158d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "TSN SPORTS 5 AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-            "kid": "385ceb9714b75e0cef61254f80b31002",
-            "key": "18dce92a2891fee68d21ede5173230f8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_1c8ef3f9c66e",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "New York Islanders",
-      "teamB": "Washington Capitals",
-      "match": "New York Islanders vs Washington Capitals",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3703/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3691/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2026-12-30T21:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-31T21:00:00.000Z",
-      "date": "30/12/2026",
-      "time": "21:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SKY SPORTS MIX",
-        "SERVER 1 HD",
-        "PLAYZTV Live [FHD]",
-        "HD SERVER"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_1c8ef3f9c66e/streams",
-      "startLocal": "2026-12-31 03:00",
-      "startLocalIso": "2026-12-31T03:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "03:00:00",
-      "endLocal": "2027-01-01 03:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SKY SPORTS MIX",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-            "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-            "key": "a883237ef30932b731f71aa59a0805c0",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SERVER 1 HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63708/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-30/wsh-nyi",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-30/wsh-nyi in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 4,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://pl.playlist6.space/playlist/63708/simplefuturetower92/caxi",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_71ae6cc3fed7",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "World Junior Ice Hockey Championships",
-      "teamA": "Germany U20",
-      "teamB": "Slovakia U20",
-      "match": "Germany U20 vs Slovakia U20",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/43405/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/7961/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",
-      "startTime": "2026-12-30T22:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2026-12-31T22:30:00.000Z",
-      "date": "30/12/2026",
-      "time": "22:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN SPORTS AQ",
-        "TSN SPORTS 5 AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_71ae6cc3fed7/streams",
-      "startLocal": "2026-12-31 04:30",
-      "startLocalIso": "2026-12-31T04:30:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "04:30:00",
-      "endLocal": "2027-01-01 04:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN SPORTS AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-            "kid": "14eeabf30c14b7fbf3008c03099ce011",
-            "key": "17d2ac8dbc5429bd70af3433aa12158d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "TSN SPORTS 5 AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
-            "kid": "385ceb9714b75e0cef61254f80b31002",
-            "key": "18dce92a2891fee68d21ede5173230f8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_bca3498473b8",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "Florida Panthers",
-      "teamB": "Buffalo Sabres",
-      "match": "Florida Panthers vs Buffalo Sabres",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3678/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2026-12-31T00:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2027-01-01T00:00:00.000Z",
-      "date": "31/12/2026",
-      "time": "00:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_bca3498473b8/streams",
-      "startLocal": "2026-12-31 06:00",
-      "startLocalIso": "2026-12-31T06:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "06:00:00",
-      "endLocal": "2027-01-01 06:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RmxvcmlkYSUyMFBhbnRoZXJzJTIwdnMlMjBCdWZmYWxvJTIwU2FicmVz",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-30/buf-fla",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "tag": "----no---",
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-30/buf-fla in a WebView (Resolver response did not contain 'playback_url')"
-        }
-      ]
-    },
-    {
-      "id": "evt_ed94a3e9c9c8",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "Boston Bruins",
-      "teamB": "Edmonton Oilers",
-      "match": "Boston Bruins vs Edmonton Oilers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3677/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3686/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2026-12-31T00:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2027-01-01T00:30:00.000Z",
-      "date": "31/12/2026",
-      "time": "00:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PREMIER SPORTS - AQ",
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_ed94a3e9c9c8/streams",
-      "startLocal": "2026-12-31 06:30",
-      "startLocalIso": "2026-12-31T06:30:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "06:30:00",
-      "endLocal": "2027-01-01 06:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PREMIER SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
-            "kid": "1a5df53609ebc9857898c490f4724918",
-            "key": "77f62980d582ec541280796acf8b2d19",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": 0,
-          "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/97a88927-f13f-4f46-be5a-fe3c274d222a/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Qm9zdG9uJTIwQnJ1aW5zJTIwdnMlMjBFZG1vbnRvbiUyME9pbGVycw==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-30/edm-bos",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-30/edm-bos in a WebView (Resolver response did not contain 'playback_url')"
-        }
-      ]
-    },
-    {
-      "id": "evt_95aa5e13602f",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "Vancouver Canucks",
-      "teamB": "Seattle Kraken",
-      "match": "Vancouver Canucks vs Seattle Kraken",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3692/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/381707/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2026-12-31T02:30:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2027-01-01T02:30:00.000Z",
-      "date": "31/12/2026",
-      "time": "02:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_95aa5e13602f/streams",
-      "startLocal": "2026-12-31 08:30",
-      "startLocalIso": "2026-12-31T08:30:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "08:30:00",
-      "endLocal": "2027-01-01 08:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/9dcabbb9-9d4a-4bde-b2cf-10409d921ab0/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VmFuY291dmVyJTIwQ2FudWNrcyUyMHZzJTIwU2VhdHRsZSUyMEtyYWtlbg==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_e6b8b281aa61",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "Los Angeles Kings",
-      "teamB": "Toronto Maple Leafs",
-      "match": "Los Angeles Kings vs Toronto Maple Leafs",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3688/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3693/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2026-12-31T03:00:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2027-01-01T03:00:00.000Z",
-      "date": "31/12/2026",
-      "time": "03:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PREMIER SPORTS - AQ",
-        "PlayZ TV Live",
-        "PLAYZTV Live [FHD]"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_e6b8b281aa61/streams",
-      "startLocal": "2026-12-31 09:00",
-      "startLocalIso": "2026-12-31T09:00:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "09:00:00",
-      "endLocal": "2027-01-01 09:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PREMIER SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
-            "kid": "1444f4235529f183f0a5a486befe9cdb",
-            "key": "e5e3fec67a1bb3472a2089c8a0a2557f",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": 0,
-          "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/7fd4a1c2-91bd-4714-a420-2836d8e1b2d2/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TG9zJTIwQW5nZWxlcyUyMEtpbmdzJTIwdnMlMjBUb3JvbnRvJTIwTWFwbGUlMjBMZWFmcw==",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-30/tor-la",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-30/tor-la in a WebView (Resolver response did not contain 'playback_url')"
-        }
-      ]
-    },
     {
       "id": "evt_b4d0032bf44b",
       "category": "Cricket",
@@ -1076,59 +420,6 @@
       ]
     },
     {
-      "id": "evt_68e4d22bc1fa",
-      "category": "Cricket",
-      "categoryLogo": "https://cat-logo.pages.dev/cricket-white.png",
-      "eventName": "Big Bash League",
-      "teamA": "Adelaide Strikers",
-      "teamB": "Melbourne Stars",
-      "match": "Adelaide Strikers vs Melbourne Stars",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/187763/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/187762/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",
-      "startTime": "2026-12-31T08:15:00.000Z",
-      "endTime": null,
-      "openEnded": true,
-      "endTimeSource": "open-ended-estimate",
-      "estimatedEndTime": "2027-01-01T08:15:00.000Z",
-      "date": "31/12/2026",
-      "time": "08:15:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_68e4d22bc1fa/streams",
-      "startLocal": "2026-12-31 14:15",
-      "startLocalIso": "2026-12-31T14:15:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "14:15:00",
-      "endLocal": "2027-01-01 14:15",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QWRlbGFpZGUlMjBTdHJpa2VycyUyMHZzJTIwTWVsYm91cm5lJTIwU3RhcnM=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
       "id": "evt_6433fb95c97a",
       "category": "Football",
       "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
@@ -1235,59 +526,6 @@
       ]
     },
     {
-      "id": "evt_526083efd801",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al-Ettifaq",
-      "teamB": "Al-Fayha",
-      "match": "Al-Ettifaq vs Al-Fayha",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/34318/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168094/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2026-12-31T13:10:00.000Z",
-      "endTime": "2026-12-31T15:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-31T15:30:00.000Z",
-      "date": "31/12/2026",
-      "time": "13:10:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_526083efd801/streams",
-      "startLocal": "2026-12-31 19:10",
-      "startLocalIso": "2026-12-31T19:10:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "19:10:00",
-      "endLocal": "2026-12-31 21:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QWwtRXR0aWZhcSUyMHZzJTIwQWwtRmF5aGE=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
       "id": "evt_6ad164a27a51",
       "category": "Football",
       "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
@@ -1313,59 +551,6 @@
       "streamNames": [],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_6ad164a27a51/streams",
-      "startLocal": "2026-12-31 21:10",
-      "startLocalIso": "2026-12-31T21:10:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "21:10:00",
-      "endLocal": "2026-12-31 23:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QWwtS2hvbG9vZCUyMHZzJTIwQWwtSGF6ZW0=",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_ec3b97db2aed",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al-Kholood",
-      "teamB": "Al-Hazem",
-      "match": "Al-Kholood vs Al-Hazem",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2026-12-31T15:10:00.000Z",
-      "endTime": "2026-12-31T17:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-31T17:30:00.000Z",
-      "date": "31/12/2026",
-      "time": "15:10:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_ec3b97db2aed/streams",
       "startLocal": "2026-12-31 21:10",
       "startLocalIso": "2026-12-31T21:10:00",
       "startLocalDate": "2026-12-31",
@@ -3816,6 +3001,161 @@
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_ae6beacbba84",
+      "category": "WWE",
+      "categoryLogo": "https://static.wikia.nocookie.net/wweuniverse/images/f/f6/Wwelogo.png/revision/latest?cb=20101124080717",
+      "eventName": "AEW Dynamite",
+      "teamA": "DYNAMITE",
+      "teamB": "DYNAMITE",
+      "match": "DYNAMITE",
+      "teamAFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+      "teamBFlag": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+      "eventLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",
+      "startTime": "2027-01-07T01:00:00.000Z",
+      "endTime": "2027-01-07T03:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-07T03:00:00.000Z",
+      "date": "07/01/2027",
+      "time": "01:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS AQ",
+        "WWE LIVE FHD",
+        "FOX SPORTS ES AQ",
+        "EUROSPORT - AQ",
+        "AEW TV AQ"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_ae6beacbba84/streams",
+      "startLocal": "2027-01-07 07:00",
+      "startLocalIso": "2027-01-07T07:00:00",
+      "startLocalDate": "2027-01-07",
+      "startLocalTime": "07:00:00",
+      "endLocal": "2027-01-07 09:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "TSN SPORTS AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62",
+            "kid": "66e14add60c30be992503fa9a0ae5e20",
+            "key": "8c736ae52ce3cab1e918d5f9e8ed6c62",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "WWE LIVE FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "FOX SPORTS ES AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426",
+            "kid": "9f327d24c66fbd84e15ab5c9ead7c7a4",
+            "key": "83837185529c0c4048f81386c2d36426",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "EUROSPORT - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+            "kid": "12ed56d780abcfebcd23aa27e4ac5015",
+            "key": "6784567890abcfebcd23aa27e4ac2814",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": true,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "AEW TV AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d",
+            "kid": "90ea3ce17c88e287c41edc55f5d08073",
+            "key": "99542fa51629e7ece3f934388c0e954d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": true,
             "customUa": false
           },
           "playable": true

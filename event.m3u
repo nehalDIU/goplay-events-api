@@ -1,46 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T13:35:22.975Z
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - EUROSPORT EN AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - PTV SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - TEN SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - SandBrix - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - SandBrix - HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.55/hls/IBBB.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-31T13:40:26.043Z
 
 #EXTINF:-1 tvg-id="evt_da8a40122bb7" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls

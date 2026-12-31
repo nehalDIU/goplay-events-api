@@ -1,18 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T13:20:24.545Z
-
-#EXTINF:-1 tvg-id="evt_b4d0032bf44b" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://gateway33.vaughnsoft.net/vl/samm44.m3u8
-
-#EXTINF:-1 tvg-id="evt_b4d0032bf44b" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.209.196.22:84/feed1001/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_b4d0032bf44b" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
+#EXT-X-UPDATED: 2026-12-31T13:25:19.975Z
 
 #EXTINF:-1 tvg-id="evt_af3badf0198e" tvg-name="[LIVE] Adelaide Strikers vs Melbourne Stars - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Adelaide Strikers vs Melbourne Stars - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -54,12 +42,30 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/IBBB.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_b4d9ea07022c" tvg-name="[LIVE] Al-Ettifaq vs Al-Fayha - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Ettifaq vs Al-Fayha - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_da8a40122bb7" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://gateway33.vaughnsoft.net/vl/samm44.m3u8
+
+#EXTINF:-1 tvg-id="evt_da8a40122bb7" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_da8a40122bb7" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="evt_b4d9ea07022c" tvg-name="[LIVE] Al-Ettifaq vs Al-Fayha - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Ettifaq vs Al-Fayha - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/F777AAAQAQQQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_b4d9ea07022c" tvg-name="[LIVE] Al-Ettifaq vs Al-Fayha - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Ettifaq vs Al-Fayha - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel15.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2026-12-31 21:10] Al-Kholood vs Al-Hazem - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

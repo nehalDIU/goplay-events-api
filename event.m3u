@@ -1,32 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T21:05:21.928Z
-
-#EXTINF:-1 tvg-id="evt_ed9f2808d2e5" tvg-name="[LIVE] Latvia U20 vs Switzerland U20 - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_ed9f2808d2e5" tvg-name="[LIVE] Latvia U20 vs Switzerland U20 - TSN 4 SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Switzerland U20 - TSN 4 SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_ed9f2808d2e5" tvg-name="[LIVE] Latvia U20 vs Switzerland U20 - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Switzerland U20 - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.55/hls/J888AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_ed9f2808d2e5" tvg-name="[LIVE] Latvia U20 vs Switzerland U20 - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Latvia U20 vs Switzerland U20 - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63748/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2026-12-31T21:10:26.002Z
 
 #EXTINF:-1 tvg-id="evt_be2d5fe5a0ee" tvg-name="[LIVE] UCLA Bruins vs Southern Methodist Mustangs - PARAMOUNT+ FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] UCLA Bruins vs Southern Methodist Mustangs - PARAMOUNT+ FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -330,6 +304,14 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 #EXTINF:-1 tvg-id="evt_62ebe98babdc" tvg-name="[LIVE] Minnesota Timberwolves vs Denver Nuggets - NBALP1| PRIME VIDEO" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Minnesota Timberwolves vs Denver Nuggets - NBALP1| PRIME VIDEO
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://digitalstream.nba.com/s/q/iq__3n9KDsBYG1sW9fT6ATNENbRiajGW/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 tvg-id="evt_62ebe98babdc" tvg-name="[LIVE] Minnesota Timberwolves vs Denver Nuggets - NBALP1| Nuggets (English)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Minnesota Timberwolves vs Denver Nuggets - NBALP1| Nuggets (English)
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://digitalstream.nba.com/s/q/iq__3tQj7Rc988anBZuDiqohppevuCSE/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 tvg-id="evt_62ebe98babdc" tvg-name="[LIVE] Minnesota Timberwolves vs Denver Nuggets - NBALP1| Timberwolves" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Minnesota Timberwolves vs Denver Nuggets - NBALP1| Timberwolves
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://digitalstream.nba.com/s/q/iq__YbTMdJxuAVDfa9QZou1i2qbyTLE/rep/playout/default/hls-clear/playlist.m3u8
 
 #EXTINF:-1 tvg-id="evt_62ebe98babdc" tvg-name="[LIVE] Minnesota Timberwolves vs Denver Nuggets - SPORTCAST - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Minnesota Timberwolves vs Denver Nuggets - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

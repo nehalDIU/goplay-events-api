@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:00:41.264Z",
+  "updatedAt": "2026-12-31T19:02:37.173Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 175,
@@ -660,7 +660,7 @@
         "PlayZTV Live",
         "SPORTCAST - AQ",
         "HD SERVER",
-        "PLAYZTV Live [FHD]"
+        "ESPN FHD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_75d38ee7c803/streams",
@@ -736,23 +736,23 @@
         },
         {
           "index": 4,
-          "name": "PLAYZTV Live [FHD]",
+          "name": "ESPN FHD",
           "type": "embed",
           "scheme": 0,
           "resolverType": "embed",
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-31/pit-ott",
-          "resolverKey": null,
-          "resolverMethod": null,
+          "resolverUrl": "https://streamer.st/embed/nhl/2026-12-31/pit-ott?player=bitmovin",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
           "flags": {
             "hasHeader": false,
             "hasVpnDetection": false,
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/pit-ott in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/pit-ott?player=bitmovin in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },

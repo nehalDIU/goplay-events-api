@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:20:21.583Z",
+  "updatedAt": "2026-12-31T23:25:17.556Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 163,
@@ -867,10 +867,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=c41f8b4edbd5ec34826791bbbf17242613be8a42-f1-1798794013-1798740013",
+          "url": "http://193.47.62.59/hls/OPPPAAA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TmV3JTIwT3JsZWFucyUyMFBlbGljYW5zJTIwdnMlMjBMb3MlMjBBbmdlbGVzJTIwTGFrZXJz",
@@ -947,10 +948,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=d05877770be169159bb8032a9f0453e47a2d2276-f2-1798794013-1798740013",
+          "url": "http://193.47.62.44/hls/OPPPAA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=T2tsYWhvbWElMjBDaXR5JTIwVGh1bmRlciUyMHZzJTIwTWlhbWklMjBIZWF0",
@@ -1052,8 +1054,12 @@
           "type": "sp",
           "scheme": 0,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live-ng.kinescopecdn.net/1e94c7a3-c51e-4a73-a274-829b48db16ef/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q2FsZ2FyeSUyMEZsYW1lcyUyMHZzJTIwV2lubmlwZWclMjBKZXRz",
           "resolverKey": null,
@@ -1303,10 +1309,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=b1fef5c2c035786ab2c1bc0584b3a2e52502fd9f-80-1798794014-1798740014",
+          "url": "http://193.47.62.41/hls/OPPPA.m3u8",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGhvZW5peCUyMFN1bnMlMjB2cyUyME5ldyUyMFlvcmslMjBLbmlja3M=",
@@ -1362,8 +1369,12 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RGFsbGFzJTIwU3RhcnMlMjB2cyUyME5ldyUyMFlvcmslMjBSYW5nZXJz",
           "resolverKey": null,
@@ -4428,10 +4439,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://webcast-origin.b-cdn.net/bcdn_token=HX0Ei1eCqBcpBVYasJ474xNLJUqmmwvrolFYGGGkKAM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe%2F&expires=1798749128/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHUYYNXvyblTyK3-UKHJFWe/104.m3u8",
+          "url": "https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8",
           "headers": {
-            "Referer": "https://slapstreams.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VG91bG91c2UlMjB2cyUyMEFuZ2Vycw==",

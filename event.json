@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:20:25.357Z",
+  "updatedAt": "2026-12-31T19:25:37.056Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 168,
@@ -387,7 +387,6 @@
         "HD SERVER",
         "1 STREAM (EN)",
         "PLAYZTV Live [FHD]",
-        "SERVER 1 HD",
         "LOW QUALITY",
         "ESPN",
         "SERVER 3",
@@ -404,11 +403,13 @@
         {
           "index": 1,
           "name": "PlayZTV Live",
-          "type": "unknown",
+          "type": "direct",
           "scheme": 0,
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63757/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -418,8 +419,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
+          "playable": true
         },
         {
           "index": 2,
@@ -507,27 +507,6 @@
         },
         {
           "index": 6,
-          "name": "SERVER 1 HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63757/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,
@@ -550,7 +529,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 7,
           "name": "ESPN",
           "type": "embed",
           "scheme": 0,
@@ -570,7 +549,7 @@
           "error": "Embed page could not be extracted server-side; open https://clappr.embedme.cfd/clappr/espn-401893038?source=2 in a WebView (Resolver HTTP 403)"
         },
         {
-          "index": 9,
+          "index": 8,
           "name": "SERVER 3",
           "type": "embed",
           "scheme": 0,
@@ -590,7 +569,7 @@
           "error": "Embed page could not be extracted server-side; open https://sports4u.st/api/events/columbus-blue-jackets-vs-washington-capitals-2026-12-31/watch?lang=en in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 10,
+          "index": 9,
           "name": "SERVER 4 EN",
           "type": "embed",
           "scheme": 0,

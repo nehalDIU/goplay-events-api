@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T19:05:22.301Z
+#EXT-X-UPDATED: 2026-12-31T19:10:42.993Z
 
 #EXTINF:-1 tvg-id="evt_1d58516fd28f" tvg-name="[LIVE] Al-Ittihad vs Al-Taawoun - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad vs Al-Taawoun - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -40,6 +40,12 @@ http://193.47.62.59/hls/J888A.m3u8|Referer=http://www.fawanews.sc/&Origin=http:/
 #EXTINF:-1 tvg-id="evt_c6f1061c206a" tvg-name="[LIVE] Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://digitalstream.nba.com/s/q/iq__2EeJXQDsoBsNoYDjguXdSBck1uRT/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 tvg-id="evt_c6f1061c206a" tvg-name="[LIVE] Charlotte Hornets vs San Antonio Spurs - SPORTNET" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Charlotte Hornets vs San Antonio Spurs - SPORTNET
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=439172e8c77933a0419c25c30848da9c:784238a05f3a7272212098507fa23cec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/teuqbscmzh/out/v1/219c180ddff04005b8d6acdba2583398/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_c6f1061c206a" tvg-name="[LIVE] Charlotte Hornets vs San Antonio Spurs - HORNETS CAM. FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Charlotte Hornets vs San Antonio Spurs - HORNETS CAM. FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls

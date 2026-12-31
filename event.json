@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:25:40.900Z",
+  "updatedAt": "2026-12-31T18:30:49.176Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 166,
@@ -578,8 +578,10 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63762/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=T3R0YXdhJTIwU2VuYXRvcnMlMjB2cyUyMFBpdHRzYnVyZ2glMjBQZW5ndWlucw==",
           "resolverKey": null,
@@ -631,8 +633,10 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63759/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBDYXJvbGluYSUyMEh1cnJpY2FuZXM=",
           "resolverKey": null,
@@ -684,8 +688,10 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://chatgpt.hereisman.net/playlist/63754/load-playlist",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Agent=Mozilla/5.0+(Windows+NT+10.0;+Win64;+x64;+rv:146.0)+Gecko/20100101+Firefox/146.0"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VGFtcGElMjBCYXklMjBMaWdodG5pbmclMjB2cyUyME1vbnRyJUMzJUE5YWwlMjBDYW5hZGllbnM=",
           "resolverKey": null,

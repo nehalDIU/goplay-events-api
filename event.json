@@ -1,97 +1,17 @@
 {
-  "updatedAt": "2026-12-31T17:25:17.676Z",
+  "updatedAt": "2026-12-31T17:30:34.330Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 158,
   "counts": {
-    "total": 97,
-    "live": 2,
+    "total": 96,
+    "live": 1,
     "upcoming": 95,
     "ended": 0,
     "unknown": 0
   },
-  "total": 97,
+  "total": 96,
   "events": [
-    {
-      "id": "evt_6ad164a27a51",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al-Kholood",
-      "teamB": "Al-Hazem",
-      "match": "Al-Kholood vs Al-Hazem",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/269199/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168086/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2026-12-31T15:10:00.000Z",
-      "endTime": "2026-12-31T17:30:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2026-12-31T17:30:00.000Z",
-      "date": "31/12/2026",
-      "time": "15:10:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "HD STREAM [BK["
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_6ad164a27a51/streams",
-      "startLocal": "2026-12-31 21:10",
-      "startLocalIso": "2026-12-31T21:10:00",
-      "startLocalDate": "2026-12-31",
-      "startLocalTime": "21:10:00",
-      "endLocal": "2026-12-31 23:30",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "HD STREAM [BK[",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live2.zktsva.app/live/304565.m3u8",
-          "headers": {
-            "Referer": "https://gavang33.live",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_1d58516fd28f",
       "category": "Football",

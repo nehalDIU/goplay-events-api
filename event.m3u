@@ -1,17 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T17:25:17.676Z
-
-#EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[LIVE] Al-Kholood vs Al-Hazem - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Kholood vs Al-Hazem - HD SERVER
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live1080.nyxelledgepipeline.com/live/channel2.m3u8?|Referer=https://xlz.domainkqt.cc/
-
-#EXTINF:-1 tvg-id="evt_6ad164a27a51" tvg-name="[LIVE] Al-Kholood vs Al-Hazem - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Kholood vs Al-Hazem - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live2.zktsva.app/live/304565.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXT-X-UPDATED: 2026-12-31T17:30:34.330Z
 
 #EXTINF:-1 tvg-id="evt_1d58516fd28f" tvg-name="[LIVE] Al-Ittihad vs Al-Taawoun - FOX Deportes" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Ittihad vs Al-Taawoun - FOX Deportes
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

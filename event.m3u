@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T08:35:26.273Z
+#EXT-X-UPDATED: 2026-12-31T08:40:22.849Z
 
 #EXTINF:-1 tvg-id="evt_b4d0032bf44b" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -234,6 +234,14 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://99.envivos85x.beer:443/disney4/mono.m3u8?token=3855f591c950f42a7ae5dc2531a8337a7188a90f-d8-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_29d99a446195" tvg-name="[UPCOMING 2027-01-02 19:00] Rayo Vallecano vs Atlético Madrid - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 19:00] Rayo Vallecano vs Atlético Madrid - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_c84fd517d2b8" tvg-name="[UPCOMING 2027-01-02 19:00] Eibar vs Real Sociedad B - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 19:00] Eibar vs Real Sociedad B - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_1bd29bb7d751" tvg-name="[UPCOMING 2027-01-02 20:00] Fiorentina vs Lazio - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 20:00] Fiorentina vs Lazio - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -272,6 +280,14 @@ https://99.envivos85x.beer:443/disney1/mono.m3u8?token=b97b8ee1a924b087753a4af1b
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://99.envivos85x.beer:443/disney4/mono.m3u8?token=3855f591c950f42a7ae5dc2531a8337a7188a90f-d8-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_ced2c5a1e762" tvg-name="[UPCOMING 2027-01-02 21:15] Levante UD vs Valencia - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:15] Levante UD vs Valencia - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_9d8256e6a0ac" tvg-name="[UPCOMING 2027-01-02 21:15] Girona FC vs CE Sabadell - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:15] Girona FC vs CE Sabadell - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_534a88c35780" tvg-name="[UPCOMING 2027-01-02 22:00] Stade Brestois vs Olympique de Marseille - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 22:00] Stade Brestois vs Olympique de Marseille - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -284,6 +300,14 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_3fc9b54ad701" tvg-name="[UPCOMING 2027-01-02 23:30] Real Sociedad vs Osasuna - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 23:30] Real Sociedad vs Osasuna - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_0856c81f7cba" tvg-name="[UPCOMING 2027-01-02 23:30] Real Valladolid vs Burgos Club de Fútbol - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 23:30] Real Valladolid vs Burgos Club de Fútbol - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_d29ca7b4efa8" tvg-name="[UPCOMING 2027-01-02 23:30] Bournemouth vs Aston Villa - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 23:30] Bournemouth vs Aston Villa - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
@@ -291,6 +315,14 @@ https://playztv.pages.dev/sss/index.m3u8
 https://99.envivos85x.beer:443/disney2/mono.m3u8?token=55f56642d0bd585bad285603e553c67ffd357d07-5d-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_26c2aa05265e" tvg-name="[UPCOMING 2027-01-03 01:45] Monza vs AC Milan - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-03 01:45] Monza vs AC Milan - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_7f074cb4b2c4" tvg-name="[UPCOMING 2027-01-03 02:00] Espanyol vs FC Barcelona - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-03 02:00] Espanyol vs FC Barcelona - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_162916df5d78" tvg-name="[UPCOMING 2027-01-03 02:00] Granada vs Almería - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-03 02:00] Granada vs Almería - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

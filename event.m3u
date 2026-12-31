@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T08:25:22.417Z
+#EXT-X-UPDATED: 2026-12-31T08:30:34.983Z
 
 #EXTINF:-1 tvg-id="evt_b4d0032bf44b" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -113,7 +113,7 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_dea3772132e1" tvg-name="[UPCOMING 2027-01-01 18:30] Millwall vs Wolverhampton - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 18:30] Millwall vs Wolverhampton - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_1dcd6eeecc78" tvg-name="[UPCOMING 2027-01-01 18:30] Millwall vs Wolverhampton - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 18:30] Millwall vs Wolverhampton - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -188,7 +188,7 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
-#EXTINF:-1 tvg-id="evt_8f41c1fe4537" tvg-name="[UPCOMING 2027-01-02 02:00] Leeds United vs Everton - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 02:00] Leeds United vs Everton - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[UPCOMING 2027-01-02 02:00] Leeds United vs Everton - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 02:00] Leeds United vs Everton - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -223,6 +223,48 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTINF:-1 tvg-id="evt_12a779236826" tvg-name="[UPCOMING 2027-01-02 10:00] Wellington Phoenix vs Newcastle Jets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 10:00] Wellington Phoenix vs Newcastle Jets - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_037ee4f982c1" tvg-name="[UPCOMING 2027-01-02 18:30] Brighton & Hove Albion vs Manchester United - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 18:30] Brighton & Hove Albion vs Manchester United - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney4
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney4/mono.m3u8?token=3855f591c950f42a7ae5dc2531a8337a7188a90f-d8-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[UPCOMING 2027-01-02 21:00] Liverpool FC vs Coventry City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Liverpool FC vs Coventry City - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney1/mono.m3u8?token=b97b8ee1a924b087753a4af1b89e8eae5a84b789-a2-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_28d1f075ed08" tvg-name="[UPCOMING 2027-01-02 21:00] Nottingham Forest vs Fulham - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Nottingham Forest vs Fulham - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney5
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney5/mono.m3u8?token=31a33438497bffd9d2e365eaa933fdfd5e8cc926-a9-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[UPCOMING 2027-01-02 21:00] Arsenal vs Ipswich Town - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Arsenal vs Ipswich Town - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney3
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney3/mono.m3u8?token=3d4f88e180b7821349161ddf67ac8c468a4bfb08-f5-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_fe5922c04e2e" tvg-name="[UPCOMING 2027-01-02 21:00] Brentford vs Crystal Palace - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Brentford vs Crystal Palace - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney1/mono.m3u8?token=b97b8ee1a924b087753a4af1b89e8eae5a84b789-a2-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_ef851f8b1a56" tvg-name="[UPCOMING 2027-01-02 21:00] Sunderland vs Hull City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Sunderland vs Hull City - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney4
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney4/mono.m3u8?token=3855f591c950f42a7ae5dc2531a8337a7188a90f-d8-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d29ca7b4efa8" tvg-name="[UPCOMING 2027-01-02 23:30] Bournemouth vs Aston Villa - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 23:30] Bournemouth vs Aston Villa - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://99.envivos85x.beer:443/disney2/mono.m3u8?token=55f56642d0bd585bad285603e553c67ffd357d07-5d-1798692304-1798674304|Referer=https://stream85x.sbs/global1.php?channel=disney2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_36c631f04736" tvg-name="[UPCOMING 2027-01-03 07:00] COLLISION - FOX SPORTS ES AQ" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10" group-title="Live Events - WWE", [UPCOMING 2027-01-03 07:00] COLLISION - FOX SPORTS ES AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0

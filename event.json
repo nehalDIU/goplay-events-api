@@ -1,17 +1,174 @@
 {
-  "updatedAt": "2026-12-31T19:35:18.536Z",
+  "updatedAt": "2026-12-31T19:40:23.169Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 168,
+  "playlistEntries": 183,
   "counts": {
-    "total": 90,
-    "live": 6,
-    "upcoming": 84,
+    "total": 95,
+    "live": 8,
+    "upcoming": 87,
     "ended": 0,
     "unknown": 0
   },
-  "total": 90,
+  "total": 95,
   "events": [
+    {
+      "id": "evt_22da8bd6132d",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "Nebraska Cornhuskers",
+      "teamB": "Florida Gators",
+      "match": "Nebraska Cornhuskers vs Florida Gators",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4282/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/47359/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2026-12-31T17:00:00.000Z",
+      "endTime": "2026-12-31T20:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-31T20:30:00.000Z",
+      "date": "31/12/2026",
+      "time": "17:00:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "ESPN SPORTS HD",
+        "ESPN DEPORTES HD",
+        "SERVER 1 HD",
+        "SERVER 2 HD",
+        "LOW QUALITY"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_22da8bd6132d/streams",
+      "startLocal": "2026-12-31 23:00",
+      "startLocalIso": "2026-12-31T23:00:00",
+      "startLocalDate": "2026-12-31",
+      "startLocalTime": "23:00:00",
+      "endLocal": "2027-01-01 02:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "ESPN SPORTS HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11",
+            "kid": "64298075107c9dba8cef67bff7e76e2e",
+            "key": "087d3e03b2e5647230078b6dcf078a11",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "ESPN DEPORTES HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+            "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63750/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "SERVER 2 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63751/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/J888.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
     {
       "id": "evt_c6f1061c206a",
       "category": "Basketball",
@@ -344,6 +501,136 @@
           "url": "https://chatgpt.hereisman.net/playlist/63748/load-playlist",
           "headers": {
             "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_be2d5fe5a0ee",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "UCLA Bruins",
+      "teamB": "Southern Methodist Mustangs",
+      "match": "UCLA Bruins vs Southern Methodist Mustangs",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4313/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4305/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2026-12-31T19:00:00.000Z",
+      "endTime": "2026-12-31T22:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2026-12-31T22:30:00.000Z",
+      "date": "31/12/2026",
+      "time": "19:00:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PARAMOUNT+ FHD",
+        "SERVER 1 HD",
+        "SERVER 2 HD",
+        "LOW QUALITY"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_be2d5fe5a0ee/streams",
+      "startLocal": "2027-01-01 01:00",
+      "startLocalIso": "2027-01-01T01:00:00",
+      "startLocalDate": "2027-01-01",
+      "startLocalTime": "01:00:00",
+      "endLocal": "2027-01-01 04:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PARAMOUNT+ FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/kjgpdv795c/out/v1/4d874e2617bb481e94d0564d2c7da15a/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "197425a6bf11de68dcd9c25082194ba0:0798c911666c2352d1c05305c0909002",
+            "kid": "197425a6bf11de68dcd9c25082194ba0",
+            "key": "0798c911666c2352d1c05305c0909002",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63764/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SERVER 2 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63763/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.55/hls/5UUUA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,
@@ -745,8 +1032,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "SKY SPORT",
-        "SPORTCAST - AQ",
         "SKY SPORT MIX",
+        "SPORTCAST - AQ",
         "PlayZTV Live",
         "HD SERVER",
         "PLAYZTV Live [FHD]",
@@ -789,29 +1076,6 @@
         },
         {
           "index": 2,
-          "name": "SPORTCAST - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live-ng.kinescopecdn.net/5a08031f-075a-4f77-b2eb-25d20df59b19/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
           "name": "SKY SPORT MIX",
           "type": "direct",
           "scheme": 0,
@@ -826,6 +1090,29 @@
             "key": "a883237ef30932b731f71aa59a0805c0",
             "type": "clearkey"
           },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SPORTCAST - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live-ng.kinescopecdn.net/5a08031f-075a-4f77-b2eb-25d20df59b19/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
@@ -1454,8 +1741,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS - AQ",
+        "TSN SPORTS - AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_701c314ecd8e/streams",
       "startLocal": "2027-01-01 02:30",
@@ -1466,18 +1756,130 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "http://193.47.62.55/hls/5UUU.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "name": "TSN SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+            "kid": "d3250252765347a0c2603c6cb4869f8c",
+            "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RmlubGFuZCUyMFUyMCUyMHZzJTIwU2xvdmFraWElMjBVMjA=",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "TSN SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+            "kid": "385ceb9714b75e0cef61254f80b31002",
+            "key": "18dce92a2891fee68d21ede5173230f8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_006a559dcdc4",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "Ole Miss Rebels",
+      "teamB": "USC Trojans",
+      "match": "Ole Miss Rebels vs USC Trojans",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2026-12-31T20:45:00.000Z",
+      "endTime": "2027-01-01T00:15:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-01T00:15:00.000Z",
+      "date": "31/12/2026",
+      "time": "20:45:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "ESPN SPORTS HD",
+        "ESPN DEPORTES HD"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_006a559dcdc4/streams",
+      "startLocal": "2027-01-01 02:45",
+      "startLocalIso": "2027-01-01T02:45:00",
+      "startLocalDate": "2027-01-01",
+      "startLocalTime": "02:45:00",
+      "endLocal": "2027-01-01 06:15",
+      "streams": [
+        {
+          "index": 1,
+          "name": "ESPN SPORTS HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11",
+            "kid": "64298075107c9dba8cef67bff7e76e2e",
+            "key": "087d3e03b2e5647230078b6dcf078a11",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "ESPN DEPORTES HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
+            "kid": "65cb9621899ef1b3815e01f9d441aa9f",
+            "key": "a4fa4d7cb0525057990cd5a34802b0e7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1677,8 +2079,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS - AQ",
+        "TSN SPORTS - AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_d55d6cf38e62/streams",
       "startLocal": "2027-01-01 05:00",
@@ -1689,14 +2094,105 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "TSN SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q3plY2hpYSUyMFUyMCUyMHZzJTIwQ2FuYWRhJTIwVTIw",
+          "drm": {
+            "raw": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+            "kid": "abc5b2883121012850ebda05b528c5ec",
+            "key": "e5250924f4b738905f7163a0134587a7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "TSN SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+            "kid": "14eeabf30c14b7fbf3008c03099ce011",
+            "key": "17d2ac8dbc5429bd70af3433aa12158d",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_635f604ab8d6",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "Missouri Tigers",
+      "teamB": "Baylor Bears",
+      "match": "Missouri Tigers vs Baylor Bears",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4314/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4359/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2027-01-01T00:30:00.000Z",
+      "endTime": "2027-01-01T04:00:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-01T04:00:00.000Z",
+      "date": "01/01/2027",
+      "time": "00:30:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "ESPN SPORTS HD"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_635f604ab8d6/streams",
+      "startLocal": "2027-01-01 06:30",
+      "startLocalIso": "2027-01-01T06:30:00",
+      "startLocalDate": "2027-01-01",
+      "startLocalTime": "06:30:00",
+      "endLocal": "2027-01-01 10:00",
+      "streams": [
+        {
+          "index": 1,
+          "name": "ESPN SPORTS HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11",
+            "kid": "64298075107c9dba8cef67bff7e76e2e",
+            "key": "087d3e03b2e5647230078b6dcf078a11",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1951,8 +2447,10 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "TSN SPORTS - AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_a72d9fa76ee1/streams",
       "startLocal": "2027-01-01 07:30",
@@ -1963,14 +2461,19 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "name": "TSN SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
           "headers": {},
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VVNBJTIwVTIwJTIwdnMlMjBTd2VkZW4lMjBVMjA=",
+          "drm": {
+            "raw": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
+            "kid": "85b277daf5aae05833fe43a68f587968",
+            "key": "d52d7e9bc0bcd98787efd547ac91eca0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -3316,6 +3819,59 @@
           "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QWwtTmFzc3IlMjB2cyUyMEFsLUhpbGFs",
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_0b38caf2d2f5",
+      "category": "American football",
+      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
+      "eventName": "NCAA Division FBS",
+      "teamA": "Notre Dame Fighting Irish",
+      "teamB": "Iowa Hawkeyes",
+      "match": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/4372/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/4322/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+      "startTime": "2027-01-01T17:00:00.000Z",
+      "endTime": "2027-01-01T20:30:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-01T20:30:00.000Z",
+      "date": "01/01/2027",
+      "time": "17:00:00",
+      "status": "upcoming",
+      "isLive": false,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": null,
+      "streamNames": [],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_0b38caf2d2f5/streams",
+      "startLocal": "2027-01-01 23:00",
+      "startLocalIso": "2027-01-01T23:00:00",
+      "startLocalDate": "2027-01-01",
+      "startLocalTime": "23:00:00",
+      "endLocal": "2027-01-02 02:30",
+      "streams": [
+        {
+          "index": 1,
+          "name": "PlayZ TV Live",
+          "type": "sp",
+          "scheme": null,
+          "resolverType": "sp",
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Tm90cmUlMjBEYW1lJTIwRmlnaHRpbmclMjBJcmlzaCUyMHZzJTIwSW93YSUyMEhhd2tleWVz",
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

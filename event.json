@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T19:02:37.173Z",
+  "updatedAt": "2026-12-31T19:05:22.301Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 175,
+  "playlistEntries": 179,
   "counts": {
     "total": 97,
     "live": 7,
@@ -537,7 +537,9 @@
         "PlayZTV Live",
         "SPORTCAST - AQ",
         "HD SERVER",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SERVER 1 HD",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_82119c16290f/streams",
@@ -630,6 +632,52 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/wsh-cbj in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 5,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63757/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
+        },
+        {
+          "index": 6,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live-ng.kinescopecdn.net/7b808676-7b2d-47aa-8a93-a5c724ecceb3/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },
@@ -657,10 +705,13 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "TSN SPORTS FHD",
         "PlayZTV Live",
         "SPORTCAST - AQ",
         "HD SERVER",
-        "ESPN FHD"
+        "ESPN FHD",
+        "SERVER 1 HD",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_75d38ee7c803/streams",
@@ -672,6 +723,32 @@
       "streams": [
         {
           "index": 1,
+          "name": "TSN SPORTS FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+            "kid": "385ceb9714b75e0cef61254f80b31002",
+            "key": "18dce92a2891fee68d21ede5173230f8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -691,7 +768,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SPORTCAST - AQ",
           "type": "direct",
           "scheme": 0,
@@ -714,7 +791,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -735,7 +812,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "ESPN FHD",
           "type": "embed",
           "scheme": 0,
@@ -753,6 +830,50 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/pit-ott?player=bitmovin in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 6,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63762/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live-ng.kinescopecdn.net/ab58df5f-bf33-4b23-8d72-4e152aee7cfb/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -785,7 +906,9 @@
         "SKY SPORT MIX",
         "PlayZTV Live",
         "HD SERVER",
-        "PLAYZTV Live [FHD]"
+        "PLAYZTV Live [FHD]",
+        "SERVER 1 HD",
+        "LOW QUALITY"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_aabab53a74cb/streams",
@@ -930,6 +1053,50 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2026-12-31/car-det in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 7,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63759/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live-ng.kinescopecdn.net/5a08031f-075a-4f77-b2eb-25d20df59b19/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -962,6 +1129,8 @@
         "SPORTCAST - AQ",
         "HD SERVER",
         "PLAYZTV Live [FHD]",
+        "SERVER 1 HD",
+        "LOW QUALITY",
         "SERVER 1 HD",
         "LOW QUALITY"
       ],
@@ -1104,6 +1273,50 @@
         },
         {
           "index": 7,
+          "name": "LOW QUALITY",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live-ng.kinescopecdn.net/eeaf663d-1337-425a-8802-bf12ef1efd1a/master.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "SERVER 1 HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://chatgpt.hereisman.net/playlist/63754/load-playlist-multi?&.m3u8",
+          "headers": {
+            "Referer": "https://gooz.aapmains.net"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 9,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,

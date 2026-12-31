@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2026-12-31T00:05:25.361Z
+#EXT-X-UPDATED: 2026-12-31T00:10:30.179Z
 
 #EXTINF:-1 tvg-id="evt_37a4554c443b" tvg-name="[LIVE] Norway U20 vs Latvia U20 - TSN SPORTS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] Norway U20 vs Latvia U20 - TSN SPORTS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -94,9 +94,9 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=30000017986
 
 #EXTINF:-1 tvg-id="evt_e85609bbbb34" tvg-name="[UPCOMING 2026-12-31 06:30] Utah Utes vs Miami Hurricanes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2026-12-31 06:30] Utah Utes vs Miami Hurricanes - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn4
+#EXTVLCOPT:http-referrer=https://sportsbite.org
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://khala.futvivosk.com/global/espn4/index.m3u8?token=12fa9cf46b9182f34f22651e80aaf0be34caef99-03-1798704033-1798650033|Referer=https://streamxhd1.com/live1.php?stream=espn4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://sportsbite.org/selfhost/cdn/s-e901bae250c62822186a.m3u8?cdn=1|Referer=https://sportsbite.org&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ed94a3e9c9c8" tvg-name="[UPCOMING 2026-12-31 06:30] Boston Bruins vs Edmonton Oilers - PREMIER SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2026-12-31 06:30] Boston Bruins vs Edmonton Oilers - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

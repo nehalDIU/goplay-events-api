@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:20:20.526Z",
+  "updatedAt": "2027-01-01T12:25:17.440Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 160,
@@ -538,7 +538,7 @@
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/darts/2026-12-30/world-championships-day-17-evening-session",
+          "resolverUrl": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session",
           "resolverKey": "playback_url",
           "resolverMethod": "GET",
           "flags": {
@@ -547,7 +547,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2026-12-30/world-championships-day-17-evening-session in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
           "index": 4,

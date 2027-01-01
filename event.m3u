@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T19:50:24.702Z
+#EXT-X-UPDATED: 2027-01-01T19:55:17.473Z
 
 #EXTINF:-1 tvg-id="evt_da1a1f73b640" tvg-name="[LIVE] Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -74,6 +74,11 @@ https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63828/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
 
+#EXTINF:-1 tvg-id="evt_99faa2bd05e0" tvg-name="[UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - PlayZTV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - PlayZTV Live
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
 #EXTINF:-1 tvg-id="evt_99faa2bd05e0" tvg-name="[UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - SPORTCAST - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -85,6 +90,11 @@ https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://chatgpt.hereisman.net/playlist/63835/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_99faa2bd05e0" tvg-name="[UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - SERVER 2 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
 
 #EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[UPCOMING 2027-01-02 02:00] Leeds United vs Everton - FUBO SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 02:00] Leeds United vs Everton - FUBO SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -117,6 +127,12 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
+
+#EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[UPCOMING 2027-01-02 02:00] Leeds United vs Everton - STAN SPORTS AQ (AUS)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 02:00] Leeds United vs Everton - STAN SPORTS AQ (AUS)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1d0bb1e36c033b4482346548985ddd6c:11859f485dbfde528ec353038e4064d9
+https://fastlylive.stan.video/out/v1/live/live-8669569B/CENCxHD/timeline.mpd|common-access-token=d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b380842061a6b38013a0750ddb6bbea215940c891609d909fa476fd190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363639353639422f43454e437848443a0001117000582074a9b31bc168cc80e356c621466de1682fd8bc47d394ced849a65814279ba337
 
 #EXTINF:-1 tvg-id="evt_fee15e6e2fef" tvg-name="[UPCOMING 2027-01-02 03:00] Georgia Bulldogs vs Brigham Young Cougars - TSN SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-02 03:00] Georgia Bulldogs vs Brigham Young Cougars - TSN SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

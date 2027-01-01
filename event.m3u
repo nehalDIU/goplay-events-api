@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T16:20:22.056Z
+#EXT-X-UPDATED: 2027-01-01T16:25:17.486Z
 
 #EXTINF:-1 tvg-id="evt_24f162affc03" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -281,12 +281,18 @@ http://193.47.62.50/hls/IBBBAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http:
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563800_gqzm.m3u8?auth_key=1798818796-0-0-1a5b5585ce436866438055ccc0b6f87c&token=3890d16fdc9a6099&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX SPORTS FHD
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX SPORTS - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FANCODE - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX DEPORTES" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX DEPORTES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -301,6 +307,42 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - TAPMAD - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://t-prod-bd.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://19iptv.s3.us-east-1.amazonaws.com/ssc1/720p/manifest.m3u8
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - BeIN Arabic" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - BeIN Arabic
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798817557-0-0-33b861deb778d9379756f35ebc05b95f|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - BeIN Arabic SD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - BeIN Arabic SD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://education.wanzday.store/educations4/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.55/hls/BSSSAAAAAQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_da1a1f73b640" tvg-name="[UPCOMING 2027-01-01 23:00] Notre Dame Fighting Irish vs Iowa Hawkeyes - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-01 23:00] Notre Dame Fighting Irish vs Iowa Hawkeyes - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

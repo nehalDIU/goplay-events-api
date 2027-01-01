@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T14:55:39.292Z
+#EXT-X-UPDATED: 2027-01-01T15:00:35.769Z
 
 #EXTINF:-1 tvg-id="evt_24f162affc03" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS FHD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -13,24 +13,6 @@ https://gateway33.vaughnsoft.net/vl/samm44.m3u8
 #EXTINF:-1 tvg-id="evt_24f162affc03" tvg-name="[LIVE] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [LIVE] D3 Trophy T20 - T SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="evt_94bfcd8cc4dc" tvg-name="[LIVE] United Cup - SKY TENNIS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TENNIS AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_94bfcd8cc4dc" tvg-name="[LIVE] United Cup - SKY TOP EVENT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TOP EVENT AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_94bfcd8cc4dc" tvg-name="[LIVE] United Cup - SONYLIV ENG - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SONYLIV ENG - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865
 
 #EXTINF:-1 tvg-id="evt_f64ead76b0d0" tvg-name="[LIVE] Darts - DAZN EN AQ" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png" group-title="Live Events - Darts", [LIVE] Darts - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -116,124 +98,195 @@ https://live1080.nyxelledgepipeline.com/live/channel18.flv|Referer=https://xlz.d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/BSSSAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[UPCOMING 2027-01-01 21:00] Bristol City vs West Ham United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Bristol City vs West Ham United - SD STREAM
+#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[LIVE] Bristol City vs West Ham United - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Bristol City vs West Ham United - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=39ef005742c0fcc14694012c8919b0bd:26ec532728fa32f8f9c4be5db7ac9af3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmrsjgavc0/out/v1/0e188d8f888e451f965853629f2894df/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[LIVE] Bristol City vs West Ham United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Bristol City vs West Ham United - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563793_gqzm.m3u8?auth_key=1798817541-0-0-ebf481e334138965ff4902a78a836b37&token=b734e1fc55d8c5a7&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[UPCOMING 2027-01-01 21:00] Bristol City vs West Ham United - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Bristol City vs West Ham United - HD SERVER
+#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[LIVE] Bristol City vs West Ham United - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Bristol City vs West Ham United - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live1080.nyxelledgepipeline.com/live/channel2.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[UPCOMING 2027-01-01 21:00] Bristol City vs West Ham United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Bristol City vs West Ham United - SD STREAM
+#EXTINF:-1 tvg-id="evt_fa2ec34f58f0" tvg-name="[LIVE] Bristol City vs West Ham United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Bristol City vs West Ham United - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/LVVV.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3a7a8e2cdaa5" tvg-name="[UPCOMING 2027-01-01 21:00] Swansea City vs Charlton Athletic - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Swansea City vs Charlton Athletic - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_3a7a8e2cdaa5" tvg-name="[LIVE] Swansea City vs Charlton Athletic - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Swansea City vs Charlton Athletic - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563802_gqzm.m3u8?auth_key=1798818795-0-0-f5b66cfa9e904b60dc0d94c928eee6bd&token=09cbd3c85fcbf0ae&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_3a7a8e2cdaa5" tvg-name="[LIVE] Swansea City vs Charlton Athletic - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Swansea City vs Charlton Athletic - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001798807060-0-0-f875a66100582c452ba7d2f732c1cb4d|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-3/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_3a7a8e2cdaa5" tvg-name="[LIVE] Swansea City vs Charlton Athletic - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Swansea City vs Charlton Athletic - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/J888AA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_d0737a791e43" tvg-name="[UPCOMING 2027-01-01 21:00] Watford vs Queens Park Rangers - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Watford vs Queens Park Rangers - HD STREAM
+#EXTINF:-1 tvg-id="evt_d0737a791e43" tvg-name="[LIVE] Watford vs Queens Park Rangers - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Watford vs Queens Park Rangers - HD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563799_gqzm.m3u8?auth_key=1798817667-0-0-f88711c7b2c256a1b97b655180a592d5&token=3cd2ccf0e64f0724&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_d0737a791e43" tvg-name="[UPCOMING 2027-01-01 21:00] Watford vs Queens Park Rangers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Watford vs Queens Park Rangers - HD SERVER
+#EXTINF:-1 tvg-id="evt_d0737a791e43" tvg-name="[LIVE] Watford vs Queens Park Rangers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Watford vs Queens Park Rangers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798807084-0-0-c270b72f2e1f5c5ebeae840f0e9b01da|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_d0737a791e43" tvg-name="[UPCOMING 2027-01-01 21:00] Watford vs Queens Park Rangers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Watford vs Queens Park Rangers - SD STREAM
+#EXTINF:-1 tvg-id="evt_d0737a791e43" tvg-name="[LIVE] Watford vs Queens Park Rangers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Watford vs Queens Park Rangers - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/LVVVAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_dd5f5ee1c6aa" tvg-name="[UPCOMING 2027-01-01 21:00] Southampton vs Cardiff City - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Southampton vs Cardiff City - HD STREAM
+#EXTINF:-1 tvg-id="evt_dd5f5ee1c6aa" tvg-name="[LIVE] Southampton vs Cardiff City - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Southampton vs Cardiff City - HD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563801_gqzm.m3u8?auth_key=1798817667-0-0-9f0b0c03ce3d45430a8dd4de0d9575de&token=eeb45876f6c75dce&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_dd5f5ee1c6aa" tvg-name="[UPCOMING 2027-01-01 21:00] Southampton vs Cardiff City - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Southampton vs Cardiff City - HD SERVER
+#EXTINF:-1 tvg-id="evt_dd5f5ee1c6aa" tvg-name="[LIVE] Southampton vs Cardiff City - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Southampton vs Cardiff City - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798807056-0-0-0924b9ce699dbb0cc7a5089218d2d189|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_dd5f5ee1c6aa" tvg-name="[UPCOMING 2027-01-01 21:00] Southampton vs Cardiff City - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Southampton vs Cardiff City - SD STREAM
+#EXTINF:-1 tvg-id="evt_dd5f5ee1c6aa" tvg-name="[LIVE] Southampton vs Cardiff City - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Southampton vs Cardiff City - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/IBBBA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_39d5e65c484f" tvg-name="[UPCOMING 2027-01-01 21:00] Wrexham vs Bolton Wanderers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Wrexham vs Bolton Wanderers - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_39d5e65c484f" tvg-name="[LIVE] Wrexham vs Bolton Wanderers - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Bolton Wanderers - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798817791-0-0-aa43ad49252a20eb7cd1b7989f5979b2&token=35ea724021cc6910&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_39d5e65c484f" tvg-name="[LIVE] Wrexham vs Bolton Wanderers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Bolton Wanderers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=9c98b0829a3bf224b4ebb0be06f284ec&wsABSTime=1798850296|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_39d5e65c484f" tvg-name="[LIVE] Wrexham vs Bolton Wanderers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Wrexham vs Bolton Wanderers - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/J888AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_1e5d1c2cc388" tvg-name="[UPCOMING 2027-01-01 21:00] Birmingham City vs Portsmouth - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Birmingham City vs Portsmouth - PARAMOUNT+ - AQ
+#EXTINF:-1 tvg-id="evt_1e5d1c2cc388" tvg-name="[LIVE] Birmingham City vs Portsmouth - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Birmingham City vs Portsmouth - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d52895f390d9f127d6db635d66eb2f44:d4e197b09733dba2531f2046dfb0e701
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8ro7gmaxl/out/v1/ab5dcb327b404af287f1576e7f31cfde/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_6f7e905e3870" tvg-name="[UPCOMING 2027-01-01 21:00] Derby County vs Blackburn Rovers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Derby County vs Blackburn Rovers - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_1e5d1c2cc388" tvg-name="[LIVE] Birmingham City vs Portsmouth - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Birmingham City vs Portsmouth - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=60bc3bfd0b5052b0701d39b2125a0672&wsABSTime=1798849962|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel8/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_6f7e905e3870" tvg-name="[LIVE] Derby County vs Blackburn Rovers - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Derby County vs Blackburn Rovers - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563795_gqzm.m3u8?auth_key=1798817541-0-0-bb2fe789dd4639fe272a182bb347f60d&token=09ce85e9375746c0&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_6f7e905e3870" tvg-name="[LIVE] Derby County vs Blackburn Rovers - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Derby County vs Blackburn Rovers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel22.flv|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_6f7e905e3870" tvg-name="[LIVE] Derby County vs Blackburn Rovers - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Derby County vs Blackburn Rovers - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/IBBB.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_d3f6fc238f5c" tvg-name="[UPCOMING 2027-01-01 21:00] Middlesbrough vs Preston North End - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Middlesbrough vs Preston North End - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_d3f6fc238f5c" tvg-name="[LIVE] Middlesbrough vs Preston North End - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Middlesbrough vs Preston North End - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=75de2efc8c3f2e602f734eedf81f1015:e95677e3e4aeaec6df331bbb1bb19a28
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mcmh2oeeyv/out/v1/1b042d80e5d94c4ab94c9786ee8f16d2/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_d3f6fc238f5c" tvg-name="[LIVE] Middlesbrough vs Preston North End - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Middlesbrough vs Preston North End - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563796_gqzm.m3u8?auth_key=1798817544-0-0-4766d80406fd5e80646d0bf18879a1f5&token=25c25d8b4d6021d1&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d3f6fc238f5c" tvg-name="[LIVE] Middlesbrough vs Preston North End - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Middlesbrough vs Preston North End - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.zelvarmediatransit.com/live/channel20.flv?wsSecret=3d47a6a9dc6b91171846405ef495bbcc&wsABSTime=1798850135|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel20/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d3f6fc238f5c" tvg-name="[LIVE] Middlesbrough vs Preston North End - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Middlesbrough vs Preston North End - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/J888A.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_49f43b3a6962" tvg-name="[UPCOMING 2027-01-01 21:00] Norwich City vs Lincoln City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Norwich City vs Lincoln City - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_49f43b3a6962" tvg-name="[LIVE] Norwich City vs Lincoln City - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Norwich City vs Lincoln City - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563798_gqzm.m3u8?auth_key=1798817667-0-0-a332c5ade8d5dde40cd64c65b9f44aaf&token=1486cfcec69d11c7&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_49f43b3a6962" tvg-name="[LIVE] Norwich City vs Lincoln City - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Norwich City vs Lincoln City - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1.zelvarmediatransit.com/live/channel24.flv?wsSecret=21bbbc701a6cd4e1849b62f46b8affe4&wsABSTime=1798850170|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel24/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_49f43b3a6962" tvg-name="[LIVE] Norwich City vs Lincoln City - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Norwich City vs Lincoln City - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.59/hls/LVVVA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_d08ac9c6e5ea" tvg-name="[UPCOMING 2027-01-01 21:00] West Bromwich Albion vs Stoke City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] West Bromwich Albion vs Stoke City - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/IBBBAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_563442b7bbab" tvg-name="[UPCOMING 2027-01-01 21:00] Sheffield Wednesday vs Huddersfield Town - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Sheffield Wednesday vs Huddersfield Town - PlayZ TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/L555AAAAAQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_f58f2e7186f1" tvg-name="[UPCOMING 2027-01-01 21:00] Accrington Stanley vs Shrewsbury Town - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/25/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 21:00] Accrington Stanley vs Shrewsbury Town - PlayZ TV Live
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://playztv.pages.dev/sss/index.m3u8
+#EXTINF:-1 tvg-id="evt_d08ac9c6e5ea" tvg-name="[LIVE] West Bromwich Albion vs Stoke City - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] West Bromwich Albion vs Stoke City - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=97091001785e75a4ce2ad891e19060bf:704cadddcf981e8df3c4191957928da0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/egupqp9jy1/out/v1/56ea4b98c95a4ca2be4c5653171e57f0/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 22:30] Al-Nassr vs Al-Hilal - FOX SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

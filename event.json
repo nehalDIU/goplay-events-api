@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:00:32.388Z",
+  "updatedAt": "2027-01-01T14:05:17.902Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 163,
@@ -493,6 +493,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN EN AQ",
         "SPORT 1 DE AQ",
         "NOVA SPORT CZ AQ",
         "PDC.TV [FHD]",
@@ -508,6 +509,30 @@
       "streams": [
         {
           "index": 1,
+          "name": "DAZN EN AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lzayhqdear/out/v1/09e5d1368ee34e5db12393e6e91ce542/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "c6b80fab7c71c8683b5f02208dc4d5fc:b46b261988039d99848b1a00fc94b4e6",
+            "kid": "c6b80fab7c71c8683b5f02208dc4d5fc",
+            "key": "b46b261988039d99848b1a00fc94b4e6",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "SPORT 1 DE AQ",
           "type": "direct",
           "scheme": 0,
@@ -531,7 +556,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "NOVA SPORT CZ AQ",
           "type": "direct",
           "scheme": 0,
@@ -555,7 +580,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "PDC.TV [FHD]",
           "type": "embed",
           "scheme": 0,
@@ -575,7 +600,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
@@ -815,7 +840,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
-        "FOX SPORTS - AQ"
+        "FOX SPORTS - AQ",
+        "SPORTDIGITAL FUSSBALL AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_8a6c79c6a493/streams",
@@ -851,35 +877,11 @@
         },
         {
           "index": 2,
-          "name": "FOX DEPORTES - AQ",
+          "name": "SPORTDIGITAL FUSSBALL AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "kid": "d1a163914db8ffad2c3e94f979896a0d",
-            "key": "9728800a3959aafdd5b0bcfbf3768811",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SportDigital FussBall",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
           "headers": {},
           "drm": {
             "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",

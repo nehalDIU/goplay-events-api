@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T21:56:07.581Z",
+  "updatedAt": "2027-01-01T22:00:46.092Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 165,
+  "playlistEntries": 161,
   "counts": {
-    "total": 69,
+    "total": 68,
     "live": 7,
-    "upcoming": 62,
+    "upcoming": 61,
     "ended": 0,
     "unknown": 0
   },
-  "total": 69,
+  "total": 68,
   "events": [
     {
       "id": "evt_5cf89fe9895c",
@@ -139,202 +139,6 @@
             "customUa": false
           },
           "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_ff09cc423fb1",
-      "category": "Hockey",
-      "categoryLogo": "https://static.vecteezy.com/system/resources/previews/010/071/756/non_2x/hockey-sticks-and-puck-icon-vector.jpg",
-      "eventName": "NHL",
-      "teamA": "Nashville Predators",
-      "teamB": "Florida Panthers",
-      "match": "Nashville Predators vs Florida Panthers",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3705/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3687/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
-      "startTime": "2027-01-01T19:00:00.000Z",
-      "endTime": "2027-01-01T22:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-01T22:00:00.000Z",
-      "date": "01/01/2027",
-      "time": "19:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SKY SPORTS MIX DE AQ",
-        "NOVA SPORT CZ AQ",
-        "SPORTCAST - AQ",
-        "SERVER 1 HD",
-        "SERVER 2",
-        "ESPN+ EN",
-        "ESPN HD"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_ff09cc423fb1/streams",
-      "startLocal": "2027-01-02 01:00",
-      "startLocalIso": "2027-01-02T01:00:00",
-      "startLocalDate": "2027-01-02",
-      "startLocalTime": "01:00:00",
-      "endLocal": "2027-01-02 04:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SKY SPORTS MIX DE AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
-            "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
-            "key": "a883237ef30932b731f71aa59a0805c0",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "NOVA SPORT CZ AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
-            "kid": "11223344556677889900112233445566",
-            "key": "4b80724d0ef86bcb2c21f7999d67739d",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SPORTCAST - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "SERVER 1 HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63828/load-playlist-multi?&.m3u8",
-          "headers": {
-            "Referer": "https://gooz.aapmains.net"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "SERVER 2",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://sports4u.st/api/embed/event/nashville-predators-vs-florida-panthers-2027-01-01?server=0&player=bitmovin",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://sports4u.st/api/embed/event/nashville-predators-vs-florida-panthers-2027-01-01?server=0&player=bitmovin in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 6,
-          "name": "ESPN+ EN",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2027-01-01/fla-nsh",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2027-01-01/fla-nsh in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 7,
-          "name": "ESPN HD",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nhl/2027-01-01/fla-nsh_540p",
-          "resolverKey": "playback_url",
-          "resolverMethod": "GET",
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2027-01-01/fla-nsh_540p in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },
@@ -1196,8 +1000,8 @@
       "estimatedEndTime": "2027-01-02T01:00:00.000Z",
       "date": "01/01/2027",
       "time": "22:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

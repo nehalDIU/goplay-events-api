@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T19:55:17.473Z",
+  "updatedAt": "2027-01-01T20:00:35.055Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 161,
   "counts": {
     "total": 70,
-    "live": 3,
-    "upcoming": 67,
+    "live": 5,
+    "upcoming": 65,
     "ended": 0,
     "unknown": 0
   },
@@ -521,8 +521,8 @@
       "estimatedEndTime": "2027-01-02T20:00:00.000Z",
       "date": "01/01/2027",
       "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -532,6 +532,7 @@
         "PLAYZTV Live [FHD]",
         "HD SERVER",
         "SERVER 2 HD",
+        "SERVER 3",
         "LOW QUALITY"
       ],
       "hasStreams": true,
@@ -650,6 +651,26 @@
         },
         {
           "index": 6,
+          "name": "SERVER 3",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://sports4u.st/api/embed/event/chicago-blackhawks-vs-boston-bruins-2027-01-01?server=0&player=bitmovin",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://sports4u.st/api/embed/event/chicago-blackhawks-vs-boston-bruins-2027-01-01?server=0&player=bitmovin in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 7,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,
@@ -691,8 +712,8 @@
       "estimatedEndTime": "2027-01-01T22:20:00.000Z",
       "date": "01/01/2027",
       "time": "20:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

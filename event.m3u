@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T20:05:17.876Z
+#EXT-X-UPDATED: 2027-01-01T20:10:24.611Z
 
 #EXTINF:-1 tvg-id="evt_da1a1f73b640" tvg-name="[LIVE] Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [LIVE] Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -116,6 +116,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1
 #KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[LIVE] Leeds United vs Everton - USA NETWORK HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Leeds United vs Everton - USA NETWORK HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
+https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[LIVE] Leeds United vs Everton - SKY TOP EVENT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Leeds United vs Everton - SKY TOP EVENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -145,6 +152,10 @@ https://chatgpt.hereisman.net/playlist/63837/load-playlist-multi?.m3u8|Referer=h
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558763_gqzm.m3u8?auth_key=1798836511-0-0-f02339b74903f9f826db4d0f7b2a6ac5&token=65638e497cabc39d&device=4&platform=rrty|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[LIVE] Leeds United vs Everton - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Leeds United vs Everton - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://education.wanzday.store/educations2/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_549ddf8319e1" tvg-name="[LIVE] Leeds United vs Everton - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Leeds United vs Everton - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

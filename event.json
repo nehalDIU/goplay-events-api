@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T07:00:33.831Z",
+  "updatedAt": "2027-01-01T07:05:18.143Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 143,
+  "playlistEntries": 139,
   "counts": {
-    "total": 71,
-    "live": 3,
+    "total": 70,
+    "live": 2,
     "upcoming": 68,
     "ended": 0,
     "unknown": 0
   },
-  "total": 71,
+  "total": 70,
   "events": [
     {
       "id": "evt_fc3f4d48e94f",
@@ -129,134 +129,6 @@
           "resolverType": "direct",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865",
           "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_7f97b439b0c7",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Emperor Cup",
-      "teamA": "Kashima Antlers",
-      "teamB": "Gamba Osaka",
-      "match": "Kashima Antlers vs Gamba Osaka",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3134/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3138/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",
-      "startTime": "2027-01-01T04:45:00.000Z",
-      "endTime": "2027-01-01T07:05:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-01T07:05:00.000Z",
-      "date": "01/01/2027",
-      "time": "04:45:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM",
-        "HD SERVER",
-        "HD STREAM [BK["
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_7f97b439b0c7/streams",
-      "startLocal": "2027-01-01 10:45",
-      "startLocalIso": "2027-01-01T10:45:00",
-      "startLocalDate": "2027-01-01",
-      "startLocalTime": "10:45:00",
-      "endLocal": "2027-01-01 13:05",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel24.m3u8",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/SSSSAAQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798761554-0-0-1750de2543a7e205ceea78080b8e4428",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "HD STREAM [BK[",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live2.zktsva.app/live/307240.m3u8",
-          "headers": {
-            "Referer": "https://gavang33.live",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
-          },
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,

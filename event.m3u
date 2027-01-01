@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T17:25:31.447Z
+#EXT-X-UPDATED: 2027-01-01T17:30:43.576Z
 
 #EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[LIVE] Al-Nassr vs Al-Hilal - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Hilal - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -99,20 +99,61 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[UPCOMING 2027-01-01 23:30] Burnley vs Sheffield United - beIN ENGLISH - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 23:30] Burnley vs Sheffield United - beIN ENGLISH - AQ
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - DAZN SPORTS - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e0045ef41a8e44db1c5708bdb504d7e:735d6e9cf4122b1fae91f2a60e039b7a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lprbjvcxj4/out/v1/78daf26fa9fa4b268dcb15ba8f8da07a/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - PARAMOUNT+ - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8676cffdf0752fe572c5adb320ee476e:547c5d4d16df8225c1a7d09930ab3e20
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f6db8pyvew/out/v1/80e3d72d6f5c4c72bcb4b494500ac2cb/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - beIN ENGLISH - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - beIN ENGLISH - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[UPCOMING 2027-01-01 23:30] Burnley vs Sheffield United - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 23:30] Burnley vs Sheffield United - CBS SPORTS - AQ
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - SKY SPORTS (DE/EN)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - SKY SPORTS (DE/EN)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - SKY TOP EVENT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - SKY TOP EVENT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - CBS SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - CBS SPORTS - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-origin=https://amazon.com
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - HD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_92865dd546a1" tvg-name="[LIVE] Burnley vs Sheffield United - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Live Events - Football", [LIVE] Burnley vs Sheffield United - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.59/hls/IBBBAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ff09cc423fb1" tvg-name="[UPCOMING 2027-01-02 01:00] Nashville Predators vs Florida Panthers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-02 01:00] Nashville Predators vs Florida Panthers - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls

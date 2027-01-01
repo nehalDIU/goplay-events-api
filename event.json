@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T13:25:20.062Z",
+  "updatedAt": "2027-01-01T13:30:29.425Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 161,
   "counts": {
     "total": 84,
-    "live": 5,
-    "upcoming": 79,
+    "live": 6,
+    "upcoming": 78,
     "ended": 0,
     "unknown": 0
   },
@@ -580,7 +580,7 @@
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8",
+          "url": "http://193.47.62.55/hls/BSSSA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc",
@@ -699,8 +699,8 @@
       "estimatedEndTime": "2027-01-01T17:00:00.000Z",
       "date": "01/01/2027",
       "time": "13:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

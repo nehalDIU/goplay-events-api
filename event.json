@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T19:45:24.537Z",
+  "updatedAt": "2027-01-01T19:50:24.702Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 157,
+  "playlistEntries": 158,
   "counts": {
     "total": 70,
     "live": 3,
@@ -651,6 +651,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS FHD",
+        "FOX SPORTS - AQ",
         "SKY SPORTS (DE/EN)",
         "SKY TOP EVENT",
         "SKY SPORTS EPL"
@@ -691,6 +692,30 @@
         },
         {
           "index": 2,
+          "name": "FOX SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
+            "kid": "8ec2e6248abe2e10e16e439c9b85ffd8",
+            "key": "f121b015c2a5197828355fb6a874c297",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "SKY SPORTS (DE/EN)",
           "type": "direct",
           "scheme": 0,
@@ -716,7 +741,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SKY TOP EVENT",
           "type": "direct",
           "scheme": 0,
@@ -742,7 +767,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "SKY SPORTS EPL",
           "type": "direct",
           "scheme": 0,

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T14:50:22.372Z",
+  "updatedAt": "2027-01-01T14:55:39.292Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 160,
+  "playlistEntries": 166,
   "counts": {
     "total": 83,
     "live": 6,
@@ -753,8 +753,13 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PlayZTV Live",
+        "SD STREAM",
+        "HD SERVER",
+        "SD STREAM"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_fa2ec34f58f0/streams",
       "startLocal": "2027-01-01 21:00",
@@ -765,10 +770,75 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "scheme": 0,
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 2,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563793_gqzm.m3u8?auth_key=1798817541-0-0-ebf481e334138965ff4902a78a836b37&token=b734e1fc55d8c5a7&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel2.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
           "url": "http://193.47.62.59/hls/LVVV.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -776,7 +846,7 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QnJpc3RvbCUyMENpdHklMjB2cyUyMFdlc3QlMjBIYW0lMjBVbml0ZWQ=",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -867,8 +937,12 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "HD STREAM",
+        "HD SERVER",
+        "SD STREAM"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_d0737a791e43/streams",
       "startLocal": "2027-01-01 21:00",
@@ -879,10 +953,55 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
+          "name": "HD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563799_gqzm.m3u8?auth_key=1798817667-0-0-f88711c7b2c256a1b97b655180a592d5&token=3cd2ccf0e64f0724&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798807084-0-0-c270b72f2e1f5c5ebeae840f0e9b01da",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
           "url": "http://193.47.62.59/hls/LVVVAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -890,7 +1009,7 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=V2F0Zm9yZCUyMHZzJTIwUXVlZW5zJTIwUGFyayUyMFJhbmdlcnM=",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -924,8 +1043,12 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "HD STREAM",
+        "HD SERVER",
+        "SD STREAM"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_dd5f5ee1c6aa/streams",
       "startLocal": "2027-01-01 21:00",
@@ -936,10 +1059,55 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
+          "name": "HD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4563801_gqzm.m3u8?auth_key=1798817667-0-0-9f0b0c03ce3d45430a8dd4de0d9575de&token=eeb45876f6c75dce&device=4&platform=rrty",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-12.flv?auth_key=3000001798807056-0-0-0924b9ce699dbb0cc7a5089218d2d189",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-12/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
           "url": "http://193.47.62.50/hls/IBBBA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -947,7 +1115,7 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U291dGhhbXB0b24lMjB2cyUyMENhcmRpZmYlMjBDaXR5",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1038,8 +1206,10 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "PARAMOUNT+ - AQ"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_1e5d1c2cc388/streams",
       "startLocal": "2027-01-01 21:00",
@@ -1050,18 +1220,19 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
-          "url": "http://193.47.62.44/hls/J888.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8ro7gmaxl/out/v1/ab5dcb327b404af287f1576e7f31cfde/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d52895f390d9f127d6db635d66eb2f44:d4e197b09733dba2531f2046dfb0e701",
+            "kid": "d52895f390d9f127d6db635d66eb2f44",
+            "key": "d4e197b09733dba2531f2046dfb0e701",
+            "type": "clearkey"
           },
-          "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QmlybWluZ2hhbSUyMENpdHklMjB2cyUyMFBvcnRzbW91dGg=",
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {

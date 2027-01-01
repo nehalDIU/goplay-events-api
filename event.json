@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T10:15:21.574Z",
+  "updatedAt": "2027-01-01T10:20:21.630Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 136,
+  "playlistEntries": 135,
   "counts": {
-    "total": 68,
-    "live": 3,
+    "total": 67,
+    "live": 2,
     "upcoming": 65,
     "ended": 0,
     "unknown": 0
   },
-  "total": 68,
+  "total": 67,
   "events": [
     {
       "id": "evt_24f162affc03",
@@ -95,66 +95,6 @@
           "url": "http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8",
           "headers": {},
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_736e4dbd8404",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "A-League Men",
-      "teamA": "Western Sydney Wanderers",
-      "teamB": "Macarthur FC",
-      "match": "Western Sydney Wanderers vs Macarthur FC",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/72926/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/371682/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTime": "2027-01-01T08:00:00.000Z",
-      "endTime": "2027-01-01T10:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-01T10:20:00.000Z",
-      "date": "01/01/2027",
-      "time": "08:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS - AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_736e4dbd8404/streams",
-      "startLocal": "2027-01-01 14:00",
-      "startLocalIso": "2027-01-01T14:00:00",
-      "startLocalDate": "2027-01-01",
-      "startLocalTime": "14:00:00",
-      "endLocal": "2027-01-01 16:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

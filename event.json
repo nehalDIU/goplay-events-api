@@ -1,355 +1,17 @@
 {
-  "updatedAt": "2027-01-01T18:45:24.178Z",
+  "updatedAt": "2027-01-01T18:50:20.966Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 166,
+  "playlistEntries": 155,
   "counts": {
-    "total": 72,
-    "live": 3,
+    "total": 71,
+    "live": 2,
     "upcoming": 69,
     "ended": 0,
     "unknown": 0
   },
-  "total": 72,
+  "total": 71,
   "events": [
-    {
-      "id": "evt_dc01f155fe9b",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al-Nassr",
-      "teamB": "Al-Hilal",
-      "match": "Al-Nassr vs Al-Hilal",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/23400/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/21895/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2027-01-01T16:30:00.000Z",
-      "endTime": "2027-01-01T18:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-01T18:50:00.000Z",
-      "date": "01/01/2027",
-      "time": "16:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": true,
-      "priority": 1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "DAZN SPORTS - AQ",
-        "FOX SPORTS - AQ",
-        "FANCODE - AQ",
-        "FOX DEPORTES",
-        "SportDigital Fussball",
-        "TAPMAD - AQ",
-        "PlayZTV Live",
-        "BeIN Arabic HD",
-        "BeIN Arabic",
-        "HD SERVER",
-        "BeIN Arabic SD",
-        "HD STREAM",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_dc01f155fe9b/streams",
-      "startLocal": "2027-01-01 22:30",
-      "startLocalIso": "2027-01-01T22:30:00",
-      "startLocalDate": "2027-01-01",
-      "startLocalTime": "22:30:00",
-      "endLocal": "2027-01-02 00:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "DAZN SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rzuhtntmdc/out/v1/27703b768d1b412e8cf056bf215682dd/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "e7975ba65e4793daf36adf7352eef83a:388d523c8278deb83553fc97ee38265c",
-            "kid": "e7975ba65e4793daf36adf7352eef83a",
-            "key": "388d523c8278deb83553fc97ee38265c",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FOX SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
-            "kid": "09453ce820d65fbc675de3185f9e454c",
-            "key": "98cff9600995fa381c76fdacf3c7edae",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "FANCODE - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-            "kid": "59410808ba6e9198106152d447b84b3b",
-            "key": "06cdafdbc983147a5e19f6f3fac21e47",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "FOX DEPORTES",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-            "kid": "d1a163914db8ffad2c3e94f979896a0d",
-            "key": "9728800a3959aafdd5b0bcfbf3768811",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "SportDigital Fussball",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd?",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
-            "kid": "0ad4080cdff8c60b1233b22087f0b340",
-            "key": "285f129c5eca01dd08a5d5a14ad801c8",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "TAPMAD - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://t-prod-bd.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 7,
-          "name": "PlayZTV Live",
-          "type": "unknown",
-          "scheme": 0,
-          "resolverType": "unknown",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
-        },
-        {
-          "index": 8,
-          "name": "BeIN Arabic HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://19iptv.s3.us-east-1.amazonaws.com/ssc1/720p/manifest.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 9,
-          "name": "BeIN Arabic",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://cdn.ylpkooralive.online/live1/master.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 10,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798817557-0-0-33b861deb778d9379756f35ebc05b95f",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 11,
-          "name": "BeIN Arabic SD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://education.wanzday.store/educations4/index.m3u8",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 12,
-          "name": "HD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 13,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/BSSSAAAAAQ.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_da1a1f73b640",
       "category": "American football",
@@ -899,7 +561,7 @@
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session",
+          "resolverUrl": "https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-evening-session",
           "resolverKey": "playback_url",
           "resolverMethod": "GET",
           "flags": {
@@ -908,7 +570,7 @@
             "customUa": false
           },
           "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-afternoon-session in a WebView (Resolver response did not contain 'playback_url')"
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/darts/2027-01-01/world-championships-day-18-evening-session in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
           "index": 5,
@@ -959,6 +621,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SKY SPORTS MIX DE AQ",
         "SPORTCAST - AQ",
         "SERVER 1 HD",
         "ESPN+ EN",
@@ -974,6 +637,32 @@
       "streams": [
         {
           "index": 1,
+          "name": "SKY SPORTS MIX DE AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+            "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+            "key": "a883237ef30932b731f71aa59a0805c0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "SPORTCAST - AQ",
           "type": "direct",
           "scheme": 0,
@@ -996,7 +685,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SERVER 1 HD",
           "type": "direct",
           "scheme": 0,
@@ -1017,7 +706,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "ESPN+ EN",
           "type": "embed",
           "scheme": 0,
@@ -1037,7 +726,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2027-01-01/fla-nsh in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
@@ -1554,8 +1243,12 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UGl0dHNidXJnaCUyMFBlbmd1aW5zJTIwdnMlMjBNaW5uZXNvdGElMjBXaWxk",
           "resolverKey": null,

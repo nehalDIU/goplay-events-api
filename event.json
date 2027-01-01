@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T00:10:23.639Z",
+  "updatedAt": "2027-01-01T00:15:21.819Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 157,
+  "playlistEntries": 154,
   "counts": {
-    "total": 82,
-    "live": 5,
+    "total": 81,
+    "live": 4,
     "upcoming": 77,
     "ended": 0,
     "unknown": 0
   },
-  "total": 82,
+  "total": 81,
   "events": [
     {
       "id": "evt_701c314ecd8e",
@@ -152,118 +152,6 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_006a559dcdc4",
-      "category": "American football",
-      "categoryLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3GiWsaXF0-TBXuyrQF8Zd7heYEnXmfczQOLIN9blhhzALlFlkZgD4YRY&s=10",
-      "eventName": "NCAA Division FBS",
-      "teamA": "Ole Miss Rebels",
-      "teamB": "USC Trojans",
-      "match": "Ole Miss Rebels vs USC Trojans",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/4385/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/4290/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-      "startTime": "2026-12-31T20:45:00.000Z",
-      "endTime": "2027-01-01T00:15:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-01T00:15:00.000Z",
-      "date": "31/12/2026",
-      "time": "20:45:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TSN",
-        "ESPN SPORTS HD",
-        "ESPN DEPORTES HD"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_006a559dcdc4/streams",
-      "startLocal": "2027-01-01 02:45",
-      "startLocalIso": "2027-01-01T02:45:00",
-      "startLocalDate": "2027-01-01",
-      "startLocalTime": "02:45:00",
-      "endLocal": "2027-01-01 06:15",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TSN",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
-            "kid": "85f340146e46533b39d1415d90746352",
-            "key": "448aafcc613ddfd448f14d9275eda19b",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "ESPN SPORTS HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11",
-            "kid": "64298075107c9dba8cef67bff7e76e2e",
-            "key": "087d3e03b2e5647230078b6dcf078a11",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "ESPN DEPORTES HD",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7",
-            "kid": "65cb9621899ef1b3815e01f9d441aa9f",
-            "key": "a4fa4d7cb0525057990cd5a34802b0e7",
-            "type": "clearkey"
-          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T04:35:18.118Z
+#EXT-X-UPDATED: 2027-01-01T04:40:40.540Z
 
 #EXTINF:-1 tvg-id="evt_f62d455c60fc" tvg-name="[LIVE] Cincinnati Bengals vs Baltimore Ravens - PRIME VIDEO FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [LIVE] Cincinnati Bengals vs Baltimore Ravens - PRIME VIDEO FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -162,6 +162,13 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_7f97b439b0c7" tvg-name="[UPCOMING 2027-01-01 10:45] Kashima Antlers vs Gamba Osaka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-01 10:45] Kashima Antlers vs Gamba Osaka - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/SSSSAAQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - SKY SPORT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - SKY SPORT
 #KODIPROP:inputstream.adaptive.manifest_type=hls

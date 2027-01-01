@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T06:15:23.809Z",
+  "updatedAt": "2027-01-01T06:20:38.001Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 145,
+  "playlistEntries": 143,
   "counts": {
-    "total": 72,
-    "live": 4,
+    "total": 71,
+    "live": 3,
     "upcoming": 68,
     "ended": 0,
     "unknown": 0
   },
-  "total": 72,
+  "total": 71,
   "events": [
     {
       "id": "evt_fc3f4d48e94f",
@@ -130,91 +130,6 @@
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865",
           "headers": {},
           "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
-    {
-      "id": "evt_6f747d7ea2b6",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "A-League Men",
-      "teamA": "Auckland FC",
-      "teamB": "Adelaide United",
-      "match": "Auckland FC vs Adelaide United",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/800224/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/2946/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-      "startTime": "2027-01-01T04:00:00.000Z",
-      "endTime": "2027-01-01T06:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-01T06:20:00.000Z",
-      "date": "01/01/2027",
-      "time": "04:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "TNT SPORTS - AQ",
-        "FANCODE - AQ"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_6f747d7ea2b6/streams",
-      "startLocal": "2027-01-01 10:00",
-      "startLocalIso": "2027-01-01T10:00:00",
-      "startLocalDate": "2027-01-01",
-      "startLocalTime": "10:00:00",
-      "endLocal": "2027-01-01 12:20",
-      "streams": [
-        {
-          "index": 1,
-          "name": "TNT SPORTS - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-            "kid": "69a5aa835a061ce64a630d1046727e40",
-            "key": "d02feac8a999bd06bf4059bf33411749",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "FANCODE - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-            "kid": "59410808ba6e9198106152d447b84b3b",
-            "key": "06cdafdbc983147a5e19f6f3fac21e47",
-            "type": "clearkey"
-          },
           "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,

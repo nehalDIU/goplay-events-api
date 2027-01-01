@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T05:20:20.982Z",
+  "updatedAt": "2027-01-01T05:25:21.079Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 144,
+  "playlistEntries": 145,
   "counts": {
     "total": 72,
     "live": 4,
@@ -380,6 +380,7 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "WILLOW AQ",
+        "KAYO PPV AQ",
         "FANCODE AQ",
         "SKY SPORT",
         "EUROSPORT EN AQ",
@@ -423,6 +424,30 @@
         },
         {
           "index": 2,
+          "name": "KAYO PPV AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
+            "kid": "3fde22d2acee6652aa6db76827cb9754",
+            "key": "820fe0ab0e825c9478fc783caee46f3e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
           "name": "FANCODE AQ",
           "type": "direct",
           "scheme": 0,
@@ -448,7 +473,7 @@
           "playable": true
         },
         {
-          "index": 3,
+          "index": 4,
           "name": "SKY SPORT",
           "type": "direct",
           "scheme": 0,
@@ -467,7 +492,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "EUROSPORT EN AQ",
           "type": "direct",
           "scheme": 0,
@@ -486,7 +511,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "scheme": 0,
@@ -507,7 +532,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "scheme": 0,
@@ -531,7 +556,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "scheme": 0,
@@ -550,7 +575,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "TEN SPORTS HD",
           "type": "direct",
           "scheme": 0,
@@ -569,7 +594,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "SandBrix - HD",
           "type": "direct",
           "scheme": 0,

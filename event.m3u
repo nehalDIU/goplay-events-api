@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T18:30:30.700Z
+#EXT-X-UPDATED: 2027-01-01T18:35:17.658Z
 
 #EXTINF:-1 tvg-id="evt_dc01f155fe9b" tvg-name="[LIVE] Al-Nassr vs Al-Hilal - DAZN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [LIVE] Al-Nassr vs Al-Hilal - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -161,6 +161,11 @@ http://193.47.62.59/hls/IBBBAAAA.m3u8|Referer=http://www.fawanews.sc/&Origin=htt
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_ff09cc423fb1" tvg-name="[UPCOMING 2027-01-02 01:00] Nashville Predators vs Florida Panthers - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-02 01:00] Nashville Predators vs Florida Panthers - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://chatgpt.hereisman.net/playlist/63828/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
 
 #EXTINF:-1 tvg-id="evt_99faa2bd05e0" tvg-name="[UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-02 02:00] Chicago Blackhawks vs Boston Bruins - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36

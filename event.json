@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T13:55:17.665Z",
+  "updatedAt": "2027-01-01T14:00:32.388Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 163,
   "counts": {
     "total": 84,
-    "live": 6,
-    "upcoming": 78,
+    "live": 7,
+    "upcoming": 77,
     "ended": 0,
     "unknown": 0
   },
@@ -809,8 +809,8 @@
       "estimatedEndTime": "2027-01-01T16:20:00.000Z",
       "date": "01/01/2027",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

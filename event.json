@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:10:21.322Z",
+  "updatedAt": "2027-01-01T19:15:25.239Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 165,
@@ -601,7 +601,8 @@
         "SPORTCAST - AQ",
         "SERVER 1 HD",
         "SERVER 2",
-        "ESPN+ EN"
+        "ESPN+ EN",
+        "ESPN HD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_ff09cc423fb1/streams",
@@ -744,6 +745,26 @@
           },
           "playable": false,
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2027-01-01/fla-nsh in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 7,
+          "name": "ESPN HD",
+          "type": "embed",
+          "scheme": 0,
+          "resolverType": "embed",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": "https://streamer.st/embed/nhl/2027-01-01/fla-nsh_540p",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nhl/2027-01-01/fla-nsh_540p in a WebView (Resolver response did not contain 'playback_url')"
         }
       ]
     },

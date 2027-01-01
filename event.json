@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:55:29.102Z",
+  "updatedAt": "2027-01-01T11:00:41.080Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 135,
@@ -133,10 +133,10 @@
       "streamNames": [
         "WILLOW AQ",
         "WILLOW S2 - AQ",
+        "FANCODE AQ",
         "TAPMAD - AQ",
         "PTV SPORTS HD",
         "KAYO PPV AQ",
-        "FANCODE AQ",
         "SKY SPORT",
         "EUROSPORT EN AQ",
         "TEN SPORTS HD",
@@ -201,6 +201,30 @@
         },
         {
           "index": 3,
+          "name": "FANCODE AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+            "kid": "59410808ba6e9198106152d447b84b3b",
+            "key": "06cdafdbc983147a5e19f6f3fac21e47",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "TAPMAD - AQ",
           "type": "direct",
           "scheme": 0,
@@ -219,7 +243,7 @@
           "playable": true
         },
         {
-          "index": 4,
+          "index": 5,
           "name": "PTV SPORTS HD",
           "type": "direct",
           "scheme": 0,
@@ -238,7 +262,7 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "KAYO PPV AQ",
           "type": "direct",
           "scheme": 0,
@@ -249,32 +273,6 @@
             "raw": "3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
             "kid": "3fde22d2acee6652aa6db76827cb9754",
             "key": "820fe0ab0e825c9478fc783caee46f3e",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 6,
-          "name": "FANCODE AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0"
-          },
-          "drm": {
-            "raw": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-            "kid": "0e47c9f3fc42508890477a3c08bdbefa",
-            "key": "f2886951de89b084ef21e4281ec20ab6",
             "type": "clearkey"
           },
           "resolverUrl": null,

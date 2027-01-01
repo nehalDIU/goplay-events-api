@@ -1,72 +1,12 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-01T04:55:17.863Z
+#EXT-X-UPDATED: 2027-01-01T05:00:50.074Z
 
 #EXTINF:-1 tvg-id="evt_a72d9fa76ee1" tvg-name="[LIVE] USA U20 vs Sweden U20 - TSN SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [LIVE] USA U20 vs Sweden U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[LIVE] Phoenix Suns vs New York Knicks - KNICKS CAM. FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs New York Knicks - KNICKS CAM. FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://digitalstream.nba.com/s/q/iq__2GVNm4hKT5ucon1PECzYpK3dwBAb/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[LIVE] Phoenix Suns vs New York Knicks - SUNS CAM. FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs New York Knicks - SUNS CAM. FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://digitalstream.nba.com/s/q/iq__g75x1qpk4JkjirNdg4hQALHreTb/rep/playout/default/hls-clear/playlist.m3u8?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[LIVE] Phoenix Suns vs New York Knicks - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs New York Knicks - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63814/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[LIVE] Phoenix Suns vs New York Knicks - SERVER 2 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs New York Knicks - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63816/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[LIVE] Phoenix Suns vs New York Knicks - FHD QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs New York Knicks - FHD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-
-#EXTINF:-1 tvg-id="evt_a83c1410f94d" tvg-name="[LIVE] Phoenix Suns vs New York Knicks - LOW QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [LIVE] Phoenix Suns vs New York Knicks - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.41/hls/OPPPA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
-
-#EXTINF:-1 tvg-id="evt_fbf579369c56" tvg-name="[LIVE] Dallas Stars vs New York Rangers - PRIME VIDEO FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Dallas Stars vs New York Rangers - PRIME VIDEO FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=5ccae3fdbf79157c4a438a5263c94812:9908e8b015143a42e1ce5eca13839c97
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ad3k1rwizx/ad3k1rwizx/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_fbf579369c56" tvg-name="[LIVE] Dallas Stars vs New York Rangers - SKY SPORTS MIX" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Dallas Stars vs New York Rangers - SKY SPORTS MIX
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_fbf579369c56" tvg-name="[LIVE] Dallas Stars vs New York Rangers - SERVER 1 HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Dallas Stars vs New York Rangers - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63815/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="evt_fbf579369c56" tvg-name="[LIVE] Dallas Stars vs New York Rangers - FHD QUALITY" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Dallas Stars vs New York Rangers - FHD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-ng.kinescopecdn.net/59e63d33-215a-45e9-8533-ade96053086c/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
 #EXTINF:-1 tvg-id="evt_6f747d7ea2b6" tvg-name="[LIVE] Auckland FC vs Adelaide United - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Auckland FC vs Adelaide United - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -80,41 +20,59 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_7f97b439b0c7" tvg-name="[LIVE] Kashima Antlers vs Gamba Osaka - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark" group-title="Live Events - Football", [LIVE] Kashima Antlers vs Gamba Osaka - PlayZ TV Live
+#EXTINF:-1 tvg-id="evt_7f97b439b0c7" tvg-name="[LIVE] Kashima Antlers vs Gamba Osaka - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark" group-title="Live Events - Football", [LIVE] Kashima Antlers vs Gamba Osaka - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live1080.nyxelledgepipeline.com/live/channel24.m3u8|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_7f97b439b0c7" tvg-name="[LIVE] Kashima Antlers vs Gamba Osaka - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark" group-title="Live Events - Football", [LIVE] Kashima Antlers vs Gamba Osaka - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/SSSSAAQ.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - SKY SPORT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - SKY SPORT
+#EXTINF:-1 tvg-id="evt_7f97b439b0c7" tvg-name="[LIVE] Kashima Antlers vs Gamba Osaka - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark" group-title="Live Events - Football", [LIVE] Kashima Antlers vs Gamba Osaka - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798761554-0-0-1750de2543a7e205ceea78080b8e4428|Referer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false&User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_7f97b439b0c7" tvg-name="[LIVE] Kashima Antlers vs Gamba Osaka - HD STREAM [BK[" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark" group-title="Live Events - Football", [LIVE] Kashima Antlers vs Gamba Osaka - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live2.zktsva.app/live/307240.m3u8|Referer=https://gavang33.live&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - SKY SPORT" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - SKY SPORT
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - EUROSPORT EN AQ
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - EUROSPORT EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - TAPMAD - AQ
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - TAPMAD - AQ
 #EXTVLCOPT:http-referrer=https://tapmad.com/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - WILLOW S2 - AQ
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - PTV SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - TEN SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://live.msnetworks.net/ten-sports/master.m3u8
 
-#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - SandBrix - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-01 11:00] Melbourne Renegades vs Sydney Sixers - SandBrix - HD
+#EXTINF:-1 tvg-id="evt_3079a5d7b757" tvg-name="[LIVE] Melbourne Renegades vs Sydney Sixers - SandBrix - HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Melbourne Renegades vs Sydney Sixers - SandBrix - HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 

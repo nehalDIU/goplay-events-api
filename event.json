@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T13:55:16.540Z",
+  "updatedAt": "2027-01-02T14:00:52.851Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 169,
+  "playlistEntries": 177,
   "counts": {
     "total": 85,
-    "live": 5,
-    "upcoming": 80,
+    "live": 7,
+    "upcoming": 78,
     "ended": 0,
     "unknown": 0
   },
@@ -992,12 +992,16 @@
       "estimatedEndTime": "2027-01-02T16:20:00.000Z",
       "date": "02/01/2027",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
+        "FUBO SPORTS - AQ",
+        "BeIN Sports - AQ",
+        "DAZN ITALIA - AQ",
         "SPORT 1 CZ - AQ",
         "PlayZTV Live",
         "SD STREAM"
@@ -1012,6 +1016,102 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qigqyzuzvc/out/v1/645286332b10491eb7aa67f44513401f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "fb54b833400020932e49f2f9c3556bf5:13a39bab91efff809e344045362046c0",
+            "kid": "fb54b833400020932e49f2f9c3556bf5",
+            "key": "13a39bab91efff809e344045362046c0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rf8snex3nk/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "87252f4644c78e30298eb093af222439:300c23682b4782578a5674193db332be",
+            "kid": "87252f4644c78e30298eb093af222439",
+            "key": "300c23682b4782578a5674193db332be",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "BeIN Sports - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "kid": "7995c724a13748ed970840a8ab5bb9b3",
+            "key": "67bdaf1e2175b9ff682fcdf0e2354b1e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "DAZN ITALIA - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ow4ak0zj3u/out/v1/e912454c361d46d6a775661dcc932bf5/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "b9aa6252f5240ad99fc960106fdd87c2:55a5c6fc14f3563d4ab6986340855447",
+            "kid": "b9aa6252f5240ad99fc960106fdd87c2",
+            "key": "55a5c6fc14f3563d4ab6986340855447",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "SPORT 1 CZ - AQ",
           "type": "direct",
           "scheme": 0,
@@ -1035,7 +1135,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 6,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -1055,7 +1155,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 3,
+          "index": 7,
           "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
@@ -1097,14 +1197,18 @@
       "estimatedEndTime": "2027-01-02T16:20:00.000Z",
       "date": "02/01/2027",
       "time": "14:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "PARAMOUNT+ - AQ",
+        "FUBO SPORTS - AQ",
+        "DAZN ITALIA - AQ",
         "PlayZTV Live",
-        "SD STREAM"
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_34c59501e592/streams",
@@ -1116,6 +1220,78 @@
       "streams": [
         {
           "index": 1,
+          "name": "PARAMOUNT+ - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0lp4tdltll/out/v1/e02653775404441a9b350e1e979f463a/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "a033667f9ec9dccdb8105f54ed758e76:646bacd76b85944c2905b7cf86487e6c",
+            "kid": "a033667f9ec9dccdb8105f54ed758e76",
+            "key": "646bacd76b85944c2905b7cf86487e6c",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ipltvbwskn/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "479e7103d0a8629ba0bf1d9d8b3c59f5:066173f713520655ec29cc7fb09958bb",
+            "kid": "479e7103d0a8629ba0bf1d9d8b3c59f5",
+            "key": "066173f713520655ec29cc7fb09958bb",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "DAZN ITALIA - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce",
+            "kid": "0698e130502b18e4622e5fb781756ee8",
+            "key": "c75066664d70fd50efe7e34379eef6ce",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -1135,16 +1311,35 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 2,
-          "name": "SD STREAM",
+          "index": 5,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549186_gqzm.m3u8?auth_key=1798901076-0-0-7d6f1c667164170956a7387982fdb9ed&token=e66ccf9407e02cb3&device=4&platform=rrty",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 6,
+          "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
           "url": "http://193.47.62.55/hls/KK111AAAAAQQA.m3u8",
           "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
             "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            "Origin": "http://www.fawanews.sc"
           },
           "drm": null,
           "resolverUrl": null,

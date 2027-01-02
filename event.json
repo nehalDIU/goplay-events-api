@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T12:25:17.406Z",
+  "updatedAt": "2027-01-02T12:30:44.116Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 159,
+  "playlistEntries": 164,
   "counts": {
     "total": 86,
-    "live": 2,
-    "upcoming": 84,
+    "live": 3,
+    "upcoming": 83,
     "ended": 0,
     "unknown": 0
   },
@@ -407,20 +407,25 @@
       "estimatedEndTime": "2027-01-02T14:50:00.000Z",
       "date": "02/01/2027",
       "time": "12:30:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "FUBO SPORTS EN AQ",
-        "TNT SPORTS - AQ",
-        "SKY SPORT PL AQ",
-        "FOX SPORTS PL AQ",
-        "SKY SPORTS EPL",
+        "TNT SPORTS EN AQ",
+        "FUBO SPORTS - AQ",
+        "SKY SPORT PL DE AQ",
+        "FOX SPORTS ES AQ",
+        "SKY SPORTS EPL EN AQ",
         "HD SERVER",
         "PLAYZ TV FHD",
-        "PLAYZTV Live [FHD]"
+        "STAN SPORTS [FHD]",
+        "STAN SPORTS AQ (AUS)",
+        "HD SERVER",
+        "BeIN Arabic HD",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_037ee4f982c1/streams",
@@ -458,7 +463,7 @@
         },
         {
           "index": 2,
-          "name": "TNT SPORTS - AQ",
+          "name": "TNT SPORTS EN AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
@@ -482,7 +487,31 @@
         },
         {
           "index": 3,
-          "name": "SKY SPORT PL AQ",
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7",
+            "kid": "65f9ed4580a4af3c117a339c44cdfe3b",
+            "key": "3e7d40c4b2ca331fe48bd65acae439d7",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "SKY SPORT PL DE AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
@@ -507,8 +536,8 @@
           "playable": true
         },
         {
-          "index": 4,
-          "name": "FOX SPORTS PL AQ",
+          "index": 5,
+          "name": "FOX SPORTS ES AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
@@ -533,8 +562,8 @@
           "playable": true
         },
         {
-          "index": 5,
-          "name": "SKY SPORTS EPL",
+          "index": 6,
+          "name": "SKY SPORTS EPL EN AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
@@ -554,7 +583,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -575,7 +604,7 @@
           "playable": true
         },
         {
-          "index": 7,
+          "index": 8,
           "name": "PLAYZ TV FHD",
           "type": "direct",
           "scheme": 0,
@@ -594,15 +623,42 @@
           "playable": true
         },
         {
-          "index": 8,
-          "name": "PLAYZTV Live [FHD]",
+          "index": 9,
+          "name": "STAN SPORTS [FHD]",
           "type": "embed",
           "scheme": 0,
           "resolverType": "embed",
           "url": null,
           "headers": {},
           "drm": null,
-          "resolverUrl": "https://streamer.st/embed/pl/2027-01-02/bha-mun",
+          "resolverUrl": "https://streamer.st/embed/brighton--hove-albion-vs-manchester-united-34603",
+          "resolverKey": "playback_url",
+          "resolverMethod": "GET",
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/brighton--hove-albion-vs-manchester-united-34603 in a WebView (Resolver response did not contain 'playback_url')"
+        },
+        {
+          "index": 10,
+          "name": "STAN SPORTS AQ (AUS)",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://fastlylive.stan.video/out/v1/live/live-8669566B/CENCxHD/timeline.mpd",
+          "headers": {
+            "common-access-token": "d18443a10105a104477065727369616e58a5a8016f6170692e7374616e2e636f6d2e61750278203632633535313333653036643431363439313536323130303237353233656237041a6b38e944061a6b38e23c0750a4c5d5dde8b545469b960e9fe25ec43a190143a302190708031907080473636f6d6d6f6e2d6163636573732d746f6b656e190138a103a10178222f6f75742f76312f6c6976652f6c6976652d38363639353636422f43454e437848443a000111700058200e3af260b5561ef52641a739dc46f75c674395dcdc6334e4c7597e5fdf272d0e"
+          },
+          "drm": {
+            "raw": "6fdde31a1ffe3e2a84c4a2af681ba467:fb10757d475f504a76933326cea7d4b0",
+            "kid": "6fdde31a1ffe3e2a84c4a2af681ba467",
+            "key": "fb10757d475f504a76933326cea7d4b0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -610,8 +666,68 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/pl/2027-01-02/bha-mun in a WebView (Resolver response did not contain 'playback_url')"
+          "playable": true
+        },
+        {
+          "index": 11,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798895707-0-0-8b53b5f765421eb92da56068a694809e&token=e9ff46466842477b&device=4&platform=rrty",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 12,
+          "name": "BeIN Arabic HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 13,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.59/hls/GFFF.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },

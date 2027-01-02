@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T12:30:44.116Z",
+  "updatedAt": "2027-01-02T12:35:21.494Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 164,
+  "playlistEntries": 165,
   "counts": {
     "total": 86,
     "live": 3,
@@ -419,7 +419,8 @@
         "SKY SPORT PL DE AQ",
         "FOX SPORTS ES AQ",
         "SKY SPORTS EPL EN AQ",
-        "HD SERVER",
+        "STAN SPORTS FHD",
+        "PLAYZ TV LIVE",
         "PLAYZ TV FHD",
         "STAN SPORTS [FHD]",
         "STAN SPORTS AQ (AUS)",
@@ -584,7 +585,26 @@
         },
         {
           "index": 7,
-          "name": "HD SERVER",
+          "name": "STAN SPORTS FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://dovomin.cyou/web712?x=.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
+          "name": "PLAYZ TV LIVE",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
@@ -604,7 +624,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "PLAYZ TV FHD",
           "type": "direct",
           "scheme": 0,
@@ -623,7 +643,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "STAN SPORTS [FHD]",
           "type": "embed",
           "scheme": 0,
@@ -643,7 +663,7 @@
           "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/brighton--hove-albion-vs-manchester-united-34603 in a WebView (Resolver response did not contain 'playback_url')"
         },
         {
-          "index": 10,
+          "index": 11,
           "name": "STAN SPORTS AQ (AUS)",
           "type": "direct",
           "scheme": 0,
@@ -669,7 +689,7 @@
           "playable": true
         },
         {
-          "index": 11,
+          "index": 12,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -688,7 +708,7 @@
           "playable": true
         },
         {
-          "index": 12,
+          "index": 13,
           "name": "BeIN Arabic HD",
           "type": "direct",
           "scheme": 0,
@@ -707,7 +727,7 @@
           "playable": true
         },
         {
-          "index": 13,
+          "index": 14,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,

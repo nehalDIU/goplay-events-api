@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:29:11.251Z",
+  "updatedAt": "2027-01-02T09:30:33.531Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 146,
@@ -191,6 +191,30 @@
       "streams": [
         {
           "index": 1,
+          "name": "WILLOW - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd",
+            "kid": "c1cdab187b167188717c4e5fa145cb50",
+            "key": "141eec8fe0aa94d0c613f29d02f451bd",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "KAYO PPV AQ",
           "type": "direct",
           "scheme": 0,
@@ -214,41 +238,17 @@
           "playable": true
         },
         {
-          "index": 2,
-          "name": "WILLOW - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "headers": {},
-          "drm": {
-            "raw": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-            "kid": "290e09c837da78d5cd961978d390515c",
-            "key": "b748836c71e6a4ca68ef5b5652db6247",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
           "index": 3,
           "name": "WILLOW S2 - AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
-            "kid": "290e09c837da78d5cd961978d390515c",
-            "key": "b748836c71e6a4ca68ef5b5652db6247",
+            "raw": "c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd",
+            "kid": "c1cdab187b167188717c4e5fa145cb50",
+            "key": "141eec8fe0aa94d0c613f29d02f451bd",
             "type": "clearkey"
           },
           "resolverUrl": null,

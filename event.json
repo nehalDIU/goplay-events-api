@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T14:50:23.577Z",
+  "updatedAt": "2027-01-02T14:55:17.407Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 171,
+  "playlistEntries": 173,
   "counts": {
     "total": 84,
-    "live": 6,
-    "upcoming": 78,
+    "live": 7,
+    "upcoming": 77,
     "ended": 0,
     "unknown": 0
   },
@@ -1125,12 +1125,13 @@
       "estimatedEndTime": "2027-01-02T17:15:00.000Z",
       "date": "02/01/2027",
       "time": "14:55:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "Sportdigital FUSSBALL",
         "HD SERVER",
         "SD STREAM"
       ],
@@ -1144,6 +1145,30 @@
       "streams": [
         {
           "index": 1,
+          "name": "Sportdigital FUSSBALL",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+            "kid": "0ad4080cdff8c60b1233b22087f0b340",
+            "key": "285f129c5eca01dd08a5d5a14ad801c8",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1165,7 +1190,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 3,
           "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
@@ -1213,6 +1238,7 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "SKY SPORT MIX - AQ",
         "PlayZTV Live"
       ],
       "hasStreams": true,
@@ -1225,6 +1251,32 @@
       "streams": [
         {
           "index": 1,
+          "name": "SKY SPORT MIX - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
+            "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
+            "key": "a883237ef30932b731f71aa59a0805c0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,

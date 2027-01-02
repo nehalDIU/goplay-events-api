@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-02T06:20:22.476Z
+#EXT-X-UPDATED: 2027-01-02T06:25:18.073Z
 
 #EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SKY TENNIS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TENNIS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -98,6 +98,10 @@ https://khala.futvivosk.com/global/dsports/mono.m3u8?token=b5d30a487ec687022be5a
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_d303fd4d1e79" tvg-name="[UPCOMING 2027-01-02 19:30] Al Faisaly vs Al-Riyadh - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 19:30] Al Faisaly vs Al-Riyadh - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_1bd29bb7d751" tvg-name="[UPCOMING 2027-01-02 20:00] Fiorentina vs Lazio - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 20:00] Fiorentina vs Lazio - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
@@ -109,6 +113,10 @@ https://khala.futvivosk.com/global/disney3/mono.m3u8?token=ea9db5973c292c7d848f1
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney4
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/disney4/mono.m3u8?token=8e1382f83fdee83333295aaa5acbf63946f09843-04-1798900227-1798846227|Referer=https://streamxhd1.com/live1.php?stream=disney4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_a06d35b6db23" tvg-name="[UPCOMING 2027-01-02 20:55] Diriyah vs Al-Shabab - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 20:55] Diriyah vs Al-Shabab - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
 
 #EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[UPCOMING 2027-01-02 21:00] Liverpool FC vs Coventry City - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Liverpool FC vs Coventry City - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -158,6 +166,12 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_f08cbcfd9c67" tvg-name="[UPCOMING 2027-01-02 22:30] Al-Qadsiah vs Al-Khaleej - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 22:30] Al-Qadsiah vs Al-Khaleej - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=fox_deportes_usa
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/fox_deportes_usa/mono.m3u8?token=cc187a4b04a9576c4c37ba802f43d4b03fb0f645-c9-1798900268-1798846268|Referer=https://streamxhd1.com/live1.php?stream=fox_deportes_usa&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_9074f6edcf38" tvg-name="[UPCOMING 2027-01-02 23:00] Wisconsin Badgers vs Oklahoma Sooners - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-02 23:00] Wisconsin Badgers vs Oklahoma Sooners - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -183,6 +197,18 @@ https://playztv.pages.dev/sss/index.m3u8
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney12
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/disney12/mono.m3u8?token=f230ad54b793e61dd1fee7d63f43017c436592dd-cb-1798900244-1798846244|Referer=https://streamxhd1.com/live1.php?stream=disney12&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_b49df417fb59" tvg-name="[UPCOMING 2027-01-03 00:00] Charlotte Hornets vs Cleveland Cavaliers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 00:00] Charlotte Hornets vs Cleveland Cavaliers - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba1/mono.m3u8?token=f7b0ca483b533ff7b7d78f7c246dbd0ec7245c24-9d-1798900212-1798846212|Referer=https://streamxhd1.com/live1.php?stream=nba1&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_dadc87e6787d" tvg-name="[UPCOMING 2027-01-03 00:00] Florida Panthers vs Montréal Canadiens - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 00:00] Florida Panthers vs Montréal Canadiens - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_fb977764d516" tvg-name="[UPCOMING 2027-01-03 00:00] Finland U20 vs Switzerland U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 00:00] Finland U20 vs Switzerland U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -222,6 +248,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_ef5029203483" tvg-name="[UPCOMING 2027-01-03 02:30] Detroit Red Wings vs Edmonton Oilers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 02:30] Detroit Red Wings vs Edmonton Oilers - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_3b4e96f537d7" tvg-name="[UPCOMING 2027-01-03 02:30] Czechia U20 vs Sweden U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 02:30] Czechia U20 vs Sweden U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
@@ -240,9 +270,69 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/espn2/mono.m3u8?token=98da153ef83489c7d08c1532a474e0b40ca84829-f6-1798900269-1798846269|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_3b91925b3768" tvg-name="[UPCOMING 2027-01-03 04:00] Denver Nuggets vs New York Knicks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 04:00] Denver Nuggets vs New York Knicks - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba2/mono.m3u8?token=b9a9bd0808f8617b40e8b8942eb831e3da39d71c-e1-1798900213-1798846213|Referer=https://streamxhd1.com/live1.php?stream=nba2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_78517f288af2" tvg-name="[UPCOMING 2027-01-03 05:00] USA U20 vs Latvia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 05:00] USA U20 vs Latvia U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_11e6c5f7fafa" tvg-name="[UPCOMING 2027-01-03 06:00] Indiana Pacers vs Minnesota Timberwolves - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 06:00] Indiana Pacers vs Minnesota Timberwolves - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba3/mono.m3u8?token=3b7dd5602e5162f60061e11f2730170f7dd34a94-32-1798900214-1798846214|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_6517ba928575" tvg-name="[UPCOMING 2027-01-03 06:00] New Orleans Pelicans vs Miami Heat - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 06:00] New Orleans Pelicans vs Miami Heat - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba4
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba4/mono.m3u8?token=7c19ebf10ae764484a789e5bc51f419501c7702a-9f-1798900215-1798846215|Referer=https://streamxhd1.com/live1.php?stream=nba4&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_7a8c4128e49c" tvg-name="[UPCOMING 2027-01-03 06:00] Tampa Bay Lightning vs Buffalo Sabres - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] Tampa Bay Lightning vs Buffalo Sabres - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_3a281a9ee040" tvg-name="[UPCOMING 2027-01-03 06:00] Carolina Hurricanes vs Nashville Predators - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] Carolina Hurricanes vs Nashville Predators - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_d1f02c64fd80" tvg-name="[UPCOMING 2027-01-03 06:00] Columbus Blue Jackets vs Boston Bruins - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] Columbus Blue Jackets vs Boston Bruins - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_7948398dbb93" tvg-name="[UPCOMING 2027-01-03 06:00] Minnesota Wild vs St. Louis Blues - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] Minnesota Wild vs St. Louis Blues - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_5f0316f4ee65" tvg-name="[UPCOMING 2027-01-03 06:00] Washington Capitals vs Ottawa Senators - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] Washington Capitals vs Ottawa Senators - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_75a58c28594e" tvg-name="[UPCOMING 2027-01-03 06:00] San Jose Sharks vs Toronto Maple Leafs - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] San Jose Sharks vs Toronto Maple Leafs - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_650385aff0d6" tvg-name="[UPCOMING 2027-01-03 06:00] Winnipeg Jets vs Calgary Flames - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 06:00] Winnipeg Jets vs Calgary Flames - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_b04f2a033165" tvg-name="[UPCOMING 2027-01-03 06:30] Atlanta Hawks vs Dallas Mavericks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 06:30] Atlanta Hawks vs Dallas Mavericks - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba5
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba5/mono.m3u8?token=713d2d9155b37dda833511bfc9c3fd0407707061-06-1798900216-1798846216|Referer=https://streamxhd1.com/live1.php?stream=nba5&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_55ee735925a7" tvg-name="[UPCOMING 2027-01-03 06:50] LSU Tigers vs Iowa State Cyclones - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 06:50] LSU Tigers vs Iowa State Cyclones - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -276,13 +366,67 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_ec38763bee70" tvg-name="[UPCOMING 2027-01-03 07:00] Chicago Bulls vs Los Angeles Lakers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 07:00] Chicago Bulls vs Los Angeles Lakers - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba6
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba6/mono.m3u8?token=51b4f005fe9b4ace462c94c88fca80ce8959aab4-25-1798900216-1798846216|Referer=https://streamxhd1.com/live1.php?stream=nba6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_266e1ed9958f" tvg-name="[UPCOMING 2027-01-03 07:00] Oklahoma City Thunder vs Utah Jazz - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 07:00] Oklahoma City Thunder vs Utah Jazz - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba7
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba7/mono.m3u8?token=0822809427602a1db75d7961edae7bb110278faa-10-1798900217-1798846217|Referer=https://streamxhd1.com/live1.php?stream=nba7&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_eca4d00354cc" tvg-name="[UPCOMING 2027-01-03 07:00] Los Angeles Chargers vs Kansas City Chiefs - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 07:00] Los Angeles Chargers vs Kansas City Chiefs - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://khala.futvivosk.com/global/espn2/mono.m3u8?token=6b23f5ac536433955878cdafe125d0bb438e8ea3-40-1798900272-1798846272|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_9772cbbf39cc" tvg-name="[UPCOMING 2027-01-03 07:00] Dallas Stars vs Chicago Blackhawks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 07:00] Dallas Stars vs Chicago Blackhawks - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8|Referer=http://www.fawanews.sc/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_f7d4ed97f9c8" tvg-name="[UPCOMING 2027-01-03 07:30] Golden State Warriors vs Brooklyn Nets - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 07:30] Golden State Warriors vs Brooklyn Nets - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba8
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba8/mono.m3u8?token=2b50f93f3cf310df8e6eed8a90bae65e6987784c-17-1798900218-1798846218|Referer=https://streamxhd1.com/live1.php?stream=nba8&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_4cb9d150dad7" tvg-name="[UPCOMING 2027-01-03 07:30] Canada U20 vs Slovakia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 07:30] Canada U20 vs Slovakia U20 - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_da085b624c0b" tvg-name="[UPCOMING 2027-01-03 08:00] Phoenix Suns vs Sacramento Kings - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 08:00] Phoenix Suns vs Sacramento Kings - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba9
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba9/mono.m3u8?token=c1788636399e48690e7e060fb20a7c92316f3bdd-85-1798900219-1798846219|Referer=https://streamxhd1.com/live1.php?stream=nba9&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_7b3894eb3a2d" tvg-name="[UPCOMING 2027-01-03 08:00] Los Angeles Kings vs New Jersey Devils - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 08:00] Los Angeles Kings vs New Jersey Devils - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=disney6
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://12.ftlly.com:443/disney6/mono.m3u8?token=1af4861fc802a8594cb1075c85360bbbd582982f-6f-1798865106-1798847106|Referer=https://tvf90.com/1.php?stream=disney6&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_499dbad6e066" tvg-name="[UPCOMING 2027-01-03 09:00] Portland Trail Blazers vs Boston Celtics - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 09:00] Portland Trail Blazers vs Boston Celtics - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba10
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba10/mono.m3u8?token=3ab6334a5c6a2b3d7059d8f4d438adabfbf4a246-0b-1798900220-1798846220|Referer=https://streamxhd1.com/live1.php?stream=nba10&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_4431eceab75d" tvg-name="[UPCOMING 2027-01-03 09:00] Utah Mammoth vs Vancouver Canucks - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 09:00] Utah Mammoth vs Vancouver Canucks - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_3dbaa91c8fd9" tvg-name="[UPCOMING 2027-01-03 09:00] Seattle Kraken vs New York Islanders - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 09:00] Seattle Kraken vs New York Islanders - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_c91a9f63b4a1" tvg-name="[UPCOMING 2027-01-03 09:00] Vegas Golden Knights vs Colorado Avalanche - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 09:00] Vegas Golden Knights vs Colorado Avalanche - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 

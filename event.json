@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T05:10:21.229Z",
+  "updatedAt": "2027-01-02T05:15:23.140Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 120,
+  "playlistEntries": 121,
   "counts": {
     "total": 55,
     "live": 4,
@@ -388,11 +388,10 @@
           "type": "sp",
           "scheme": 0,
           "resolverType": "sp",
-          "url": "http://193.47.62.55/hls/NOOOAAA.m3u8",
+          "url": "https://sportsbite.org/selfhost/cdn/s-df1696ec2ef6c893752c.m3u8?cdn=1",
           "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+            "Referer": "https://sportsbite.org",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VXRhaCUyMEphenolMjB2cyUyMEJvc3RvbiUyMENlbHRpY3M=",

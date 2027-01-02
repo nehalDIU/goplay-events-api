@@ -1,31 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-02T14:55:17.407Z
-
-#EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SKY TENNIS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TENNIS AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SKY TOP EVENT AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TOP EVENT AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SONYLIV ENG - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SONYLIV ENG - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
-
-#EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.50/hls/BUUUAAAAFF.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2027-01-02T15:00:51.601Z
 
 #EXTINF:-1 tvg-id="evt_29d99a446195" tvg-name="[LIVE] Rayo Vallecano vs Atlético Madrid - DAZN [Multi Audio]" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [LIVE] Rayo Vallecano vs Atlético Madrid - DAZN [Multi Audio]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -233,45 +208,115 @@ https://live1080.nyxelledgepipeline.com/live/channel17.m3u8|Referer=https://xlz.
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.55/hls/U666AAA.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[UPCOMING 2027-01-02 21:00] Liverpool FC vs Coventry City - SKY SPORT MIX - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Liverpool FC vs Coventry City - SKY SPORT MIX - AQ
+#EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[LIVE] Liverpool FC vs Coventry City - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Liverpool FC vs Coventry City - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[LIVE] Liverpool FC vs Coventry City - SKY SPORT MIX - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Liverpool FC vs Coventry City - SKY SPORT MIX - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[UPCOMING 2027-01-02 21:00] Arsenal vs Ipswich Town - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Arsenal vs Ipswich Town - HD SERVER
+#EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[LIVE] Liverpool FC vs Coventry City - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Liverpool FC vs Coventry City - HD SERVER
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="evt_5e7e8f55e2ed" tvg-name="[LIVE] Liverpool FC vs Coventry City - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Liverpool FC vs Coventry City - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.44/hls/GFFFAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="evt_28d1f075ed08" tvg-name="[LIVE] Nottingham Forest vs Fulham - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Nottingham Forest vs Fulham - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_28d1f075ed08" tvg-name="[LIVE] Nottingham Forest vs Fulham - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Nottingham Forest vs Fulham - HD SERVER
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="evt_28d1f075ed08" tvg-name="[LIVE] Nottingham Forest vs Fulham - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Nottingham Forest vs Fulham - LOW SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://193.47.62.50/hls/GFFFAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[LIVE] Arsenal vs Ipswich Town - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Ipswich Town - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[LIVE] Arsenal vs Ipswich Town - SKY SPORTS (DE/EN)" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Ipswich Town - SKY SPORTS (DE/EN)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[LIVE] Arsenal vs Ipswich Town - CAZE TV FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Ipswich Town - CAZE TV FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[LIVE] Arsenal vs Ipswich Town - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Ipswich Town - HD SERVER
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty
 
-#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[UPCOMING 2027-01-02 21:00] Arsenal vs Ipswich Town - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Arsenal vs Ipswich Town - LOW SERVER
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[LIVE] Arsenal vs Ipswich Town - BeIN Arabic HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Ipswich Town - BeIN Arabic HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 tvg-id="evt_fb7ed0040d8c" tvg-name="[LIVE] Arsenal vs Ipswich Town - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Arsenal vs Ipswich Town - LOW SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.44/hls/GFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_fe5922c04e2e" tvg-name="[UPCOMING 2027-01-02 21:00] Brentford vs Crystal Palace - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Brentford vs Crystal Palace - HD SERVER
+#EXTINF:-1 tvg-id="evt_fe5922c04e2e" tvg-name="[LIVE] Brentford vs Crystal Palace - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Brentford vs Crystal Palace - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_fe5922c04e2e" tvg-name="[LIVE] Brentford vs Crystal Palace - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Brentford vs Crystal Palace - HD SERVER
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty
 
-#EXTINF:-1 tvg-id="evt_fe5922c04e2e" tvg-name="[UPCOMING 2027-01-02 21:00] Brentford vs Crystal Palace - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Brentford vs Crystal Palace - LOW SERVER
+#EXTINF:-1 tvg-id="evt_fe5922c04e2e" tvg-name="[LIVE] Brentford vs Crystal Palace - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Brentford vs Crystal Palace - LOW SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.41/hls/GFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="evt_ef851f8b1a56" tvg-name="[UPCOMING 2027-01-02 21:00] Sunderland vs Hull City - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Sunderland vs Hull City - HD SERVER
+#EXTINF:-1 tvg-id="evt_ef851f8b1a56" tvg-name="[LIVE] Sunderland vs Hull City - FUBO SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Sunderland vs Hull City - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd
+
+#EXTINF:-1 tvg-id="evt_ef851f8b1a56" tvg-name="[LIVE] Sunderland vs Hull City - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Sunderland vs Hull City - HD SERVER
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty
 
-#EXTINF:-1 tvg-id="evt_ef851f8b1a56" tvg-name="[UPCOMING 2027-01-02 21:00] Sunderland vs Hull City - LOW SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:00] Sunderland vs Hull City - LOW SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="evt_ef851f8b1a56" tvg-name="[LIVE] Sunderland vs Hull City - SD STREAM" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Live Events - Football", [LIVE] Sunderland vs Hull City - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-http://193.47.62.44/hls/GFFFAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798904849-0-0-f6d4190e2c54bab447cd0e266e0852ca&token=f30ea543ca63b4ad&device=4&platform=rrty|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_ced2c5a1e762" tvg-name="[UPCOMING 2027-01-02 21:15] Levante UD vs Valencia - BeIN Sports - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 21:15] Levante UD vs Valencia - BeIN Sports - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

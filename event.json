@@ -1,152 +1,17 @@
 {
-  "updatedAt": "2027-01-02T14:55:17.407Z",
+  "updatedAt": "2027-01-02T15:00:51.601Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 173,
+  "playlistEntries": 181,
   "counts": {
-    "total": 84,
-    "live": 7,
-    "upcoming": 77,
+    "total": 83,
+    "live": 11,
+    "upcoming": 72,
     "ended": 0,
     "unknown": 0
   },
-  "total": 84,
+  "total": 83,
   "events": [
-    {
-      "id": "evt_df6532a3d5a2",
-      "category": "Tennis",
-      "categoryLogo": "https://cat-logo.pages.dev/tennis-1.png",
-      "eventName": "United Cup",
-      "teamA": "United Cup",
-      "teamB": "United Cup",
-      "match": "United Cup",
-      "teamAFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-      "teamBFlag": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",
-      "startTime": "2027-01-02T02:00:00.000Z",
-      "endTime": "2027-01-02T15:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T15:00:00.000Z",
-      "date": "02/01/2027",
-      "time": "02:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SKY TENNIS AQ",
-        "SKY TOP EVENT AQ",
-        "SONYLIV ENG - AQ",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_df6532a3d5a2/streams",
-      "startLocal": "2027-01-02 08:00",
-      "startLocalIso": "2027-01-02T08:00:00",
-      "startLocalDate": "2027-01-02",
-      "startLocalTime": "08:00:00",
-      "endLocal": "2027-01-02 21:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SKY TENNIS AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "e8d550a86ee5c31e6b62f5fa287db43d:11184b37c42d384033b966dbea535b4f",
-            "kid": "e8d550a86ee5c31e6b62f5fa287db43d",
-            "key": "11184b37c42d384033b966dbea535b4f",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SKY TOP EVENT AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-          "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-          },
-          "drm": {
-            "raw": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-            "kid": "368bd4ebe301406897324bc777650411",
-            "key": "69d27c2c2b7de927d67aacc973259901",
-            "type": "clearkey"
-          },
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": true,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 3,
-          "name": "SONYLIV ENG - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a",
-          "headers": {},
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        },
-        {
-          "index": 4,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.50/hls/BUUUAAAAFF.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true,
-          "tag": "----no---"
-        }
-      ]
-    },
     {
       "id": "evt_29d99a446195",
       "category": "Football",
@@ -1232,14 +1097,17 @@
       "estimatedEndTime": "2027-01-02T17:20:00.000Z",
       "date": "02/01/2027",
       "time": "15:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FUBO SPORTS - AQ",
         "SKY SPORT MIX - AQ",
-        "PlayZTV Live"
+        "PlayZTV Live",
+        "HD SERVER",
+        "LOW SERVER"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_5e7e8f55e2ed/streams",
@@ -1251,6 +1119,30 @@
       "streams": [
         {
           "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490",
+            "kid": "aa4648fb62b4d003a02ac652adc15c22",
+            "key": "9a1d693ff6f5713ba6b53e6099f81490",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
           "name": "SKY SPORT MIX - AQ",
           "type": "direct",
           "scheme": 0,
@@ -1263,6 +1155,131 @@
             "raw": "fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
             "kid": "fa23a7c0d9c82f0c7b113506e202af8c",
             "key": "a883237ef30932b731f71aa59a0805c0",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "scheme": 0,
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 4,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.44/hls/GFFFAAA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        }
+      ]
+    },
+    {
+      "id": "evt_28d1f075ed08",
+      "category": "Football",
+      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
+      "eventName": "Premier League",
+      "teamA": "Nottingham Forest",
+      "teamB": "Fulham",
+      "match": "Nottingham Forest vs Fulham",
+      "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
+      "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
+      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
+      "startTime": "2027-01-02T15:00:00.000Z",
+      "endTime": "2027-01-02T17:20:00.000Z",
+      "openEnded": false,
+      "endTimeSource": "upstream",
+      "estimatedEndTime": "2027-01-02T17:20:00.000Z",
+      "date": "02/01/2027",
+      "time": "15:00:00",
+      "status": "live",
+      "isLive": true,
+      "isHot": false,
+      "priority": -1,
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "FUBO SPORTS - AQ",
+        "PlayZTV Live",
+        "HD SERVER",
+        "LOW SERVER"
+      ],
+      "hasStreams": true,
+      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_28d1f075ed08/streams",
+      "startLocal": "2027-01-02 21:00",
+      "startLocalIso": "2027-01-02T21:00:00",
+      "startLocalDate": "2027-01-02",
+      "startLocalTime": "21:00:00",
+      "endLocal": "2027-01-02 23:20",
+      "streams": [
+        {
+          "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c",
+            "kid": "30309be0d9215f683b2d9948fba8d599",
+            "key": "acc2c0f9c6f054f8461c84558d40d42c",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1294,50 +1311,14 @@
           },
           "playable": false,
           "error": "Stream has no tokenApi resolver"
-        }
-      ]
-    },
-    {
-      "id": "evt_28d1f075ed08",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Premier League",
-      "teamA": "Nottingham Forest",
-      "teamB": "Fulham",
-      "match": "Nottingham Forest vs Fulham",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/14/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/43/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",
-      "startTime": "2027-01-02T15:00:00.000Z",
-      "endTime": "2027-01-02T17:20:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T17:20:00.000Z",
-      "date": "02/01/2027",
-      "time": "15:00:00",
-      "status": "upcoming",
-      "isLive": false,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "PlayZTV Live"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_28d1f075ed08/streams",
-      "startLocal": "2027-01-02 21:00",
-      "startLocalIso": "2027-01-02T21:00:00",
-      "startLocalDate": "2027-01-02",
-      "startLocalTime": "21:00:00",
-      "endLocal": "2027-01-02 23:20",
-      "streams": [
+        },
         {
-          "index": 1,
-          "name": "PlayZTV Live",
-          "type": "unknown",
+          "index": 3,
+          "name": "HD SERVER",
+          "type": "direct",
           "scheme": 0,
-          "resolverType": "unknown",
-          "url": null,
+          "resolverType": "direct",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty",
           "headers": {},
           "drm": null,
           "resolverUrl": null,
@@ -1348,8 +1329,30 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": false,
-          "error": "Stream has no tokenApi resolver"
+          "playable": true
+        },
+        {
+          "index": 4,
+          "name": "LOW SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/GFFFAAAA.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
         }
       ]
     },
@@ -1371,14 +1374,18 @@
       "estimatedEndTime": "2027-01-02T17:20:00.000Z",
       "date": "02/01/2027",
       "time": "15:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FUBO SPORTS - AQ",
+        "SKY SPORTS (DE/EN)",
+        "CAZE TV FHD",
         "PlayZTV Live",
         "HD SERVER",
+        "BeIN Arabic HD",
         "LOW SERVER"
       ],
       "hasStreams": true,
@@ -1391,6 +1398,82 @@
       "streams": [
         {
           "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e",
+            "kid": "d54be49ae8088afee19683b987733854",
+            "key": "c36e7d08e1021e89ecd127a6a934842e",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "SKY SPORTS (DE/EN)",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad",
+            "kid": "91565164d4913d938841e7f93904c3f3",
+            "key": "d236a927234545cdac6e916658366aad",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "CAZE TV FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4",
+            "kid": "34475edab991ad5e92548aebd710410a",
+            "key": "501b209cccd323ac00bf5ac15b406cb4",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 4,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -1410,7 +1493,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 2,
+          "index": 5,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1426,11 +1509,29 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         },
         {
-          "index": 3,
+          "index": 6,
+          "name": "BeIN Arabic HD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://cdn.ylpkooralive.online/live1/master.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1450,8 +1551,7 @@
             "hasVpnDetection": false,
             "customUa": false
           },
-          "playable": true,
-          "tag": "----no---"
+          "playable": true
         }
       ]
     },
@@ -1473,12 +1573,14 @@
       "estimatedEndTime": "2027-01-02T17:20:00.000Z",
       "date": "02/01/2027",
       "time": "15:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FUBO SPORTS - AQ",
+        "PlayZTV Live",
         "HD SERVER",
         "LOW SERVER"
       ],
@@ -1492,6 +1594,50 @@
       "streams": [
         {
           "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1",
+            "kid": "8ee6419067d33608c79f3d907ca9634c",
+            "key": "4715285955a8cf4d06ae962d7dd241c1",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "scheme": 0,
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1510,7 +1656,7 @@
           "playable": true
         },
         {
-          "index": 2,
+          "index": 4,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1552,14 +1698,16 @@
       "estimatedEndTime": "2027-01-02T17:20:00.000Z",
       "date": "02/01/2027",
       "time": "15:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "FUBO SPORTS - AQ",
+        "PlayZTV Live",
         "HD SERVER",
-        "LOW SERVER"
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_ef851f8b1a56/streams",
@@ -1571,6 +1719,50 @@
       "streams": [
         {
           "index": 1,
+          "name": "FUBO SPORTS - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877",
+            "kid": "7cee39a6ca714e07a07c259880573937",
+            "key": "0ebc9f26f0de9cd50b93c9d0db639877",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "PlayZTV Live",
+          "type": "unknown",
+          "scheme": 0,
+          "resolverType": "unknown",
+          "url": null,
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": false,
+          "error": "Stream has no tokenApi resolver"
+        },
+        {
+          "index": 3,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1589,16 +1781,16 @@
           "playable": true
         },
         {
-          "index": 2,
-          "name": "LOW SERVER",
+          "index": 4,
+          "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "http://193.47.62.44/hls/GFFFAAAAA.m3u8",
+          "url": "https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798904849-0-0-f6d4190e2c54bab447cd0e266e0852ca&token=f30ea543ca63b4ad&device=4&platform=rrty",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
             "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc"
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": null,

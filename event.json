@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T00:40:21.714Z",
+  "updatedAt": "2027-01-02T00:45:25.481Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 143,
+  "playlistEntries": 146,
   "counts": {
     "total": 62,
     "live": 4,
@@ -996,7 +996,8 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "TSN SPORTS FHD",
-        "TSN 3 SPORTS FHD"
+        "TSN 3 SPORTS FHD",
+        "SPORT 1 CZ AQ"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_5147db32b079/streams",
@@ -1046,6 +1047,30 @@
             "raw": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
             "kid": "d3250252765347a0c2603c6cb4869f8c",
             "key": "0c19319460da7e9ed816db46ce839b37",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SPORT 1 CZ AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "headers": {},
+          "drm": {
+            "raw": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+            "kid": "11223344556677889900112233445566",
+            "key": "4b80724d0ef86bcb2c21f7999d67739d",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1190,7 +1215,9 @@
       "strokeColor": "#33FFFFFF",
       "streamNames": [
         "SKY TENNIS AQ",
-        "SKY TOP EVENT AQ"
+        "SKY TOP EVENT AQ",
+        "SONYLIV ENG - AQ",
+        "SD STREAM"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_df6532a3d5a2/streams",
@@ -1251,6 +1278,50 @@
             "customUa": false
           },
           "playable": true
+        },
+        {
+          "index": 3,
+          "name": "SONYLIV ENG - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
+        },
+        {
+          "index": 4,
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://193.47.62.50/hls/BUUUAAAAFF.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true,
+          "tag": "----no---"
         }
       ]
     },

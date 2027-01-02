@@ -1,99 +1,17 @@
 {
-  "updatedAt": "2027-01-02T15:15:24.263Z",
+  "updatedAt": "2027-01-02T15:20:24.130Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 182,
+  "playlistEntries": 180,
   "counts": {
-    "total": 81,
-    "live": 11,
+    "total": 80,
+    "live": 10,
     "upcoming": 70,
     "ended": 0,
     "unknown": 0
   },
-  "total": 81,
+  "total": 80,
   "events": [
-    {
-      "id": "evt_d303fd4d1e79",
-      "category": "Football",
-      "categoryLogo": "https://cat-logo.pages.dev/football-shite.png",
-      "eventName": "Saudi Pro League",
-      "teamA": "Al Faisaly",
-      "teamB": "Al-Riyadh",
-      "match": "Al Faisaly vs Al-Riyadh",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/56035/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/168088/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
-      "startTime": "2027-01-02T13:30:00.000Z",
-      "endTime": "2027-01-02T15:50:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T15:50:00.000Z",
-      "date": "02/01/2027",
-      "time": "13:30:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_d303fd4d1e79/streams",
-      "startLocal": "2027-01-02 19:30",
-      "startLocalIso": "2027-01-02T19:30:00",
-      "startLocalDate": "2027-01-02",
-      "startLocalTime": "19:30:00",
-      "endLocal": "2027-01-02 21:50",
-      "streams": [
-        {
-          "index": 1,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel13.m3u8",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.55/hls/KK111AAAAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_1bd29bb7d751",
       "category": "Football",
@@ -1634,8 +1552,8 @@
       "priority": -1,
       "strokeColor": "#33FFFFFF",
       "streamNames": [
+        "DAZN SPORTS FHD",
         "BeIN Sports - AQ",
-        "TSN SPORTS +",
         "D SPORTS FHD",
         "STAN SPORTS FHD",
         "beIN LaLiga FHD",
@@ -1653,16 +1571,18 @@
       "streams": [
         {
           "index": 1,
-          "name": "BeIN Sports - AQ",
+          "name": "DAZN SPORTS FHD",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
-          "headers": {},
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bnib04qkfn/out/v1/a57d42e67ddc4cd8a11d19dd481d50ea/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
           "drm": {
-            "raw": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
-            "kid": "0b42be2664d7e811d04f3e504e0924c5",
-            "key": "ae24090123b8c72ac5404dc152847cb8",
+            "raw": "1b2a6db6c621a9bda4ab61788085f0c9:08574671610c85f0effd482e09041c4b",
+            "kid": "1b2a6db6c621a9bda4ab61788085f0c9",
+            "key": "08574671610c85f0effd482e09041c4b",
             "type": "clearkey"
           },
           "resolverUrl": null,
@@ -1677,16 +1597,16 @@
         },
         {
           "index": 2,
-          "name": "TSN SPORTS +",
+          "name": "BeIN Sports - AQ",
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd",
           "headers": {},
           "drm": {
-            "raw": "85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b",
-            "kid": "85f340146e46533b39d1415d90746352",
-            "key": "448aafcc613ddfd448f14d9275eda19b",
+            "raw": "0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8",
+            "kid": "0b42be2664d7e811d04f3e504e0924c5",
+            "key": "ae24090123b8c72ac5404dc152847cb8",
             "type": "clearkey"
           },
           "resolverUrl": null,

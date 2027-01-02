@@ -1,167 +1,17 @@
 {
-  "updatedAt": "2027-01-02T00:55:19.048Z",
+  "updatedAt": "2027-01-02T01:00:55.822Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 150,
+  "playlistEntries": 146,
   "counts": {
-    "total": 62,
-    "live": 4,
-    "upcoming": 58,
+    "total": 61,
+    "live": 6,
+    "upcoming": 55,
     "ended": 0,
     "unknown": 0
   },
-  "total": 62,
+  "total": 61,
   "events": [
-    {
-      "id": "evt_7131aa5a0853",
-      "category": "Basketball",
-      "categoryLogo": "https://cat-logo.pages.dev/net.png",
-      "eventName": "NBA",
-      "teamA": "Washington Wizards",
-      "teamB": "San Antonio Spurs",
-      "match": "Washington Wizards vs San Antonio Spurs",
-      "teamAFlag": "https://img.sofascore.com/api/v1/team/3431/image",
-      "teamBFlag": "https://img.sofascore.com/api/v1/team/3429/image",
-      "eventLogo": "https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-      "startTime": "2027-01-01T22:00:00.000Z",
-      "endTime": "2027-01-02T01:00:00.000Z",
-      "openEnded": false,
-      "endTimeSource": "upstream",
-      "estimatedEndTime": "2027-01-02T01:00:00.000Z",
-      "date": "01/01/2027",
-      "time": "22:00:00",
-      "status": "live",
-      "isLive": true,
-      "isHot": false,
-      "priority": -1,
-      "strokeColor": "#33FFFFFF",
-      "streamNames": [
-        "SPORTCAST - AQ",
-        "PLAYZTV Live [FHD]",
-        "HD SERVER",
-        "HD SERVER",
-        "SD STREAM"
-      ],
-      "hasStreams": true,
-      "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_7131aa5a0853/streams",
-      "startLocal": "2027-01-02 04:00",
-      "startLocalIso": "2027-01-02T04:00:00",
-      "startLocalDate": "2027-01-02",
-      "startLocalTime": "04:00:00",
-      "endLocal": "2027-01-02 07:00",
-      "streams": [
-        {
-          "index": 1,
-          "name": "SPORTCAST - AQ",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 2,
-          "name": "PLAYZTV Live [FHD]",
-          "type": "embed",
-          "scheme": 0,
-          "resolverType": "embed",
-          "url": null,
-          "headers": {},
-          "drm": null,
-          "resolverUrl": "https://streamer.st/embed/nba/2027-01-01/sa-wsh",
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": false,
-          "error": "Embed page could not be extracted server-side; open https://streamer.st/embed/nba/2027-01-01/sa-wsh in a WebView (Resolver response did not contain 'playback_url')"
-        },
-        {
-          "index": 3,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 4,
-          "name": "HD SERVER",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef",
-          "headers": {
-            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false",
-            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        },
-        {
-          "index": 5,
-          "name": "SD STREAM",
-          "type": "direct",
-          "scheme": 0,
-          "resolverType": "direct",
-          "url": "http://193.47.62.41/hls/VIIIAA.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "Origin": "http://www.fawanews.sc",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-          },
-          "drm": null,
-          "resolverUrl": null,
-          "resolverKey": null,
-          "resolverMethod": null,
-          "flags": {
-            "hasHeader": false,
-            "hasVpnDetection": false,
-            "customUa": false
-          },
-          "playable": true
-        }
-      ]
-    },
     {
       "id": "evt_47851b3b4776",
       "category": "Hockey",
@@ -709,8 +559,8 @@
       "estimatedEndTime": "2027-01-02T03:00:00.000Z",
       "date": "02/01/2027",
       "time": "01:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -905,8 +755,8 @@
       "estimatedEndTime": "2027-01-02T04:00:00.000Z",
       "date": "02/01/2027",
       "time": "01:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",
@@ -1100,8 +950,8 @@
       "estimatedEndTime": "2027-01-02T04:30:00.000Z",
       "date": "02/01/2027",
       "time": "01:00:00",
-      "status": "upcoming",
-      "isLive": false,
+      "status": "live",
+      "isLive": true,
       "isHot": false,
       "priority": -1,
       "strokeColor": "#33FFFFFF",

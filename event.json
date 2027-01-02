@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:10:21.542Z",
+  "updatedAt": "2027-01-02T12:15:21.252Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
   "playlistEntries": 155,
@@ -456,7 +456,7 @@
           "type": "direct",
           "scheme": 0,
           "resolverType": "direct",
-          "url": "https://chatgpt.hereisman.net/playlist/63868/load-playlist",
+          "url": "https://chatgpt.hereisman.net/playlist/63868/load-playlist-multi",
           "headers": {
             "Referer": "https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
           },

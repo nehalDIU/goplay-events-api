@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-02T08:25:18.820Z
+#EXT-X-UPDATED: 2027-01-02T08:30:27.881Z
 
 #EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SKY TENNIS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TENNIS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -42,20 +42,20 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1
 #EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - WILLOW S2 - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - TAPMAD - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - PTV SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.msnetworks.net/ptv-sports/master.m3u8
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 #EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - EUROSPORT EN AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - EUROSPORT EN AQ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - TAPMAD - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - TAPMAD - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - PTV SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - PTV SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[LIVE] Sydney Thunder vs Perth Scorchers - TEN SPORTS HD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [LIVE] Sydney Thunder vs Perth Scorchers - TEN SPORTS HD
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -281,6 +281,12 @@ https://khala.futvivosk.com/global/nba2/mono.m3u8?token=b9a9bd0808f8617b40e8b894
 #EXTINF:-1 tvg-id="evt_78517f288af2" tvg-name="[UPCOMING 2027-01-03 05:00] USA U20 vs Latvia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 05:00] USA U20 vs Latvia U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_11e6c5f7fafa" tvg-name="[UPCOMING 2027-01-03 06:00] Indiana Pacers vs Minnesota Timberwolves - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 06:00] Indiana Pacers vs Minnesota Timberwolves - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=nba3
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/nba3/mono.m3u8?token=3b7dd5602e5162f60061e11f2730170f7dd34a94-32-1798900214-1798846214|Referer=https://streamxhd1.com/live1.php?stream=nba3&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-id="evt_6517ba928575" tvg-name="[UPCOMING 2027-01-03 06:00] New Orleans Pelicans vs Miami Heat - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Live Events - Basketball", [UPCOMING 2027-01-03 06:00] New Orleans Pelicans vs Miami Heat - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36

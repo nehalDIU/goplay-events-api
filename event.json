@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T13:40:21.965Z",
+  "updatedAt": "2027-01-02T13:45:23.650Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 175,
+  "playlistEntries": 176,
   "counts": {
     "total": 86,
     "live": 6,
@@ -426,7 +426,8 @@
         "STAN SPORTS AQ (AUS)",
         "HD SERVER",
         "BeIN Arabic HD",
-        "LOW SERVER"
+        "LOW SERVER",
+        "BeIN Arabic FHD"
       ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_037ee4f982c1/streams",
@@ -738,6 +739,25 @@
             "Referer": "http://www.fawanews.sc/",
             "Origin": "http://www.fawanews.sc"
           },
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 15,
+          "name": "BeIN Arabic FHD",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "http://148.135.207.7:2082/live/ksomak/ksomk/3.ts",
+          "headers": {},
           "drm": null,
           "resolverUrl": null,
           "resolverKey": null,
@@ -1234,10 +1254,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com:443/disney3/mono.m3u8?token=c8886e6f8a31e9ef0b0afa3195af6e36663c9b08-a6-1798911905-1798893905",
+          "url": "http://193.47.62.55/hls/KK111AAAAAQQ.m3u8",
           "headers": {
-            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney3",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RmlvcmVudGluYSUyMHZzJTIwTGF6aW8=",
@@ -1290,10 +1311,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com:443/disney4/mono.m3u8?token=62fcf426c39545b3d3cfc0a2ecd92a2b9b4c3511-c2-1798911905-1798893905",
+          "url": "http://193.47.62.55/hls/KK111AAAAAQQA.m3u8",
           "headers": {
-            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney4",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VG9yaW5vJTIwdnMlMjBWZW5lemlh",
@@ -1346,8 +1368,12 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "http://193.47.62.55/hls/U666AAA.m3u8",
+          "headers": {
+            "Referer": "http://www.fawanews.sc/",
+            "Origin": "http://www.fawanews.sc",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RGlyaXlhaCUyMHZzJTIwQWwtU2hhYmFi",
           "resolverKey": null,

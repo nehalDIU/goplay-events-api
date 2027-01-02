@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T13:00:35.959Z",
+  "updatedAt": "2027-01-02T13:05:18.041Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 173,
+  "playlistEntries": 175,
   "counts": {
     "total": 86,
     "live": 5,
@@ -947,6 +947,25 @@
         },
         {
           "index": 7,
+          "name": "TAPMAD - AQ",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8",
+          "headers": {},
+          "drm": null,
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 8,
           "name": "ESPN DEPORTES ALT",
           "type": "direct",
           "scheme": 0,
@@ -967,7 +986,7 @@
           "playable": true
         },
         {
-          "index": 8,
+          "index": 9,
           "name": "HD QUALITY",
           "type": "direct",
           "scheme": 0,
@@ -986,7 +1005,7 @@
           "playable": true
         },
         {
-          "index": 9,
+          "index": 10,
           "name": "LOW QUALITY",
           "type": "direct",
           "scheme": 0,
@@ -1116,8 +1135,11 @@
       "isLive": false,
       "isHot": false,
       "priority": -1,
-      "strokeColor": null,
-      "streamNames": [],
+      "strokeColor": "#33FFFFFF",
+      "streamNames": [
+        "SD STREAM",
+        "HD SERVER"
+      ],
       "hasStreams": true,
       "streamsEndpoint": "https://events.nehal.bond/api/v1/events/evt_d303fd4d1e79/streams",
       "startLocal": "2027-01-02 19:30",
@@ -1128,10 +1150,10 @@
       "streams": [
         {
           "index": 1,
-          "name": "PlayZ TV Live",
-          "type": "sp",
-          "scheme": null,
-          "resolverType": "sp",
+          "name": "SD STREAM",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
           "url": "http://193.47.62.55/hls/KK111AAAAA.m3u8",
           "headers": {
             "Referer": "http://www.fawanews.sc/",
@@ -1139,7 +1161,29 @@
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
           },
           "drm": null,
-          "resolverUrl": "https://ppv.ppprb.workers.dev/?q=QWwlMjBGYWlzYWx5JTIwdnMlMjBBbC1SaXlhZGg=",
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 2,
+          "name": "HD SERVER",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://live1080.nyxelledgepipeline.com/live/channel13.flv",
+          "headers": {
+            "Referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+          },
+          "drm": null,
+          "resolverUrl": null,
           "resolverKey": null,
           "resolverMethod": null,
           "flags": {
@@ -1189,9 +1233,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney3/mono.m3u8?token=ea9db5973c292c7d848f15632e3cba3ae249ba2e-e7-1798900224-1798846224",
+          "url": "https://khala.futvivosk.com:443/disney3/mono.m3u8?token=c8886e6f8a31e9ef0b0afa3195af6e36663c9b08-a6-1798911905-1798893905",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney3",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1245,9 +1289,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney4/mono.m3u8?token=8e1382f83fdee83333295aaa5acbf63946f09843-04-1798900227-1798846227",
+          "url": "https://khala.futvivosk.com:443/disney4/mono.m3u8?token=62fcf426c39545b3d3cfc0a2ecd92a2b9b4c3511-c2-1798911905-1798893905",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney4",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney4",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1354,9 +1398,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney6/mono.m3u8?token=6ce7dc2325a964de7b5deccf650410a7fd57373f-ef-1798900240-1798846240",
+          "url": "https://khala.futvivosk.com:443/disney6/mono.m3u8?token=a8bc780c9f37afbd460da27a756fb03b739d3a5f-df-1798911905-1798893905",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney6",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney6",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1410,9 +1454,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney9/mono.m3u8?token=0da0f9fe53faec60ddb448e6a00f2b315440bb3a-56-1798900243-1798846243",
+          "url": "https://khala.futvivosk.com:443/disney9/mono.m3u8?token=28b5899d356cedb729d97457cd74eb95a8b6d70f-3b-1798911905-1798893905",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney9",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney9",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1466,9 +1510,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney5/mono.m3u8?token=77f6fd0f3d0902ce2a0b8d970dd0374714a9eb48-70-1798900238-1798846238",
+          "url": "https://khala.futvivosk.com:443/disney5/mono.m3u8?token=d67aa3033de62d348337977e2f2df0eca04758b7-75-1798911906-1798893906",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney5",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney5",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1522,9 +1566,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney7/mono.m3u8?token=f3f4b87891aec3d4f9256ee826c4b1cc470afa80-f7-1798900242-1798846242",
+          "url": "https://khala.futvivosk.com:443/disney7/mono.m3u8?token=fd20d1e69bcc9b656b218a532819c4e3cf60ecf7-d4-1798911906-1798893906",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney7",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney7",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1578,9 +1622,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney8/mono.m3u8?token=71508febb5e66d62f508c20a8afe8b41cff38788-be-1798900243-1798846243",
+          "url": "https://khala.futvivosk.com:443/disney8/mono.m3u8?token=b1e3dbcf0652a2ccf6d82bd93d0c479b2b0d09a5-86-1798911905-1798893905",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney8",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney8",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1853,9 +1897,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/fox_deportes_usa/mono.m3u8?token=cc187a4b04a9576c4c37ba802f43d4b03fb0f645-c9-1798900268-1798846268",
+          "url": "https://khala.futvivosk.com:443/fox_deportes_usa/mono.m3u8?token=38b39f2b39831706f258dedcd77d656715803b2f-2e-1798911906-1798893906",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=fox_deportes_usa",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -1962,9 +2006,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney11/mono.m3u8?token=0744a57263f82aee076b05e42e8f87d176722de4-7c-1798900228-1798846228",
+          "url": "https://khala.futvivosk.com:443/disney11/mono.m3u8?token=7dc5ce1b346fbfcf37d49bc93b29902372bc81f7-5a-1798911907-1798893907",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney11",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney11",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -2075,8 +2119,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=584418d0c8017f6d1e4834059c7efefef885d698-50-1798911906-1798893906",
+          "headers": {
+            "Referer": "https://stream85x.sbs/global1.php?channel=hyper1",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=UmVhbCUyMFZhbGxhZG9saWQlMjB2cyUyMEJ1cmdvcyUyMENsdWIlMjBkZSUyMEYlQzMlQkF0Ym9s",
           "resolverKey": null,
@@ -2128,9 +2175,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney12/mono.m3u8?token=f230ad54b793e61dd1fee7d63f43017c436592dd-cb-1798900244-1798846244",
+          "url": "https://khala.futvivosk.com:443/disney12/mono.m3u8?token=6e244561e2c7dda0765a7a616ab4e731fb887f45-b0-1798911907-1798893907",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney12",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney12",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -2184,7 +2231,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba1/mono.m3u8?token=f7b0ca483b533ff7b7d78f7c246dbd0ec7245c24-9d-1798900212-1798846212",
+          "url": "https://khala.futvivosk.com/global/nba1/mono.m3u8?token=427c1dee2a3f9b2267769dc8522a501be7215a5c-23-1798939805-1798885805",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba1",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2240,11 +2287,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RmxvcmlkYSUyMFBhbnRoZXJzJTIwdnMlMjBNb250ciVDMyVBOWFsJTIwQ2FuYWRpZW5z",
           "resolverKey": null,
@@ -2349,7 +2393,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney14/mono.m3u8?token=6221218ae537dc4d6b32975e1a4ece7e993945a4-b1-1798900231-1798846231",
+          "url": "https://khala.futvivosk.com/global/disney14/mono.m3u8?token=6682fc9a18c811aa642105e332976a89cc8c31a9-c9-1798939830-1798885830",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=disney14",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2405,9 +2449,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney15/mono.m3u8?token=22cf3bd4068d51b97ee2e7458840ad594c7c9b7f-2b-1798900260-1798846260",
+          "url": "https://khala.futvivosk.com:443/disney15/mono.m3u8?token=0a54c73b72f658e7e6c9bc6c86f0926103ae2de2-7b-1798911908-1798893908",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney15",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney15",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -2461,8 +2505,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://99.envivos85x.beer:443/hyper1/mono.m3u8?token=a35e5a64b768193d6f21c8c809ac32ef188a7d32-a9-1798911907-1798893907",
+          "headers": {
+            "Referer": "https://stream85x.sbs/global1.php?channel=hyper1",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=R3JhbmFkYSUyMHZzJTIwQWxtZXIlQzMlQURh",
           "resolverKey": null,
@@ -2567,9 +2614,9 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/disney19/mono.m3u8?token=b570da661694f491f78dbf8e90c74e44886621ea-52-1798900268-1798846268",
+          "url": "https://khala.futvivosk.com:443/disney19/mono.m3u8?token=a1857bd62a65f39a2040e967720e33c204e5f7a0-2d-1798911909-1798893909",
           "headers": {
-            "Referer": "https://streamxhd1.com/live1.php?stream=disney19",
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney19",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
           },
           "drm": null,
@@ -2623,8 +2670,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://khala.futvivosk.com:443/disney18/mono.m3u8?token=7a56ff6354213e4b5feda69063ac34b2805765fc-f7-1798911909-1798893909",
+          "headers": {
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=disney18",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=VG91bG91c2UlMjB2cyUyMEFuZ2Vycw==",
           "resolverKey": null,
@@ -2676,8 +2726,11 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://playztv.pages.dev/sss/index.m3u8",
-          "headers": {},
+          "url": "https://khala.futvivosk.com:443/dsports/mono.m3u8?token=3c453d902b4036423e1b158717936ec6287b13a1-74-1798911909-1798893909",
+          "headers": {
+            "Referer": "https://streamtp99a.sbs/global1.php?stream=dsports",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U3BvcnRpbmclMjBDUCUyMHZzJTIwU2FudGElMjBDbGFyYQ==",
           "resolverKey": null,
@@ -2941,7 +2994,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn2/mono.m3u8?token=98da153ef83489c7d08c1532a474e0b40ca84829-f6-1798900269-1798846269",
+          "url": "https://khala.futvivosk.com/global/espn2/mono.m3u8?token=fb8b8965d6bef2de782196c32b9de2cde0d5f8d8-ae-1798939877-1798885877",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -2997,7 +3050,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=b9a9bd0808f8617b40e8b8942eb831e3da39d71c-e1-1798900213-1798846213",
+          "url": "https://khala.futvivosk.com/global/nba2/mono.m3u8?token=569450e52a3a9d753beedfc78582238e1aea2ae0-29-1798939807-1798885807",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3106,7 +3159,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=3b7dd5602e5162f60061e11f2730170f7dd34a94-32-1798900214-1798846214",
+          "url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=c9a28161bdefdaf20c3eaadc6387e585326e83a7-71-1798939808-1798885808",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3162,7 +3215,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=7c19ebf10ae764484a789e5bc51f419501c7702a-9f-1798900215-1798846215",
+          "url": "https://khala.futvivosk.com/global/nba4/mono.m3u8?token=832ff8684e02e42abbcfce6da49909c430cd5a4d-04-1798939810-1798885810",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba4",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3271,11 +3324,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q2Fyb2xpbmElMjBIdXJyaWNhbmVzJTIwdnMlMjBOYXNodmlsbGUlMjBQcmVkYXRvcnM=",
           "resolverKey": null,
@@ -3327,11 +3377,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z",
           "resolverKey": null,
@@ -3383,11 +3430,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TWlubmVzb3RhJTIwV2lsZCUyMHZzJTIwU3QuJTIwTG91aXMlMjBCbHVlcw==",
           "resolverKey": null,
@@ -3492,11 +3536,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=U2FuJTIwSm9zZSUyMFNoYXJrcyUyMHZzJTIwVG9yb250byUyME1hcGxlJTIwTGVhZnM=",
           "resolverKey": null,
@@ -3601,7 +3642,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba5/mono.m3u8?token=713d2d9155b37dda833511bfc9c3fd0407707061-06-1798900216-1798846216",
+          "url": "https://khala.futvivosk.com/global/nba5/mono.m3u8?token=f1499a57cbb29eca4f278e144880d34ebe314b71-72-1798939811-1798885811",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba5",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3885,7 +3926,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=51b4f005fe9b4ace462c94c88fca80ce8959aab4-25-1798900216-1798846216",
+          "url": "https://khala.futvivosk.com/global/nba6/mono.m3u8?token=cade757d373c47def8b00084bf224d7b23423f9c-bd-1798939812-1798885812",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba6",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3941,7 +3982,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=0822809427602a1db75d7961edae7bb110278faa-10-1798900217-1798846217",
+          "url": "https://khala.futvivosk.com/global/nba7/mono.m3u8?token=1b27acc9ede970f46a4ee85081a055e80aa4505a-31-1798939814-1798885814",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba7",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -3997,7 +4038,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/espn2/mono.m3u8?token=6b23f5ac536433955878cdafe125d0bb438e8ea3-40-1798900272-1798846272",
+          "url": "https://khala.futvivosk.com/global/espn2/mono.m3u8?token=313ba807e80e38c1849d6c695e1117693b0606f8-58-1798939879-1798885879",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=espn2",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4053,11 +4094,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8",
-          "headers": {
-            "Referer": "http://www.fawanews.sc/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=RGFsbGFzJTIwU3RhcnMlMjB2cyUyMENoaWNhZ28lMjBCbGFja2hhd2tz",
           "resolverKey": null,
@@ -4109,7 +4147,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=2b50f93f3cf310df8e6eed8a90bae65e6987784c-17-1798900218-1798846218",
+          "url": "https://khala.futvivosk.com/global/nba8/mono.m3u8?token=b4b7519cda7dfcbd5d165d159adf7828b3fbea3f-6d-1798939815-1798885815",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba8",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4218,7 +4256,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=c1788636399e48690e7e060fb20a7c92316f3bdd-85-1798900219-1798846219",
+          "url": "https://khala.futvivosk.com/global/nba9/mono.m3u8?token=aa94db3fd236d6f9751f38d831e6bc56d9d652ce-1d-1798939816-1798885816",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba9",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -4274,11 +4312,8 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://12.ftlly.com:443/disney6/mono.m3u8?token=1af4861fc802a8594cb1075c85360bbbd582982f-6f-1798865106-1798847106",
-          "headers": {
-            "Referer": "https://tvf90.com/1.php?stream=disney6",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-          },
+          "url": "https://playztv.pages.dev/sss/index.m3u8",
+          "headers": {},
           "drm": null,
           "resolverUrl": "https://ppv.ppprb.workers.dev/?q=TG9zJTIwQW5nZWxlcyUyMEtpbmdzJTIwdnMlMjBOZXclMjBKZXJzZXklMjBEZXZpbHM=",
           "resolverKey": null,
@@ -4330,7 +4365,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba10/mono.m3u8?token=3ab6334a5c6a2b3d7059d8f4d438adabfbf4a246-0b-1798900220-1798846220",
+          "url": "https://khala.futvivosk.com/global/nba10/mono.m3u8?token=00a86ba6a771a7c9746ae769ced91fc1da38dd82-56-1798939817-1798885817",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba10",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
@@ -5141,7 +5176,7 @@
           "type": "sp",
           "scheme": null,
           "resolverType": "sp",
-          "url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=3b7dd5602e5162f60061e11f2730170f7dd34a94-32-1798900214-1798846214",
+          "url": "https://khala.futvivosk.com/global/nba3/mono.m3u8?token=c9a28161bdefdaf20c3eaadc6387e585326e83a7-71-1798939808-1798885808",
           "headers": {
             "Referer": "https://streamxhd1.com/live1.php?stream=nba3",
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"

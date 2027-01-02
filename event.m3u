@@ -1,25 +1,6 @@
 #EXTM3U x-tvg-url=""
 #PLAYLIST: PlayZ TV Active Events
-#EXT-X-UPDATED: 2027-01-02T06:15:21.742Z
-
-#EXTINF:-1 tvg-id="evt_47851b3b4776" tvg-name="[LIVE] Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_47851b3b4776" tvg-name="[LIVE] Pittsburgh Penguins vs Minnesota Wild - SPORTCAST - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Pittsburgh Penguins vs Minnesota Wild - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_47851b3b4776" tvg-name="[LIVE] Pittsburgh Penguins vs Minnesota Wild - HD SERVER" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark" group-title="Live Events - Hockey", [LIVE] Pittsburgh Penguins vs Minnesota Wild - HD SERVER
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://chatgpt.hereisman.net/playlist/63852/load-playlist|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXT-X-UPDATED: 2027-01-02T06:20:22.476Z
 
 #EXTINF:-1 tvg-id="evt_df6532a3d5a2" tvg-name="[LIVE] United Cup - SKY TENNIS AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark" group-title="Live Events - Tennis", [LIVE] United Cup - SKY TENNIS AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -45,24 +26,6 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 http://193.47.62.50/hls/BUUUAAAAFF.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-id="evt_12a779236826" tvg-name="[LIVE] Wellington Phoenix vs Newcastle Jets - TNT SPORTS - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Live Events - Football", [LIVE] Wellington Phoenix vs Newcastle Jets - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 tvg-id="evt_810f652fbc9e" tvg-name="[UPCOMING 2027-01-02 12:30] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2027-01-02 12:30] D3 Trophy T20 - T SPORTS FHD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.209.196.22:84/feed1001/index.m3u8
-
-#EXTINF:-1 tvg-id="evt_810f652fbc9e" tvg-name="[UPCOMING 2027-01-02 12:30] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2027-01-02 12:30] D3 Trophy T20 - T SPORTS HD
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://gateway33.vaughnsoft.net/vl/samm44.m3u8
-
-#EXTINF:-1 tvg-id="evt_810f652fbc9e" tvg-name="[UPCOMING 2027-01-02 12:30] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2027-01-02 12:30] D3 Trophy T20 - T SPORTS - AQ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="evt_f2d8295e7c37" tvg-name="[UPCOMING 2027-01-02 14:15] Sydney Thunder vs Perth Scorchers - FANCODE AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-02 14:15] Sydney Thunder vs Perth Scorchers - FANCODE AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -195,6 +158,10 @@ https://playztv.pages.dev/sss/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_9074f6edcf38" tvg-name="[UPCOMING 2027-01-02 23:00] Wisconsin Badgers vs Oklahoma Sooners - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-02 23:00] Wisconsin Badgers vs Oklahoma Sooners - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_ea14396964f6" tvg-name="[UPCOMING 2027-01-02 23:00] AS Roma vs Frosinone - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-02 23:00] AS Roma vs Frosinone - PlayZ TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney11
@@ -251,11 +218,33 @@ https://khala.futvivosk.com/global/disney19/mono.m3u8?token=b570da661694f491f78d
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_d2cb743e1f26" tvg-name="[UPCOMING 2027-01-03 02:30] Sporting CP vs Santa Clara - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark" group-title="Live Events - Football", [UPCOMING 2027-01-03 02:30] Sporting CP vs Santa Clara - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
 #EXTINF:-1 tvg-id="evt_3b4e96f537d7" tvg-name="[UPCOMING 2027-01-03 02:30] Czechia U20 vs Sweden U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 02:30] Czechia U20 vs Sweden U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
+#EXTINF:-1 tvg-id="evt_7832ea80af12" tvg-name="[UPCOMING 2027-01-03 03:00] Louisiana Tech Bulldogs vs Memphis Tigers - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 03:00] Louisiana Tech Bulldogs vs Memphis Tigers - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_6ccb321d2798" tvg-name="[UPCOMING 2027-01-03 03:30] North Dakota State Bison vs Ohio Bobcats - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 03:30] North Dakota State Bison vs Ohio Bobcats - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_2268501694a4" tvg-name="[UPCOMING 2027-01-03 03:30] Jacksonville Jaguars vs Washington Commanders - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 03:30] Jacksonville Jaguars vs Washington Commanders - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/espn2/mono.m3u8?token=98da153ef83489c7d08c1532a474e0b40ca84829-f6-1798900269-1798846269|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_78517f288af2" tvg-name="[UPCOMING 2027-01-03 05:00] USA U20 vs Latvia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 05:00] USA U20 vs Latvia U20 - PlayZ TV Live
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_55ee735925a7" tvg-name="[UPCOMING 2027-01-03 06:50] LSU Tigers vs Iowa State Cyclones - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 06:50] LSU Tigers vs Iowa State Cyclones - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
 
@@ -287,9 +276,27 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi|Referer=https://gooz.aapmains.net/|origin=https://gooz.aapmains.net|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-id="evt_eca4d00354cc" tvg-name="[UPCOMING 2027-01-03 07:00] Los Angeles Chargers vs Kansas City Chiefs - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark" group-title="Live Events - American football", [UPCOMING 2027-01-03 07:00] Los Angeles Chargers vs Kansas City Chiefs - PlayZ TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://khala.futvivosk.com/global/espn2/mono.m3u8?token=6b23f5ac536433955878cdafe125d0bb438e8ea3-40-1798900272-1798846272|Referer=https://streamxhd1.com/live1.php?stream=espn2&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-id="evt_4cb9d150dad7" tvg-name="[UPCOMING 2027-01-03 07:30] Canada U20 vs Slovakia U20 - PlayZ TV Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark" group-title="Live Events - Hockey", [UPCOMING 2027-01-03 07:30] Canada U20 vs Slovakia U20 - PlayZ TV Live
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://playztv.pages.dev/sss/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_b810cd9fc25b" tvg-name="[UPCOMING 2027-01-03 12:30] D3 Trophy T20 - T SPORTS FHD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2027-01-03 12:30] D3 Trophy T20 - T SPORTS FHD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-id="evt_b810cd9fc25b" tvg-name="[UPCOMING 2027-01-03 12:30] D3 Trophy T20 - T SPORTS HD" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2027-01-03 12:30] D3 Trophy T20 - T SPORTS HD
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://gateway33.vaughnsoft.net/vl/samm44.m3u8
+
+#EXTINF:-1 tvg-id="evt_b810cd9fc25b" tvg-name="[UPCOMING 2027-01-03 12:30] D3 Trophy T20 - T SPORTS - AQ" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg" group-title="Live Events - Cricket", [UPCOMING 2027-01-03 12:30] D3 Trophy T20 - T SPORTS - AQ
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+http://103.102.27.173:84/T-SPORTS-HD-2/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="evt_0b8a91d4f85d" tvg-name="[UPCOMING 2027-01-03 14:30] South Africa vs England - WILLOW - AQ" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark" group-title="Live Events - Cricket", [UPCOMING 2027-01-03 14:30] South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.manifest_type=mpd

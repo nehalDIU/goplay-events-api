@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02T14:00:52.851Z",
+  "updatedAt": "2027-01-02T14:05:18.033Z",
   "source": "https://events.nehal.bond/api/v1/events/active?tz=Asia/Dhaka&limit=500",
   "playlist": "event.m3u",
-  "playlistEntries": 177,
+  "playlistEntries": 180,
   "counts": {
     "total": 85,
     "live": 7,
@@ -1001,7 +1001,9 @@
         "PARAMOUNT+ - AQ",
         "FUBO SPORTS - AQ",
         "BeIN Sports - AQ",
+        "PEACOCK TV (ES)",
         "DAZN ITALIA - AQ",
+        "CBS NETWORK",
         "SPORT 1 CZ - AQ",
         "PlayZTV Live",
         "SD STREAM"
@@ -1088,6 +1090,32 @@
         },
         {
           "index": 4,
+          "name": "PEACOCK TV (ES)",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8ch9zhcuzf/out/v1/fe77d42998584df2901fa43548fa4459/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "450fa1f8856062a80fe917e006d8e458:3c4b313a0c5f3861b54914cce7bdac3a",
+            "kid": "450fa1f8856062a80fe917e006d8e458",
+            "key": "3c4b313a0c5f3861b54914cce7bdac3a",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "DAZN ITALIA - AQ",
           "type": "direct",
           "scheme": 0,
@@ -1111,7 +1139,33 @@
           "playable": true
         },
         {
-          "index": 5,
+          "index": 6,
+          "name": "CBS NETWORK",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861",
+            "kid": "d9623774ac5c8c351aafe97c5fe70267",
+            "key": "5164e6d05164a2d65fa8fcc962aa4861",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 7,
           "name": "SPORT 1 CZ - AQ",
           "type": "direct",
           "scheme": 0,
@@ -1135,7 +1189,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 8,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -1155,7 +1209,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 7,
+          "index": 9,
           "name": "SD STREAM",
           "type": "direct",
           "scheme": 0,
@@ -1206,6 +1260,7 @@
         "PARAMOUNT+ - AQ",
         "FUBO SPORTS - AQ",
         "DAZN ITALIA - AQ",
+        "PEACOCK TV (ES)",
         "PlayZTV Live",
         "HD SERVER",
         "LOW SERVER"
@@ -1292,6 +1347,32 @@
         },
         {
           "index": 4,
+          "name": "PEACOCK TV (ES)",
+          "type": "direct",
+          "scheme": 0,
+          "resolverType": "direct",
+          "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tmeijfvwqx/out/v1/472803c0b6f44b1c93fd954625fc71d7/cenc.mpd",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+          },
+          "drm": {
+            "raw": "3949b7938cc459756cfd96dbf0333769:ccfb4fceadeec260770ea84c9fd82f95",
+            "kid": "3949b7938cc459756cfd96dbf0333769",
+            "key": "ccfb4fceadeec260770ea84c9fd82f95",
+            "type": "clearkey"
+          },
+          "resolverUrl": null,
+          "resolverKey": null,
+          "resolverMethod": null,
+          "flags": {
+            "hasHeader": false,
+            "hasVpnDetection": false,
+            "customUa": false
+          },
+          "playable": true
+        },
+        {
+          "index": 5,
           "name": "PlayZTV Live",
           "type": "unknown",
           "scheme": 0,
@@ -1311,7 +1392,7 @@
           "error": "Stream has no tokenApi resolver"
         },
         {
-          "index": 5,
+          "index": 6,
           "name": "HD SERVER",
           "type": "direct",
           "scheme": 0,
@@ -1330,7 +1411,7 @@
           "playable": true
         },
         {
-          "index": 6,
+          "index": 7,
           "name": "LOW SERVER",
           "type": "direct",
           "scheme": 0,
